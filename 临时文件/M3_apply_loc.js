@@ -37,7 +37,7 @@ function buildBody(lang) {
   const lines = old.split(/\r?\n/);
   const map = {}; // key -> original full line (trimmed)
   for (const l of lines) {
-    const m = l.match(/^ (RI_\S+|desc_RI_\S+):\s*/);
+    const m = l.match(/^ (\S+):\s*/);
     if (m) map[m[1]] = l;
   }
   const out = {};
