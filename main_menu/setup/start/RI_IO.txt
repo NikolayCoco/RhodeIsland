@@ -1,4 +1,4 @@
-international_organization_manager = {
+﻿international_organization_manager = {
 	add_international_organization = {
 		type = RI_rhodes_IO
 		creation_date = 1.1.1

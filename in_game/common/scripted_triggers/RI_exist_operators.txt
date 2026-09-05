@@ -1,4 +1,4 @@
-# 存在尚未被招募的干员
+﻿# 存在尚未被招募的干员
 RI_exist_operator = {
     custom_tooltip = {
         text = RI_exist_operator_tooltip

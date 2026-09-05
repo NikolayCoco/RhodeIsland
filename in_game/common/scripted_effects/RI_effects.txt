@@ -1,4 +1,4 @@
-RI_Pay_3000 = {
+﻿RI_Pay_3000 = {
     custom_tooltip = {
         text = RI_Pay_3000_tooltip
         change_variable = {

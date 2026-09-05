@@ -1,4 +1,4 @@
-ri_estate_base = {
+﻿ri_estate_base = {
     estate = ri_estate
 
     potential = {
@@ -156,7 +156,8 @@ ri_estate_medic = {
         global_ri_estate_power = 0.33
 
 		global_disease_resistance = 0.15
-		global_monthly_prosperity = 0.0005
+		global_monthly_prosperity = 0.001
+		global_devastation_recovery = 0.005
 		global_manpower_modifier = 0.05
 		land_unit_attrition = -0.1
 		naval_unit_attrition = -0.1

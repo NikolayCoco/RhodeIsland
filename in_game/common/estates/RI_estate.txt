@@ -1,4 +1,4 @@
-ri_estate = {
+﻿ri_estate = {
     color = RI_main_color
 
     power_per_pop = 68                      # Power gained per pop

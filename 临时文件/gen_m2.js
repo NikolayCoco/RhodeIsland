@@ -114,7 +114,9 @@ ${existBuf}
 }
 `;
 
-const w = (p, s) => fs.writeFileSync(path.join(MOD, p), s, 'utf8');
+const BOM = Buffer.from([0xEF, 0xBB, 0xBF]);
+// 全部生成文件带 BOM 写（EU5 要求 UTF-8 BOM，DvT 同款）
+const w = (p, s) => fs.writeFileSync(path.join(MOD, p), Buffer.concat([BOM, Buffer.from(s, 'utf8')]));
 w('in_game/common/traits/RI_operator_traits.txt', traitBuf);
 w('in_game/common/traits/RI_operator_traits_leader.txt', leaderBuf);
 w('in_game/common/traits/RI_belong_traits.txt', belongBuf);

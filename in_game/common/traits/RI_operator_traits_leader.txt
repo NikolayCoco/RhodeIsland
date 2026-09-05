@@ -1,4 +1,4 @@
-# ======== 干员将领特质（category = general）——M2 生成 ========
+﻿# ======== 干员将领特质（category = general）——M2 生成 ========
 RI_c12fce_01_trait_leader = {
 	category = general
 	allow = { always = yes }

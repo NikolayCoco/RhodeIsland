@@ -1,4 +1,4 @@
-# ======== 干员身份特质（category = cabinet）——M2 生成 431 实装干员 ========
+﻿# ======== 干员身份特质（category = cabinet）——M2 生成 431 实装干员 ========
 RI_c12fce_01_trait = {
 	category = cabinet
 	allow = { always = yes }

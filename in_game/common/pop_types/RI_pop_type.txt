@@ -1,4 +1,4 @@
-ri_pop = {
+﻿ri_pop = {
     color = RI_main_color
 
 	pop_food_consumption = 1

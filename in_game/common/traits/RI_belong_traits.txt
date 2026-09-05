@@ -1,4 +1,4 @@
-# ======== 出身国/势力标签特质（category = ruler）——M2 生成 ========
+﻿# ======== 出身国/势力标签特质（category = ruler）——M2 生成 ========
 RI_belong_RhodesIsland_trait = {
 	category = ruler
 	allow = { always = yes }

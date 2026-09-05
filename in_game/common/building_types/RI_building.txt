@@ -1,4 +1,4 @@
-RI_rhodes_building = { # Building Types
+﻿RI_rhodes_building = { # Building Types
 	pop_type = ri_pop # <pop type> the pop type employed in this building
 
     category = government_category # <building category> building category tag
@@ -34,9 +34,11 @@ RI_rhodes_building = { # Building Types
 
 	# 罗德岛据点在当地驻有医疗干员：防疫（抗病）+ 日常（带动地方安宁与生计）
 	# 数值对齐原版顶级医疗建筑（0.33）并略高：0.35，无副作用（pest_house 0.3 会带 +unrest）
+	# 繁荣对齐原版引水渠 aqueduct_system(0.001)；荒废减速 0.01（原版理念 0.005、特殊大建筑 0.05）
 	modifier = {
         local_disease_resistance = 0.35
-        local_monthly_prosperity = 0.0005
+        local_monthly_prosperity = 0.001
+        local_devastation_recovery = 0.01
         local_ri_estate_power = 0.5
     } # <modifier> modifier applied to the location
     
@@ -45,7 +47,8 @@ RI_rhodes_building = { # Building Types
         ri_estate_target_satisfaction = 0.05
         global_ri_estate_power = 0.5
         global_disease_resistance = 0.1
-        global_monthly_prosperity = 0.0005
+        global_monthly_prosperity = 0.001
+        global_devastation_recovery = 0.005
 	} # <modifier> modifier applied to the country if built in the capital
 
 	unique_production_methods = {

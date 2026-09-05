@@ -1,4 +1,4 @@
-ri_estate_target_satisfaction = {
+﻿ri_estate_target_satisfaction = {
     game_data = {
         category = country
     }
