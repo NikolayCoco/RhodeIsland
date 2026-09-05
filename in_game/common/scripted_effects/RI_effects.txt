@@ -1,0 +1,9 @@
+RI_Pay_3000 = {
+    custom_tooltip = {
+        text = RI_Pay_3000_tooltip
+        change_variable = {
+            name = RI_Orundum
+            subtract = 3000
+        }
+    }
+}

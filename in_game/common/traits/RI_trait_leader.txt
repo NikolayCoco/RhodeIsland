@@ -1,0 +1,11 @@
+# ======== 干员将领特质（category = general/admiral，每名干员一条 _01_trait_leader） ========
+# 阿米娅 Amiya
+RI_amiya_01_trait_leader = {
+	category = general
+	allow = { always = yes }
+	modifier = {
+		army_artillery_power = 0.15
+		army_infantry_power = 0.05
+		siege_ability = 0.05
+	}
+}

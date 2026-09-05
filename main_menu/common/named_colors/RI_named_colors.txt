@@ -1,0 +1,18 @@
+colors = {
+    RI_main_color = rgb { 32 36 44 }
+
+    # 罗德岛/泰拉主题色（占位，可用时替换为明日方舟主色）
+    RI_black_color = rgb { 30 30 34 }
+    RI_grey_color = rgb { 96 96 104 }
+    RI_white_color = rgb { 224 226 232 }
+
+    # 八职业主题色
+    RI_vanguard_color = rgb { 255 138 40 }
+    RI_guard_color = rgb { 230 64 64 }
+    RI_defender_color = rgb { 72 120 220 }
+    RI_sniper_color = rgb { 96 200 120 }
+    RI_caster_color = rgb { 150 110 235 }
+    RI_medic_color = rgb { 64 200 200 }
+    RI_supporter_color = rgb { 244 184 64 }
+    RI_specialist_color = rgb { 240 100 170 }
+}

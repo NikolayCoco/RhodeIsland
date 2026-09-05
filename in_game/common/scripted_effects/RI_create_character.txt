@@ -1,0 +1,83 @@
+# 通用干员建造器：建号入阶层 -> 基底修正 -> 特质 -> 王朝 -> 首都附送 1 干员 pop -> 演出事件 -> 登记全局列表
+RI_create_operator = {
+	create_character = {
+        first_name = $nameF$
+        last_name = $nameL$
+        culture = culture:terra_culture
+        age = $age$
+        estate = estate_type:ri_estate
+        adm = { value = { 0 5 } add = $ability_level$ }
+        dip = { value = { 0 5 } add = $ability_level$ }
+        mil = { value = { 0 5 } add = $ability_level$ }
+        female = $female_bool$
+        if = {
+            limit = { $immortal$ = yes }
+            add_character_modifier = {
+                modifier = RI_character_base_modifier_immortal
+                years = -1
+                mode = add_and_extend
+            }
+        }
+        else = {
+            add_character_modifier = {
+                modifier = RI_character_base_modifier
+                years = -1
+                mode = add_and_extend
+            }
+        }
+        remove_traits_of_category = ruler
+        add_trait = trait:RI_$code$_01_trait
+        add_trait = trait:RI_$code$_01_trait_leader
+        add_trait = trait:RI_$profession$_trait
+        if = {
+            limit = { has_dynasty = no }
+            found_dynasty = $nameL$
+        }
+
+        save_scope_as = target_character
+    }
+    random_owned_location = {
+        limit = {
+            is_capital = yes
+        }
+        add_pop = {
+            type = pop_type:ri_pop
+            size = 0.001
+            religion = scope:actor.religion
+            culture = culture:terra_culture
+        }
+    }
+    trigger_event_non_silently = { id = RI_character_events.1 }
+    add_to_global_variable_list = {
+        name = RI_operators_created_list
+        target = scope:target_character
+    }
+}
+
+# ================= 干员 =================
+
+RI_create_operator_amiya = {
+	RI_create_operator = {
+        code = amiya
+        nameF = nameF_Amiya
+        nameL = nameL_RhodesIsland
+        age = 16
+        immortal = no
+        profession = caster
+        female_bool = yes
+        ability_level = 100
+    }
+}
+
+# ================= 随机抽取 =================
+RI_create_operator_random = {
+    custom_tooltip = {
+        text = RI_create_operator_random_tooltip
+        random_list = {
+            1 = {
+                trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_amiya_01_trait_leader } } }
+                RI_create_operator_amiya = yes
+            }
+        }
+    }
+}

@@ -1,0 +1,76 @@
+RI_rhodes_building = { # Building Types
+	pop_type = ri_pop # <pop type> the pop type employed in this building
+
+    category = government_category # <building category> building category tag
+
+    max_levels = 1 # <scripted integer> maximum levels the building can be upgraded to
+	employment_size = RI_rhodes_employment # <float> how many people can be employed there. 1 = 1000 people
+
+    rural_settlement = yes
+	town = yes
+	city = yes
+    megalopolis = yes
+	st_meg = yes
+	st_met = yes
+
+    location_potential = {  } # <trigger> can the building be built in the location (root = location)
+
+    country_potential = { is_ai = no } # <trigger> can the building be built by the country (root = country)
+
+    expensive = yes
+    build_time = 30 # <integer> building time in days
+
+	allow = {
+        OR = {
+            is_capital = yes
+            owner = {
+                any_owned_location = {
+                    is_capital = yes
+                    has_building = building_type:RI_rhodes_building
+                }
+            }
+        }
+    } # <trigger> can the building be built in the location (root = location)
+
+	modifier = {
+        local_max_control = 0.05
+        local_ri_estate_power = 0.5
+    } # <modifier> modifier applied to the location
+    
+    capital_country_modifier = {
+        ri_estate_target_satisfaction = 0.05
+        global_ri_estate_power = 0.5
+        global_max_control = 0.1
+        global_monthly_control = 0.001
+	} # <modifier> modifier applied to the country if built in the capital
+
+	unique_production_methods = {
+		RI_rhodes_maintenance = {
+			tools = 0.01
+			category = building_maintenance
+		}
+	}
+
+    on_built = {
+        
+    } # = { <effects> } (root = building)
+
+    remove_if = { # <trigger> will the building be auto-destroyed in the location (root = building)
+        owner = { 
+            OR = {
+                NOT = {
+                    is_ai = no
+                    any_overlord_or_above = {
+                        is_ai = no
+                    }
+                }
+                NOT = {
+                    any_owned_location = {
+                        is_capital = yes
+                        has_building = building_type:RI_rhodes_building
+                    }
+                }
+            }
+        }
+    }
+}

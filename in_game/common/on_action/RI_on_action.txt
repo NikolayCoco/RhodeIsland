@@ -1,0 +1,60 @@
+on_game_start = {
+	on_actions = {
+		on_RI_start
+	}
+}
+on_RI_start = {
+    effect = {
+        if = {
+            limit = { NOT = { has_global_variable = RI_start_end } }
+            set_global_variable = RI_start_end
+            every_country = { trigger_event_non_silently = { id = RI_events.1 } }
+        }
+    }
+}
+on_character_death = {
+    on_actions = {
+		on_RI_character_death
+	}
+}
+on_RI_character_death = {
+    trigger = {
+        is_target_in_global_variable_list = {
+            name = RI_operators_created_list
+            target = scope:target
+        }
+	}
+    effect = {
+        remove_list_global_variable = {
+            name = RI_operators_created_list
+            target = scope:target
+        }
+    }
+}
+on_annex = {
+    on_actions = {
+		on_RI_annex
+	}
+}
+on_RI_annex = {
+	effect = {
+		if = {
+			limit = {
+				root = {
+					is_member_of_international_organization = international_organization:RI_rhodes_IO
+				}
+				scope:target = {
+                    any_character = { RI_operator_trigger = yes }
+				}
+			}
+			scope:target = {
+                every_character = {
+                    limit = {
+                        RI_operator_trigger = yes
+                    }
+                    move_country = root
+                }
+      		}			
+		}
+    }
+}

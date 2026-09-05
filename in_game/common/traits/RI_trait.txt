@@ -1,0 +1,68 @@
+# ======== 八职业标签特质（category = ruler，纯标签 + 小占位修正） ========
+RI_vanguard_trait = { # 先锋
+	category = ruler
+	allow = { always = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.01
+	}
+}
+RI_guard_trait = { # 近卫
+	category = ruler
+	allow = { always = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.01
+	}
+}
+RI_defender_trait = { # 重装
+	category = ruler
+	allow = { always = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.01
+	}
+}
+RI_sniper_trait = { # 狙击
+	category = ruler
+	allow = { always = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.01
+	}
+}
+RI_caster_trait = { # 术师
+	category = ruler
+	allow = { always = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.01
+	}
+}
+RI_medic_trait = { # 医疗
+	category = ruler
+	allow = { always = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.01
+	}
+}
+RI_supporter_trait = { # 辅助
+	category = ruler
+	allow = { always = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.01
+	}
+}
+RI_specialist_trait = { # 特种
+	category = ruler
+	allow = { always = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.01
+	}
+}
+
+# ======== 干员内阁特质（category = cabinet，每名干员一条 _01） ========
+# 阿米娅 Amiya
+RI_amiya_01_trait = {
+	category = cabinet
+	allow = { always = yes }
+	modifier = {
+		army_artillery_power = 0.1
+		research_speed_modifier = 0.05
+	}
+}

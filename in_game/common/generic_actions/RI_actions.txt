@@ -1,0 +1,265 @@
+# 月卡：立即 1080（6 源石），此后 30 个月每月 +200
+RI_buy_monthcard = {
+	type = internationalorganization
+	show_in_gui_list = no
+
+	automation_tick = never
+	automation_tick_frequency = 12
+	
+	potential = {
+		
+	}
+
+	allow = {
+		scope:actor = {
+			NOT = { has_variable = RI_MonthCard_months }
+			custom_tooltip = {
+				NOT = { has_variable = RI_MonthCard_months }
+				text = RI_has_MonthCard_text
+			}
+			gold >=300
+		}
+	}
+
+	effect = {
+		scope:actor = {
+			add_gold = -300
+			custom_tooltip = {
+				text = RI_buy_monthcard_tooltip_1
+				change_variable = {
+					name = RI_Orundum
+					add = 1080
+				}
+			}
+			custom_tooltip = {
+				text = RI_buy_monthcard_tooltip_2
+				set_variable = {
+					name = RI_MonthCard_months
+					value = 0
+				}
+			}
+		}
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+}
+
+# 源石开采 ￥30（双倍）: 12 源石 = 2160 玉
+RI_mine_30 = {
+	type = internationalorganization
+	show_in_gui_list = no
+
+	automation_tick = never
+	automation_tick_frequency = 12
+	
+	potential = {
+		
+	}
+
+	allow = {
+		scope:actor = { gold >=300 }
+	}
+
+	effect = {
+		scope:actor = {
+			add_gold = -300
+			custom_tooltip = {
+				text = RI_mine_30_tooltip
+				change_variable = {
+					name = RI_Orundum
+					add = 2160
+				}
+			}
+		}
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+}
+
+# 源石开采 ￥198（双倍）: 80 源石 = 14400 玉
+RI_mine_198 = {
+	type = internationalorganization
+	show_in_gui_list = no
+
+	automation_tick = never
+	automation_tick_frequency = 12
+	
+	potential = {
+		
+	}
+
+	allow = {
+		scope:actor = { gold >=1980 }
+	}
+
+	effect = {
+		scope:actor = {
+			add_gold = -1980
+			custom_tooltip = {
+				text = RI_mine_198_tooltip
+				change_variable = {
+					name = RI_Orundum
+					add = 14400
+				}
+			}
+		}
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+}
+
+# 源石开采 ￥648（双倍）: 260 源石 = 46800 玉
+RI_mine_648 = {
+	type = internationalorganization
+	show_in_gui_list = no
+
+	automation_tick = never
+	automation_tick_frequency = 12
+	
+	potential = {
+		
+	}
+
+	allow = {
+		scope:actor = { gold >=6480 }
+	}
+
+	effect = {
+		scope:actor = {
+			add_gold = -6480
+			custom_tooltip = {
+				text = RI_mine_648_tooltip
+				change_variable = {
+					name = RI_Orundum
+					add = 46800
+				}
+			}
+		}
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+}
+
+# 干员寻访：3000 玉随机获得一名干员
+RI_recruit_operator = {
+	type = internationalorganization
+	show_in_gui_list = no
+
+	automation_tick = never
+	automation_tick_frequency = 12
+	
+	potential = {
+		
+	}
+
+	allow = {
+		scope:actor = { var:RI_Orundum >= 3000 }
+		RI_exist_operator = yes
+	}
+
+	effect = {
+		scope:actor = {
+			RI_Pay_3000 = yes
+			RI_create_operator_random = yes
+		}
+	}
+
+	ai_will_do = {
+		value = 1
+		
+	}
+}
+
+# 干员登记：3000 玉向罗德岛补充 10 名干员（0.01）
+RI_recruit_pop = {
+	type = internationalorganization
+	show_in_gui_list = no
+
+	automation_tick = never
+	automation_tick_frequency = 12
+	
+	potential = {
+		
+	}
+
+	allow = {
+		scope:actor = {
+			var:RI_Orundum >= 3000
+			any_owned_location = {
+				has_building =  building_type:RI_rhodes_building
+				population_with_traits = {
+					limit = {
+						pop_type = pop_type:ri_pop
+					}
+					value < RI_rhodes_employment
+				}
+			}
+		}
+
+	}
+
+	effect = {
+		scope:actor = {
+			RI_Pay_3000 = yes
+			random_owned_location = {
+				limit = {
+					has_building =  building_type:RI_rhodes_building
+					population_with_traits = {
+						limit = {
+							pop_type = pop_type:ri_pop
+						}
+						value < RI_rhodes_employment
+					}
+				}
+				add_pop = {
+					type = pop_type:ri_pop
+					size = 0.01
+					culture = scope:actor.culture
+					religion = scope:actor.religion
+				}
+			}
+		}
+	}
+
+	ai_will_do = {
+		value = 1
+		
+	}
+}
+
+# 合成玉回兑龙门币
+RI_back_to_gold = {
+	type = internationalorganization
+	show_in_gui_list = no
+
+	automation_tick = never
+	automation_tick_frequency = 12
+	
+	potential = {
+
+	}
+
+	allow = {
+		scope:actor = { var:RI_Orundum >= 3000 }
+	}
+
+	effect = {
+		scope:actor = {
+			RI_Pay_3000 = yes
+			add_gold = 300
+		}
+	}
+
+	ai_will_do = {
+		value = 0
+		
+	}
+}

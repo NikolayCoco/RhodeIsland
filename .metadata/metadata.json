@@ -1,0 +1,19 @@
+{
+	"name":	"【明日方舟】罗德岛",
+	"id":	"RhodeIsland",
+	"version":	"1.0",
+	"supported_game_version":	"1.3.11",
+	"short_description":	"一个小型辅助二次元mod。添加了一个国际组织「罗德岛」，可以获得明日方舟干员和「干员」阶层。\n\n目前处于测试阶段。",
+	"tags":	["Characters", "Diplomacy", "Events", "Gameplay", "Government and Estates", "International Organizations"],
+	"relationships" : [
+		{
+		"rel_type" : "dependency",
+		"id" : "2DPortraitFramework",
+		"display_name" : "二向箔 / 2D Portrait Framework",
+		"resource_type" : "mod",
+			"version" : "*.*.*"
+		}
+	],
+	"game_custom_data":	{
+}
+}

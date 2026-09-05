@@ -1,0 +1,115 @@
+RI_rhodes_IO = {
+    has_target = no
+    unique = yes
+    has_leader_country = no
+
+	create_visible_trigger = { always = no }
+	invite_visible_trigger = { always = no }
+    auto_disband_trigger = { always = no }
+
+    join_defensive_wars_always = { always = no }
+    join_offensive_wars_always = { always = no }
+
+    can_join_trigger = { always = no }
+
+    modifier = {
+        ri_estate_target_satisfaction = 0.05
+        global_ri_estate_power = 0.5
+        gender_equality = yes
+    }
+
+    monthly_effect = {
+        every_country = {
+            limit = {
+                any_owned_location = {
+                    is_capital = yes
+                    has_building = building_type:RI_rhodes_building
+                }
+                NOT = { is_member_of_international_organization = root }
+            }
+            root = {
+				add_country_to_international_organization = prev
+			}
+        }
+        every_international_organization_member = {
+            if = {
+                limit = {
+                    NOT = {
+                        any_owned_location = {
+                            is_capital = yes
+                            has_building = building_type:RI_rhodes_building
+                        }
+                    }
+                }
+                root = {
+                    remove_country_from_international_organization = prev
+                }
+            }
+            if = {
+                limit = {
+                    NOT = { has_variable = RI_Orundum }
+                }
+                set_variable = {
+                    name = RI_Orundum
+                    value = 0
+                }
+            }
+            else = {
+                change_variable = {
+                    name = RI_Orundum
+                    add = 420
+                }
+                if = {
+                    limit = {
+                        has_variable = RI_MonthCard_months
+                        var:RI_MonthCard_months < 30
+                    }
+                    change_variable = {
+                        name = RI_MonthCard_months
+                        add = 1
+                    }
+                    change_variable = {
+                        name = RI_Orundum
+                        add = 200
+                    }
+                    if = {
+                        limit = {
+                            var:RI_MonthCard_months >= 30
+                        }
+                        remove_variable = RI_MonthCard_months
+                    }
+                }
+            }
+        }
+    }
+
+    on_joined = {# effect when a country has joined (root = country, scope:recipient = existing organization, scope:target contains target if allowed)
+        if = {
+            limit = {
+                is_ai = no
+                NOT = { has_country_modifier = RI_start }
+            }
+            trigger_event_non_silently = { id = RI_events.1 }
+        }
+        if = {
+            limit = {
+                NOT = { has_variable = RI_Orundum }
+            }
+            set_variable = {
+                name = RI_Orundum
+                value = 0
+            }
+            random_owned_location = {
+				limit = {
+					is_capital = yes
+				}
+				add_pop = {
+					type = pop_type:ri_pop
+					size = 0.01
+					culture = root.culture
+					religion = root.religion
+				}
+			}
+        }
+    } 
+}

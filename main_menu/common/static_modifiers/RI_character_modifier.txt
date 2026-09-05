@@ -1,0 +1,42 @@
+ri_estate_tax_impact = {
+    game_data = {
+	    category = country
+    }
+	ri_estate_target_satisfaction = -1
+}
+RI_character_base_modifier = {
+    game_data = {
+		category = character
+	}
+    ignore_gender_block_cabinet = yes
+    ignore_gender_block_leader = yes
+    blocked_from_marriage = yes
+    character_cabinet_efficiency = 0.2
+}
+RI_character_base_modifier_immortal = {
+    game_data = {
+		category = character
+	}
+    ignore_gender_block_cabinet = yes
+    ignore_gender_block_leader = yes
+    blocked_from_marriage = yes
+    is_immortal = yes
+    character_cabinet_efficiency = 0.2
+}
+RI_character_base_modifier_marriage = {
+    game_data = {
+		category = character
+	}
+    ignore_gender_block_cabinet = yes
+    ignore_gender_block_leader = yes
+    character_cabinet_efficiency = 0.2
+}
+RI_character_base_modifier_marriage_immortal = {
+    game_data = {
+		category = character
+	}
+    ignore_gender_block_cabinet = yes
+    ignore_gender_block_leader = yes
+    is_immortal = yes
+    character_cabinet_efficiency = 0.2
+}

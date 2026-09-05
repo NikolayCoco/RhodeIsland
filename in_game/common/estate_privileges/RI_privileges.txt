@@ -1,0 +1,279 @@
+ri_estate_base = {
+    estate = ri_estate
+
+    potential = {
+		
+	}
+	allow = {
+		
+	}
+	can_revoke = {
+		
+	}
+
+	country_modifier = {
+        ri_estate_target_satisfaction = 0.2
+        global_ri_estate_power = 1.0
+
+		global_distance_from_capital_cost_modifier = -0.15
+		country_cabinet_efficiency = 0.2
+		tax_income_efficiency = 0.1
+		trade_efficiency = 0.1
+		global_manpower_modifier = 0.1
+	}
+}
+# 先锋 Vanguard
+ri_estate_vanguard = {
+	estate = ri_estate
+
+    potential = {
+		has_estate_privilege = estate_privilege:ri_estate_base
+	}
+	allow = {
+		any_character = { has_trait = RI_vanguard_trait }
+	}
+	can_revoke = {
+		
+	}
+
+	country_modifier = {
+        ri_estate_target_satisfaction = 0.05
+        global_ri_estate_power = 0.33
+
+		global_manpower_modifier = 0.1
+		army_movement_speed = 0.15
+		global_monthly_control = 0.0005
+	}
+}
+# 近卫 Guard
+ri_estate_guard = {
+	estate = ri_estate
+
+    potential = {
+		has_estate_privilege = estate_privilege:ri_estate_base
+	}
+	allow = {
+		any_character = { has_trait = RI_guard_trait }
+	}
+	can_revoke = {
+		
+	}
+
+	country_modifier = {
+        ri_estate_target_satisfaction = 0.05
+        global_ri_estate_power = 0.33
+
+		army_infantry_power = 0.15
+		army_cavalry_power = 0.15
+		siege_ability = 0.05
+	}
+}
+# 重装 Defender
+ri_estate_defender = {
+	estate = ri_estate
+
+    potential = {
+		has_estate_privilege = estate_privilege:ri_estate_base
+	}
+	allow = {
+		any_character = { has_trait = RI_defender_trait }
+	}
+	can_revoke = {
+		
+	}
+
+	country_modifier = {
+        ri_estate_target_satisfaction = 0.05
+        global_ri_estate_power = 0.33
+
+		global_defensive = 0.15
+		global_devastation_recovery = 0.002
+		land_unit_attrition = -0.1
+	}
+}
+# 狙击 Sniper
+ri_estate_sniper = {
+	estate = ri_estate
+
+    potential = {
+		has_estate_privilege = estate_privilege:ri_estate_base
+	}
+	allow = {
+		any_character = { has_trait = RI_sniper_trait }
+	}
+	can_revoke = {
+		
+	}
+
+	country_modifier = {
+        ri_estate_target_satisfaction = 0.05
+        global_ri_estate_power = 0.33
+
+		army_artillery_power = 0.2
+		army_infantry_power = 0.05
+		navy_light_ship_power = 0.1
+	}
+}
+# 术师 Caster
+ri_estate_caster = {
+	estate = ri_estate
+
+    potential = {
+		has_estate_privilege = estate_privilege:ri_estate_base
+	}
+	allow = {
+		any_character = { has_trait = RI_caster_trait }
+	}
+	can_revoke = {
+		
+	}
+
+	country_modifier = {
+        ri_estate_target_satisfaction = 0.05
+        global_ri_estate_power = 0.33
+
+		army_artillery_power = 0.1
+		research_speed_modifier = 0.05
+		siege_ability = 0.1
+	}
+}
+# 医疗 Medic
+ri_estate_medic = {
+	estate = ri_estate
+
+    potential = {
+		has_estate_privilege = estate_privilege:ri_estate_base
+	}
+	allow = {
+		any_character = { has_trait = RI_medic_trait }
+	}
+	can_revoke = {
+		
+	}
+
+	country_modifier = {
+        ri_estate_target_satisfaction = 0.05
+        global_ri_estate_power = 0.33
+
+		global_prosperity_growth = 0.001
+		global_manpower_modifier = 0.05
+		land_unit_attrition = -0.1
+		naval_unit_attrition = -0.1
+	}
+}
+# 辅助 Supporter
+ri_estate_supporter = {
+	estate = ri_estate
+
+    potential = {
+		has_estate_privilege = estate_privilege:ri_estate_base
+	}
+	allow = {
+		any_character = { has_trait = RI_supporter_trait }
+	}
+	can_revoke = {
+		
+	}
+
+	country_modifier = {
+        ri_estate_target_satisfaction = 0.05
+        global_ri_estate_power = 0.33
+
+		diplomatic_reputation = 1
+		stability_cost = -0.05
+		global_integration_speed_modifier = 0.05
+	}
+}
+# 特种 Specialist
+ri_estate_specialist = {
+	estate = ri_estate
+
+    potential = {
+		has_estate_privilege = estate_privilege:ri_estate_base
+	}
+	allow = {
+		any_character = { has_trait = RI_specialist_trait }
+	}
+	can_revoke = {
+		
+	}
+
+	country_modifier = {
+        ri_estate_target_satisfaction = 0.05
+        global_ri_estate_power = 0.33
+
+		global_max_control = 0.03
+		army_movement_speed = 0.2
+		land_unit_attrition = -0.15
+	}
+}
+# 军事指挥权
+ri_estate_leader = {
+	estate = ri_estate
+
+    potential = {
+		has_estate_privilege = estate_privilege:ri_estate_base
+	}
+	allow = {
+		
+	}
+	can_revoke = {
+		
+	}
+
+	country_modifier = {
+        ri_estate_target_satisfaction = 0.1
+        global_ri_estate_power = 0.5
+
+		ri_estate_allowed_leading_military = yes
+		monthly_army_tradition = 0.05
+		army_tradition_decay = -0.001
+		monthly_navy_tradition = 0.05
+		navy_tradition_decay = -0.01
+	}
+}
+# 顾问权
+ri_estate_advisor = {
+	estate = ri_estate
+
+    potential = {
+		has_estate_privilege = estate_privilege:ri_estate_base
+	}
+	allow = {
+		
+	}
+	can_revoke = {
+		
+	}
+
+	country_modifier = {
+        ri_estate_target_satisfaction = 0.1
+        global_ri_estate_power = 0.5
+
+		ri_estate_allowed_in_cabinet = yes
+		hire_advisor_cost_modifier = -0.25
+		government_size = 1
+	}
+}
+# 执政权
+ri_estate_rule = {
+	estate = ri_estate
+
+    potential = {
+		has_estate_privilege = estate_privilege:ri_estate_base
+	}
+	allow = {
+		
+	}
+	can_revoke = {
+		
+	}
+
+	country_modifier = {
+        ri_estate_target_satisfaction = 0.1
+        global_ri_estate_power = 0.5
+
+		diplomatic_capacity_modifier = 0.3
+		country_cabinet_efficiency = 0.15
+	}
+}

@@ -1,0 +1,8 @@
+ri_estate = {
+	type = country
+
+	text = {
+		localization_key = ri_estate
+		fallback = yes
+	}
+}

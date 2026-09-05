@@ -1,0 +1,37 @@
+ri_estate_target_satisfaction = {
+    game_data = {
+        category = country
+    }
+    color = neutral
+    percent = yes
+}
+
+global_ri_estate_power = {
+    game_data = {
+        category = country
+    }
+    color = neutral
+    percent = yes
+}
+
+local_ri_estate_power = {
+    game_data = {
+        category = country
+    }
+    color = neutral
+    percent = yes
+}
+
+ri_estate_allowed_in_cabinet = {
+    game_data = {
+        category = country
+    }
+    boolean = yes
+}
+
+ri_estate_allowed_leading_military = {
+    game_data = {
+        category = country
+    }
+    boolean = yes
+}

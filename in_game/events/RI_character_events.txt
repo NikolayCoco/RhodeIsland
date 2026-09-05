@@ -1,0 +1,50 @@
+namespace = RI_character_events
+
+RI_character_events.1 = {
+	type = country_event
+
+	title = RI_character_events.1.title
+
+	desc = {
+		first_valid = {					# Will select the first triggered_desc that
+ 								# fulfills the trigger
+ 			triggered_desc = {
+ 				desc = 	RI_character_events.1.desc	# Localisation key for this triggered_desc
+ 				trigger = {			# Requirements for this triggered_desc
+ 								# to be evaluated
+					scope:target_character = {
+						age_in_years >= 16
+						has_character_modifier = RI_character_base_modifier
+					}
+ 				}	
+ 			}
+ 			triggered_desc = {
+ 				desc = 	RI_character_events.1.desc_immortal
+ 				trigger = {
+ 					scope:target_character = {
+						age_in_years >= 16
+						has_character_modifier = RI_character_base_modifier_immortal
+					}
+ 				}	
+ 			}
+ 			triggered_desc = {
+ 				desc = 	RI_character_events.1.desc_child
+ 				trigger = {
+ 					scope:target_character = { age_in_years < 16 }
+ 				}	
+ 			}
+ 		}
+	}
+	
+	trigger = {  }
+
+	immediate = {
+		event_illustration_poptype_effect = { foreground = pop_type:ri_pop background = pop_type:ri_pop }
+	}
+
+	option = {
+		name = RI_character_events.1.a
+
+		
+	}
+}

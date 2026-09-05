@@ -1,0 +1,31 @@
+# 该角色是否是一名「干员」（泰拉来客）
+RI_operator_trigger = {
+    OR = {
+        has_character_modifier = RI_character_base_modifier
+        has_character_modifier = RI_character_base_modifier_immortal
+        has_character_modifier = RI_character_base_modifier_marriage
+        has_character_modifier = RI_character_base_modifier_marriage_immortal
+        has_trait = RI_vanguard_trait
+        has_trait = RI_guard_trait
+        has_trait = RI_defender_trait
+        has_trait = RI_sniper_trait
+        has_trait = RI_caster_trait
+        has_trait = RI_medic_trait
+        has_trait = RI_supporter_trait
+        has_trait = RI_specialist_trait
+    }
+}
+# 2D 立绘总开关（启用 2D 体系后供 portrait modifier 使用；未放立绘前不设置全局变量）
+RI_2D_portrait_trigger = {
+    has_global_variable = RI_2D_portrait_enabled
+    RI_operator_trigger = yes
+}
+# 存在尚未被招募的干员
+RI_exist_operator = {
+    custom_tooltip = {
+        text = RI_exist_operator_tooltip
+        OR = {
+            NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_amiya_01_trait_leader } }
+        }
+    }
+}
