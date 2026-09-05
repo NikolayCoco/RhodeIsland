@@ -161,7 +161,10 @@ RI_recruit_operator = {
 	}
 
 	allow = {
-		scope:actor = { var:RI_Orundum >= 3000 }
+		scope:actor = {
+			has_variable = RI_Orundum
+			var:RI_Orundum >= 3000
+		}
 		RI_exist_operator = yes
 	}
 
@@ -192,6 +195,7 @@ RI_recruit_pop = {
 
 	allow = {
 		scope:actor = {
+			has_variable = RI_Orundum
 			var:RI_Orundum >= 3000
 			any_owned_location = {
 				has_building =  building_type:RI_rhodes_building
@@ -248,7 +252,10 @@ RI_back_to_gold = {
 	}
 
 	allow = {
-		scope:actor = { var:RI_Orundum >= 3000 }
+		scope:actor = {
+			has_variable = RI_Orundum
+			var:RI_Orundum >= 3000
+		}
 	}
 
 	effect = {
