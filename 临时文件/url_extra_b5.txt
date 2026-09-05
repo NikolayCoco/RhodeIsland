@@ -1,0 +1,1 @@
+﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=和弦|哈洛德|哈蒂娅|响石|嘉辛塔|四月|图耶|圣约送葬人|圣聆初雪|坚雷|埃拉托|埃癸斯|塑心|塞雷娅|复奏&format=json&formatversion=2

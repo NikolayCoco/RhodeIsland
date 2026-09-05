@@ -1,0 +1,1 @@
+﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=诺威尔|调香师|谜图|谬因|豆苗|贝娜|贝洛内|贾维|赤冬|赤刃明霄陈|赫德雷|赫拉格|赫默|跃跃|车尔尼|达格达|远山|远牙|迷迭香|送葬人|逻各斯|遥|郁金香|郁金香(卫戍协议)|酒神|酸糖|重岳|野鬃|钼铅|铃兰|铅踝|铎铃|银灰|铸铁|锏|锡人|锡兰|闪击|闪灵|阿|阿兰娜|阿斯卡纶|阿消|阿米娅|阿米娅(医疗)|阿米娅(近卫)&format=json&formatversion=2

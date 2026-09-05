@@ -1,0 +1,1 @@
+﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=万顷|三角初华|丰川祥子|乌啾|乌尔比安|乌有|九色鹿|予愿安洁莉娜|云迹|仇白|令|伊内丝|休谟斯|伯塔尼|伺夜&format=json&formatversion=2

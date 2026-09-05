@@ -1,0 +1,1 @@
+﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=豆苗|贝娜|贝洛内|贾维|赤冬|赤刃明霄陈|赫德雷|赫拉格|跃跃|车尔尼|达格达|远牙|迷迭香|送葬人|逻各斯&format=json&formatversion=2

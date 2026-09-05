@@ -1,0 +1,1 @@
+﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=空弦|空构|空爆|絮雨|红云|红隼|纯烬艾雅法拉|结城理|绮良|维什戴尔|维伊|维娜·维多利亚|维荻|缄默德克萨斯|缇缇&format=json&formatversion=2

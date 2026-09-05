@@ -1,0 +1,1 @@
+﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=暴行|暴雨|月禾|月见夜|望|末药|机械师|杏仁|杜宾|杜林|杰克|杰西卡|松果|松桐|极光|极境|林|柏喙|格劳克斯|格拉尼|格雷伊|桃金娘|桑葚|梅|梅尔|梓兰|棘刺|森蚺|森西|槐琥|歌蕾蒂娅|止颂|正义骑士号|死芒|水月|水灯心|泡普卡|泡泡|波卜|波登可|泥岩|泰拉大陆调查团|洋灰|洛洛|流明|流星&format=json&formatversion=2

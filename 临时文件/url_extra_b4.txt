@@ -1,0 +1,1 @@
+﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=刺玫|刻俄柏|刻刀|医生|协律|卡夫卡|卡涅利安|卡达|历阵锐枪芬|双月|可露希尔|史尔特尔|号角|司霆惊蛰|吉星&format=json&formatversion=2

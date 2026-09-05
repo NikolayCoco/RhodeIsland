@@ -1,0 +1,1 @@
+﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=领主·Sharp|风丸|风笛|风絮|骋风|魔王|鸿雪|麒麟R夜刀|黍|黑键|齐尔查克|龙舌兰&format=json&formatversion=2

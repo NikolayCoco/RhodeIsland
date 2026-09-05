@@ -1,0 +1,1 @@
+﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=年|幽灵鲨|异客|弑君者|引星棘刺|归溟幽灵鲨|录武官|微风|德克萨斯|忍冬|怒潮凛冬|惊蛰|慑砂|慕斯|战车|截云|戴菲恩|承曦格雷伊|折光|折桠|拉普兰德|拜松|掠风|推进之王|提丰|摆渡人|摩根|撷英调香师|斑点|斥罪|斩业星熊|断崖|断罪者|斯卡蒂|新约能天使|早露|时隙|明椒|星极|星源|星熊|晓歌|普罗旺斯|暗索|暮落|暮落&format=json&formatversion=2

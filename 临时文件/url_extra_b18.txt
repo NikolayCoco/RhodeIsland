@@ -1,0 +1,1 @@
+﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=苍苔|苏苏洛|若叶睦|苦艾|荒芜拉普兰德|莎草|莫斯提马|莱伊|莱恩哈特|莱欧斯|菲亚梅塔|菲莱|蒂比|蕾缪安|薄绿&format=json&formatversion=2

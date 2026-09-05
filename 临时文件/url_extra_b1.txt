@@ -1,0 +1,1 @@
+﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=CONFESS-47|Friston-3|GALLUS²|Mechanist(卫戍协议)|Misery(卫戍协议)|Miss.Christine|Mon3tr|PhonoR-0|Pith(卫戍协议)|Raidian(卫戍协议)|Sharp(卫戍协议)|Stormeye(卫戍协议)|Touch|Touch(卫戍协议)|U-Official&format=json&formatversion=2

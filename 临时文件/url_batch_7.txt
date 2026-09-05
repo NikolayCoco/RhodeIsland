@@ -1,0 +1,1 @@
+﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=琳琅诗怀雅|琴柳|瑕光|瑰盐|电弧|白金|白铁|白雪|白面鸮|百炼嘉维尔|盟约·辅助干员|真理|真言|矩|石棉|石英|砾|祐天寺若麦|稀音|空|空弦|空构|空爆|米格鲁|絮雨|红|红云|红豆|红隼|纯烬艾雅法拉|结城理|绮良|维什戴尔|维伊|维娜·维多利亚|维荻|缄默德克萨斯|缇缇|缠丸|缪尔赛思|罗宾|罗小黑|罗德岛隐秘队|罗比菈塔|羽毛笔|翎羽&format=json&formatversion=2
