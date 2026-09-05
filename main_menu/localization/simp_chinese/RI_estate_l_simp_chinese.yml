@@ -32,7 +32,7 @@ l_simp_chinese:
  ri_estate_caster: "重用术师干员"
  ri_estate_caster_desc: "术师干员精通源石技艺，能以法术撕裂战线。他们的研究可以启发我们的科研，并增强对坚固目标的破坏力。"
  ri_estate_medic: "重用医疗干员"
- ri_estate_medic_desc: "医疗干员救死扶伤，是罗德岛制药公司的骄傲。他们的医术可以加速恢复、减少病痛与伤亡带来的损失。"
+ ri_estate_medic_desc: "医疗干员救死扶伤，是罗德岛制药公司的骄傲。他们的医术可以提高我们对疫病的抵抗力、加速创伤与病痛的恢复，让我们的部队与子民更加健康，地方更加繁荣。"
  ri_estate_supporter: "重用辅助干员"
  ri_estate_supporter_desc: "辅助干员能操控战局、增益友军、削弱敌人。他们的战术视野有助于我们的外交与整合事业。"
  ri_estate_specialist: "重用特种干员"

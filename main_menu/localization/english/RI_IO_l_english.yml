@@ -1,10 +1,10 @@
 l_english:
  RI_rhodes_building: "Rhodes Island"
- RI_rhodes_building_desc: "\"Welcome to Rhodes Island.\"\n#G A foothold we have established beyond Terra. Our Operators will help us tighten control over the land.#!"
- RI_rhodes_maintenance: "Operator Quarters"
+ RI_rhodes_building_desc: "\"Welcome to Rhodes Island.\"\n#G A medical outpost of Rhodes Island Pharmaceuticals. Our Operators are stationed here, warding off plague and easing the burdens of daily life in the region.#!"
+ RI_rhodes_maintenance: "Medical Garrison"
  RI_rhodes_IO: "Rhodes Island"
  RI_rhodes_IO_desc: "#italic \"A corporation, and also a small moving city.\"#!"
- RI_rhodes_desc: "Rhodes Island Pharmaceuticals has made contact with us. Through them we can recruit Operators from Terra to serve our country."
+ RI_rhodes_desc: "Rhodes Island Pharmaceuticals has made contact with us. Among their Operators are physicians who save the dying, veterans of countless battles, and masterminds of strategy - all willing to serve our country and shield our people from plague and war."
  RI_rhodes_IO_hint_title: "$RI_events.1.title$"
  RI_rhodes_IO_hint_desc: "$RI_events.1.desc$"
  RI_Orundum: "Orundum"

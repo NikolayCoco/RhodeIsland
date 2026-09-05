@@ -15,6 +15,8 @@ RI_rhodes_IO = {
     modifier = {
         ri_estate_target_satisfaction = 0.05
         global_ri_estate_power = 0.5
+        global_disease_resistance = 0.1
+        global_monthly_prosperity = 0.0005
         gender_equality = yes
     }
 
