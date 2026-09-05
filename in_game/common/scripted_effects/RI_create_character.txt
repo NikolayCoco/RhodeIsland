@@ -65,7 +65,7 @@ RI_create_operator_amiya = {
         immortal = no
         profession = caster
         female_bool = yes
-        ability_level = 100
+        ability_level = 95
     }
 }
 
