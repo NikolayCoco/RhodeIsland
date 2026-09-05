@@ -1,5 +1,5 @@
-# 月卡：立即 1080（6 源石），此后 30 个月每月 +200
-RI_buy_monthcard = {
+# 月卡（DvT 对应 AG_Pay_30）：立即 1080（6 源石），此后 30 个月每月 +200
+RI_Pay_30 = {
 	type = internationalorganization
 	show_in_gui_list = no
 
@@ -25,14 +25,14 @@ RI_buy_monthcard = {
 		scope:actor = {
 			add_gold = -300
 			custom_tooltip = {
-				text = RI_buy_monthcard_tooltip_1
+				text = RI_Pay_30_tooltip_1
 				change_variable = {
 					name = RI_Orundum
 					add = 1080
 				}
 			}
 			custom_tooltip = {
-				text = RI_buy_monthcard_tooltip_2
+				text = RI_Pay_30_tooltip_2
 				set_variable = {
 					name = RI_MonthCard_months
 					value = 0
@@ -46,76 +46,8 @@ RI_buy_monthcard = {
 	}
 }
 
-# 源石开采 ￥30（双倍）: 12 源石 = 2160 玉
-RI_mine_30 = {
-	type = internationalorganization
-	show_in_gui_list = no
-
-	automation_tick = never
-	automation_tick_frequency = 12
-	
-	potential = {
-		
-	}
-
-	allow = {
-		scope:actor = { gold >=300 }
-	}
-
-	effect = {
-		scope:actor = {
-			add_gold = -300
-			custom_tooltip = {
-				text = RI_mine_30_tooltip
-				change_variable = {
-					name = RI_Orundum
-					add = 2160
-				}
-			}
-		}
-	}
-
-	ai_will_do = {
-		value = 0
-	}
-}
-
-# 源石开采 ￥198（双倍）: 80 源石 = 14400 玉
-RI_mine_198 = {
-	type = internationalorganization
-	show_in_gui_list = no
-
-	automation_tick = never
-	automation_tick_frequency = 12
-	
-	potential = {
-		
-	}
-
-	allow = {
-		scope:actor = { gold >=1980 }
-	}
-
-	effect = {
-		scope:actor = {
-			add_gold = -1980
-			custom_tooltip = {
-				text = RI_mine_198_tooltip
-				change_variable = {
-					name = RI_Orundum
-					add = 14400
-				}
-			}
-		}
-	}
-
-	ai_will_do = {
-		value = 0
-	}
-}
-
-# 源石开采 ￥648（双倍）: 260 源石 = 46800 玉
-RI_mine_648 = {
+# 源石开采 ￥648（恒按首充双倍）: 260 源石 = 46800 玉（DvT 对应 AG_Pay_648）
+RI_Pay_648 = {
 	type = internationalorganization
 	show_in_gui_list = no
 
@@ -134,7 +66,7 @@ RI_mine_648 = {
 		scope:actor = {
 			add_gold = -6480
 			custom_tooltip = {
-				text = RI_mine_648_tooltip
+				text = RI_Pay_648_tooltip
 				change_variable = {
 					name = RI_Orundum
 					add = 46800
@@ -148,8 +80,8 @@ RI_mine_648 = {
 	}
 }
 
-# 干员寻访：3000 玉随机获得一名干员
-RI_recruit_operator = {
+# 干员寻访：3000 玉随机获得一名干员（DvT 对应 AG_create_character）
+RI_create_character = {
 	type = internationalorganization
 	show_in_gui_list = no
 
@@ -181,8 +113,8 @@ RI_recruit_operator = {
 	}
 }
 
-# 干员登记：3000 玉向罗德岛补充 10 名干员（0.01）
-RI_recruit_pop = {
+# 干员登记：3000 玉向罗德岛补充 10 名干员（0.01）（DvT 对应 AG_create_pop）
+RI_create_pop = {
 	type = internationalorganization
 	show_in_gui_list = no
 
@@ -239,8 +171,8 @@ RI_recruit_pop = {
 	}
 }
 
-# 合成玉回兑龙门币
-RI_back_to_gold = {
+# 合成玉回兑龙门币（DvT 对应 AG_Primogem_for_golden）
+RI_Orundum_for_golden = {
 	type = internationalorganization
 	show_in_gui_list = no
 

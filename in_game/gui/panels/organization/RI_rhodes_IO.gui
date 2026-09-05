@@ -61,11 +61,11 @@ organization_panel = {
     blockoverride "organization_main_actions_extra" {
 		action_button_diamond = { # 月卡
 			size = {470 30}
-			title = "RI_buy_monthcard"
-			text = "RI_buy_monthcard"
+			title = "RI_Pay_30"
+			text = "RI_Pay_30"
 			actor = "[InternationalOrganizationsView.GetPlayer]"
 			left_action = {
-				action_name = "RI_buy_monthcard"
+				action_name = "RI_Pay_30"
 			}
             tooltipwidget = {
                 using = action_tooltip_pop_out
@@ -77,49 +77,13 @@ organization_panel = {
 				}
             }
 		}
-        action_button_diamond = { # 源石开采30
+        action_button_diamond = { # 源石开采
 			size = {470 30}
-			title = "RI_mine_30"
-			text = "RI_mine_30"
+			title = "RI_Pay_648"
+			text = "RI_Pay_648"
 			actor = "[InternationalOrganizationsView.GetPlayer]"
 			left_action = {
-				action_name = "RI_mine_30"
-			}
-			tooltipwidget = {
-                using = action_tooltip_pop_out
-				blockoverride "title_icon" {
-					icon = {
-						using = tooltip_title_icon_size
-						texture = "gfx/interface/icons/flat_icons/gold.dds"
-					}
-				}
-            }
-		}
-        action_button_diamond = { # 源石开采198
-			size = {470 30}
-			title = "RI_mine_198"
-			text = "RI_mine_198"
-			actor = "[InternationalOrganizationsView.GetPlayer]"
-			left_action = {
-				action_name = "RI_mine_198"
-			}
-			tooltipwidget = {
-                using = action_tooltip_pop_out
-				blockoverride "title_icon" {
-					icon = {
-						using = tooltip_title_icon_size
-						texture = "gfx/interface/icons/flat_icons/gold.dds"
-					}
-				}
-            }
-		}
-        action_button_diamond = { # 源石开采648
-			size = {470 30}
-			title = "RI_mine_648"
-			text = "RI_mine_648"
-			actor = "[InternationalOrganizationsView.GetPlayer]"
-			left_action = {
-				action_name = "RI_mine_648"
+				action_name = "RI_Pay_648"
 			}
 			tooltipwidget = {
                 using = action_tooltip_pop_out
@@ -133,11 +97,11 @@ organization_panel = {
 		}
         action_button_diamond = { # 干员寻访
 			size = {470 30}
-			title = "RI_recruit_operator"
-			text = "RI_recruit_operator"
+			title = "RI_create_character"
+			text = "RI_create_character"
 			actor = "[InternationalOrganizationsView.GetPlayer]"
 			left_action = {
-				action_name = "RI_recruit_operator"
+				action_name = "RI_create_character"
 			}
 			tooltipwidget = {
                 using = action_tooltip_pop_out
@@ -151,11 +115,11 @@ organization_panel = {
 		}
         action_button_diamond = { # 干员登记
 			size = {470 30}
-			title = "RI_recruit_pop"
-			text = "RI_recruit_pop"
+			title = "RI_create_pop"
+			text = "RI_create_pop"
 			actor = "[InternationalOrganizationsView.GetPlayer]"
 			left_action = {
-				action_name = "RI_recruit_pop"
+				action_name = "RI_create_pop"
 			}
 			tooltipwidget = {
                 using = action_tooltip_pop_out
@@ -169,11 +133,11 @@ organization_panel = {
 		}
         action_button_diamond = { # 回兑
 			size = {470 30}
-			title = "RI_back_to_gold"
-			text = "RI_back_to_gold"
+			title = "RI_Orundum_for_golden"
+			text = "RI_Orundum_for_golden"
 			actor = "[InternationalOrganizationsView.GetPlayer]"
 			left_action = {
-				action_name = "RI_back_to_gold"
+				action_name = "RI_Orundum_for_golden"
 			}
 			tooltipwidget = {
                 using = action_tooltip_pop_out
