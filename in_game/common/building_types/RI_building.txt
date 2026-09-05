@@ -33,8 +33,9 @@ RI_rhodes_building = { # Building Types
     } # <trigger> can the building be built in the location (root = location)
 
 	# 罗德岛据点在当地驻有医疗干员：防疫（抗病）+ 日常（带动地方安宁与生计）
+	# 数值对齐原版顶级医疗建筑（0.33）并略高：0.35，无副作用（pest_house 0.3 会带 +unrest）
 	modifier = {
-        local_disease_resistance = 0.2
+        local_disease_resistance = 0.35
         local_monthly_prosperity = 0.0005
         local_ri_estate_power = 0.5
     } # <modifier> modifier applied to the location
@@ -43,7 +44,7 @@ RI_rhodes_building = { # Building Types
     capital_country_modifier = {
         ri_estate_target_satisfaction = 0.05
         global_ri_estate_power = 0.5
-        global_disease_resistance = 0.05
+        global_disease_resistance = 0.1
         global_monthly_prosperity = 0.0005
 	} # <modifier> modifier applied to the country if built in the capital
 
