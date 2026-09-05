@@ -1,7 +1,7 @@
 ﻿l_english:
- ri_estate: "Operators"
+ ri_estate: "Rhodes Island Operators"
  ri_estate_desc: "They come from Terra - a world shrouded in Originium and Catastrophes. Some bear the burden of Oripathy, others carry their own pasts, yet all have chosen to walk with Rhodes Island.\nNow they cross worlds to stand beside us, offering their skills and loyalty to our country."
- ri_pop: "Operator"
+ ri_pop: "Rhodes Island Operator"
  ri_pop_desc: "Operators from Rhodes Island, hailing from Terra."
  MODIFIER_TYPE_NAME_ri_estate_target_satisfaction: "$ri_estate$ Satisfaction Equilibrium"
  MODIFIER_TYPE_DESC_ri_estate_target_satisfaction: "Affects the [estate_satisfaction_equilibrium|e] of the $ri_estate$ [country|e]."
