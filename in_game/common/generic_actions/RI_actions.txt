@@ -1,4 +1,4 @@
-﻿# 月卡：立即 1080（6 源石），此后 30 个月每月 +200
+# 月卡：立即 1080（6 源石），此后 30 个月每月 +200
 RI_buy_monthcard = {
 	type = internationalorganization
 	show_in_gui_list = no

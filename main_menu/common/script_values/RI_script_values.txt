@@ -1,1 +1,1 @@
-﻿RI_rhodes_employment = 0.1
+RI_rhodes_employment = 0.1

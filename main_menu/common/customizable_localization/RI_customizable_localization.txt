@@ -1,4 +1,4 @@
-﻿ri_estate = {
+ri_estate = {
 	type = country
 
 	text = {

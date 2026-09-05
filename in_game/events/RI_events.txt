@@ -1,4 +1,4 @@
-﻿namespace = RI_events
+namespace = RI_events
 
 RI_events.1 = {
 	type = country_event

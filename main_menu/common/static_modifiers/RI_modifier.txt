@@ -1,4 +1,4 @@
-﻿RI_start = {
+RI_start = {
     game_data = {
 	    category = country
     }

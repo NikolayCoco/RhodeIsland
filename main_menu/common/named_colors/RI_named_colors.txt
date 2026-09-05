@@ -1,4 +1,4 @@
-﻿colors = {
+colors = {
     RI_main_color = rgb { 32 36 44 }
 
     # 罗德岛/泰拉主题色（占位，可用时替换为明日方舟主色）

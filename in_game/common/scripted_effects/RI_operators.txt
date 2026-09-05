@@ -1,4 +1,4 @@
-﻿RI_create_operator_c12fce = {
+RI_create_operator_c12fce = {
 	RI_create_operator = {
 		code = c12fce
 		nameF = nameF_c12fce

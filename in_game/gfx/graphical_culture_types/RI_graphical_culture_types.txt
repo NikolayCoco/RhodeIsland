@@ -1,4 +1,4 @@
-﻿terra_gfx = {
+terra_gfx = {
 	priority = 1000
 	culture_tag = terra_gfx
 }

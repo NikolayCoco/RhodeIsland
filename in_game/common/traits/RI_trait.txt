@@ -1,4 +1,4 @@
-﻿# ======== 八职业标签特质（category = ruler，纯标签 + 小占位修正） ========
+# ======== 八职业标签特质（category = ruler，纯标签 + 小占位修正） ========
 RI_vanguard_trait = { # 先锋
 	category = ruler
 	allow = { always = yes }

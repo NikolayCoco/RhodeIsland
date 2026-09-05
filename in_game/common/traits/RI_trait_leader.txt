@@ -1,2 +1,2 @@
-﻿# ======== 干员将领特质（category = general/admiral，每名干员一条 _01_trait_leader） ========
+# ======== 干员将领特质（category = general/admiral，每名干员一条 _01_trait_leader） ========
 # 定义见 RI_operator_traits_leader.txt（M2 生成 431 实装干员）

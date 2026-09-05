@@ -1,4 +1,4 @@
-﻿ri_estate_base = {
+ri_estate_base = {
     estate = ri_estate
 
     potential = {

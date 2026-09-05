@@ -1,4 +1,4 @@
-﻿RI_rhodes_IO = {
+RI_rhodes_IO = {
     has_target = no
     unique = yes
     has_leader_country = no

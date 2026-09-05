@@ -1,4 +1,4 @@
-﻿RI_rhodes_building = { # Building Types
+RI_rhodes_building = { # Building Types
 	pop_type = ri_pop # <pop type> the pop type employed in this building
 
     category = government_category # <building category> building category tag

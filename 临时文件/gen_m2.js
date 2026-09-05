@@ -115,8 +115,8 @@ ${existBuf}
 `;
 
 const BOM = Buffer.from([0xEF, 0xBB, 0xBF]);
-// 全部生成文件带 BOM 写（EU5 要求 UTF-8 BOM，DvT 同款）
-const w = (p, s) => fs.writeFileSync(path.join(MOD, p), Buffer.concat([BOM, Buffer.from(s, 'utf8')]));
+// EU5 仅本地化 yml 需要 UTF-8 BOM；脚本 txt 必须无 BOM（否则首 token 解析失败）
+const w = (p, s, isYml) => fs.writeFileSync(path.join(MOD, p), isYml ? Buffer.concat([BOM, Buffer.from(s, 'utf8')]) : Buffer.from(s, 'utf8'));
 w('in_game/common/traits/RI_operator_traits.txt', traitBuf);
 w('in_game/common/traits/RI_operator_traits_leader.txt', leaderBuf);
 w('in_game/common/traits/RI_belong_traits.txt', belongBuf);
@@ -126,8 +126,8 @@ w('临时文件/年龄档位表.tsv', ageNoteBuf);
 
 const sortZh = Object.keys(locZh).sort().map(k => ` ${k}: "${locZh[k]}"`).join('\n');
 const sortEn = Object.keys(locEn).sort().map(k => ` ${k}: "${locEn[k]}"`).join('\n');
-w('main_menu/localization/simp_chinese/RI_operators_l_simp_chinese.yml', 'l_simp_chinese:\n' + sortZh + '\n');
-w('main_menu/localization/english/RI_operators_l_english.yml', 'l_english:\n' + sortEn + '\n');
+w('main_menu/localization/simp_chinese/RI_operators_l_simp_chinese.yml', 'l_simp_chinese:\n' + sortZh + '\n', true);
+w('main_menu/localization/english/RI_operators_l_english.yml', 'l_english:\n' + sortEn + '\n', true);
 
 console.log('干员数:', rows.length);
 console.log('random 项:', (randomBuf.match(/RI_create_operator_/g) || []).length, ' exist OR 项:', (existBuf.match(/any_in_global_list/g) || []).length);

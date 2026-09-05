@@ -1,4 +1,4 @@
-﻿# 通用干员建造器：建号 -> 特质 -> 基底修正 -> 王朝 -> 首都附送 1 干员 pop -> 演出事件 -> 登记全局列表
+# 通用干员建造器：建号 -> 特质 -> 基底修正 -> 王朝 -> 首都附送 1 干员 pop -> 演出事件 -> 登记全局列表
 # 注意：create_character 内部不可写 if/limit（报 untyped trigger），所有条件分支移到 scope:target_character 执行
 RI_create_operator = {
 	create_character = {

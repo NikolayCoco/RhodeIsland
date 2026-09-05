@@ -1,2 +1,2 @@
-﻿# 泰拉（Terra）
+# 泰拉（Terra）
 terra_group = { }

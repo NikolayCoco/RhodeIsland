@@ -1,4 +1,4 @@
-﻿# 该角色是否是一名「干员」（泰拉来客）
+# 该角色是否是一名「干员」（泰拉来客）
 RI_operator_trigger = {
     OR = {
         has_character_modifier = RI_character_base_modifier

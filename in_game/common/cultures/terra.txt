@@ -1,4 +1,4 @@
-﻿terra_culture = { # 泰拉
+terra_culture = { # 泰拉
 	language = common_language
 	
 	color = RI_main_color

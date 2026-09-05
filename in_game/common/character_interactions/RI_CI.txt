@@ -1,4 +1,4 @@
-﻿RI_CI_can_marry = {
+RI_CI_can_marry = {
     message = no                   # Show notification
     on_own_nation = yes             # Can be used within own nation
 

@@ -1,4 +1,4 @@
-﻿ri_pop_demand = {
+ri_pop_demand = {
     category = pop_needs
     hidden = yes
 }
