@@ -1,0 +1,7337 @@
+RI_create_operator_c12fce = {
+	RI_create_operator = {
+		code = c12fce
+		nameF = nameF_c12fce
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 70
+	}
+}
+RI_create_operator_cast3 = {
+	RI_create_operator = {
+		code = cast3
+		nameF = nameF_cast3
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 40
+	}
+}
+RI_create_operator_confes = {
+	RI_create_operator = {
+		code = confes
+		nameF = nameF_confes
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Laterano
+		female_bool = no
+		ability_level = 40
+	}
+}
+RI_create_operator_frston = {
+	RI_create_operator = {
+		code = frston
+		nameF = nameF_frston
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 40
+	}
+}
+RI_create_operator_gallus = {
+	RI_create_operator = {
+		code = gallus
+		nameF = nameF_gallus
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 40
+	}
+}
+RI_create_operator_medic2 = {
+	RI_create_operator = {
+		code = medic2
+		nameF = nameF_medic2
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = medic
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 40
+	}
+}
+RI_create_operator_christ = {
+	RI_create_operator = {
+		code = christ
+		nameF = nameF_christ
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_monstr = {
+	RI_create_operator = {
+		code = monstr
+		nameF = nameF_monstr
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = medic
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_phonor = {
+	RI_create_operator = {
+		code = phonor
+		nameF = nameF_phonor
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 40
+	}
+}
+RI_create_operator_therex = {
+	RI_create_operator = {
+		code = therex
+		nameF = nameF_therex
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 40
+	}
+}
+RI_create_operator_ulika = {
+	RI_create_operator = {
+		code = ulika
+		nameF = nameF_ulika
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 40
+	}
+}
+RI_create_operator_cqbw = {
+	RI_create_operator = {
+		code = cqbw
+		nameF = nameF_cqbw
+		nameL = nameL_Babel
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_haak = {
+	RI_create_operator = {
+		code = haak
+		nameF = nameF_haak
+		nameL = nameL_LeesAgency
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Yan
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_alanna = {
+	RI_create_operator = {
+		code = alanna
+		nameF = nameF_alanna
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = RimBilliton
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_aroma = {
+	RI_create_operator = {
+		code = aroma
+		nameF = nameF_aroma
+		nameL = nameL_Siracusa
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Siracusa
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_amiya = {
+	RI_create_operator = {
+		code = amiya
+		nameF = nameF_amiya
+		nameL = nameL_RhodesIsland
+		age = 16 # 官方16岁(少年档)
+		immortal = no
+		profession = caster
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_amiya2 = {
+	RI_create_operator = {
+		code = amiya2
+		nameF = nameF_amiya2
+		nameL = nameL_RhodesIsland
+		age = 16 # 阿米娅(少年档)
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_amiya3 = {
+	RI_create_operator = {
+		code = amiya3
+		nameF = nameF_amiya3
+		nameL = nameL_RhodesIsland
+		age = 16 # 阿米娅(少年档)
+		immortal = no
+		profession = medic
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_ascln = {
+	RI_create_operator = {
+		code = ascln
+		nameF = nameF_ascln
+		nameL = nameL_SWEEP
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_sqrrel = {
+	RI_create_operator = {
+		code = sqrrel
+		nameF = nameF_sqrrel
+		nameL = nameL_Lungmen
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Yan
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_aigis = {
+	RI_create_operator = {
+		code = aigis
+		nameF = nameF_aigis
+		nameL = nameL_SEES
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_erato = {
+	RI_create_operator = {
+		code = erato
+		nameF = nameF_erato
+		nameL = nameL_Minos
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Minos
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_ela = {
+	RI_create_operator = {
+		code = ela
+		nameF = nameF_ela
+		nameL = nameL_RainbowTeam
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_irene = {
+	RI_create_operator = {
+		code = irene
+		nameF = nameF_irene
+		nameL = nameL_Iberia
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Iberia
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_estell = {
+	RI_create_operator = {
+		code = estell
+		nameF = nameF_estell
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Sargon
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_amgoat = {
+	RI_create_operator = {
+		code = amgoat
+		nameF = nameF_amgoat
+		nameL = nameL_Leithanien
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Leithanien
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_iris = {
+	RI_create_operator = {
+		code = iris
+		nameF = nameF_iris
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_glaze = {
+	RI_create_operator = {
+		code = glaze
+		nameF = nameF_glaze
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Laterano
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_adnach = {
+	RI_create_operator = {
+		code = adnach
+		nameF = nameF_adnach
+		nameL = nameL_ReserveA4
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 80
+	}
+}
+RI_create_operator_aglina = {
+	RI_create_operator = {
+		code = aglina
+		nameF = nameF_aglina
+		nameL = nameL_Siracusa
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Siracusa
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_ansel = {
+	RI_create_operator = {
+		code = ansel
+		nameF = nameF_ansel
+		nameL = nameL_ReserveA4
+		age = 20
+		immortal = no
+		profession = medic
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 80
+	}
+}
+RI_create_operator_cuttle = {
+	RI_create_operator = {
+		code = cuttle
+		nameF = nameF_cuttle
+		nameL = nameL_AbyssalHunters
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Aegir
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_rope = {
+	RI_create_operator = {
+		code = rope
+		nameF = nameF_rope
+		nameL = nameL_Lungmen
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Yan
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_odda = {
+	RI_create_operator = {
+		code = odda
+		nameF = nameF_odda
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_aosta = {
+	RI_create_operator = {
+		code = aosta
+		nameF = nameF_aosta
+		nameL = nameL_ChiaveGang
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Siracusa
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_tmoris = {
+	RI_create_operator = {
+		code = tmoris
+		nameF = nameF_tmoris
+		nameL = nameL_AveMujica
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_platnm = {
+	RI_create_operator = {
+		code = platnm
+		nameF = nameF_platnm
+		nameL = nameL_Kazimierz
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Kazimierz
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_plosis = {
+	RI_create_operator = {
+		code = plosis
+		nameF = nameF_plosis
+		nameL = nameL_RhineLab
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_ironmn = {
+	RI_create_operator = {
+		code = ironmn
+		nameF = nameF_ironmn
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Victoria
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_yuki = {
+	RI_create_operator = {
+		code = yuki
+		nameF = nameF_yuki
+		nameL = nameL_Higashi
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Higashi
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_gvial2 = {
+	RI_create_operator = {
+		code = gvial2
+		nameF = nameF_gvial2
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_bibeak = {
+	RI_create_operator = {
+		code = bibeak
+		nameF = nameF_bibeak
+		nameL = nameL_Sami
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Sami
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_varkis = {
+	RI_create_operator = {
+		code = varkis
+		nameF = nameF_varkis
+		nameL = nameL_Minos
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Minos
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_bison = {
+	RI_create_operator = {
+		code = bison
+		nameF = nameF_bison
+		nameL = nameL_Lungmen
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Yan
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_spot = {
+	RI_create_operator = {
+		code = spot
+		nameF = nameF_spot
+		nameL = nameL_ReserveA6
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 80
+	}
+}
+RI_create_operator_mint = {
+	RI_create_operator = {
+		code = mint
+		nameF = nameF_mint
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_savage = {
+	RI_create_operator = {
+		code = savage
+		nameF = nameF_savage
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RimBilliton
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_zebra = {
+	RI_create_operator = {
+		code = zebra
+		nameF = nameF_zebra
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_demetr = {
+	RI_create_operator = {
+		code = demetr
+		nameF = nameF_demetr
+		nameL = nameL_Siracusa
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Siracusa
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_bena = {
+	RI_create_operator = {
+		code = bena
+		nameF = nameF_bena
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_sophia = {
+	RI_create_operator = {
+		code = sophia
+		nameF = nameF_sophia
+		nameL = nameL_Kazimierz
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Kazimierz
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_coldst = {
+	RI_create_operator = {
+		code = coldst
+		nameF = nameF_coldst
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_bobb = {
+	RI_create_operator = {
+		code = bobb
+		nameF = nameF_bobb
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Columbia
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_podego = {
+	RI_create_operator = {
+		code = podego
+		nameF = nameF_podego
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_botany = {
+	RI_create_operator = {
+		code = botany
+		nameF = nameF_botany
+		nameL = nameL_Ursus
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Ursus
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_pudd = {
+	RI_create_operator = {
+		code = pudd
+		nameF = nameF_pudd
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Columbia
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_broca = {
+	RI_create_operator = {
+		code = broca
+		nameF = nameF_broca
+		nameL = nameL_ChiaveGang
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Siracusa
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_talr = {
+	RI_create_operator = {
+		code = talr
+		nameF = nameF_talr
+		nameL = nameL_Siracusa
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Siracusa
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_bryota = {
+	RI_create_operator = {
+		code = bryota
+		nameF = nameF_bryota
+		nameL = nameL_Siesta
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Columbia
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_gyuki = {
+	RI_create_operator = {
+		code = gyuki
+		nameF = nameF_gyuki
+		nameL = nameL_Higashi
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Higashi
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_pianst = {
+	RI_create_operator = {
+		code = pianst
+		nameF = nameF_pianst
+		nameL = nameL_Leithanien
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Leithanien
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_chen = {
+	RI_create_operator = {
+		code = chen
+		nameF = nameF_chen
+		nameL = nameL_LungmenGuard
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_greyy2 = {
+	RI_create_operator = {
+		code = greyy2
+		nameF = nameF_greyy2
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_gdglow = {
+	RI_create_operator = {
+		code = gdglow
+		nameF = nameF_gdglow
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Victoria
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_wscoot = {
+	RI_create_operator = {
+		code = wscoot
+		nameF = nameF_wscoot
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Yan
+		female_bool = no
+		ability_level = 85
+	}
+}
+RI_create_operator_judge = {
+	RI_create_operator = {
+		code = judge
+		nameF = nameF_judge
+		nameL = nameL_Siracusa
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Siracusa
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_akafyu = {
+	RI_create_operator = {
+		code = akafyu
+		nameF = nameF_akafyu
+		nameL = nameL_Higashi
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Higashi
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_chen3 = {
+	RI_create_operator = {
+		code = chen3
+		nameF = nameF_chen3
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_qiubai = {
+	RI_create_operator = {
+		code = qiubai
+		nameF = nameF_qiubai
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_slbell = {
+	RI_create_operator = {
+		code = slbell
+		nameF = nameF_slbell
+		nameL = nameL_Kjerag
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Kjerag
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_agoat2 = {
+	RI_create_operator = {
+		code = agoat2
+		nameF = nameF_agoat2
+		nameL = nameL_Leithanien
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Leithanien
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_vigil = {
+	RI_create_operator = {
+		code = vigil
+		nameF = nameF_vigil
+		nameL = nameL_Siracusa
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Siracusa
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_vendla = {
+	RI_create_operator = {
+		code = vendla
+		nameF = nameF_vendla
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_slent2 = {
+	RI_create_operator = {
+		code = slent2
+		nameF = nameF_slent2
+		nameL = nameL_RhineLab
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Columbia
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_saga = {
+	RI_create_operator = {
+		code = saga
+		nameF = nameF_saga
+		nameL = nameL_Higashi
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Higashi
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_dagda = {
+	RI_create_operator = {
+		code = dagda
+		nameF = nameF_dagda
+		nameL = nameL_GlasgowGang
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_delphn = {
+	RI_create_operator = {
+		code = delphn
+		nameF = nameF_delphn
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_provs = {
+	RI_create_operator = {
+		code = provs
+		nameF = nameF_provs
+		nameL = nameL_Kazimierz
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Kazimierz
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_fuze = {
+	RI_create_operator = {
+		code = fuze
+		nameF = nameF_fuze
+		nameL = nameL_RainbowTeam
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_texas = {
+	RI_create_operator = {
+		code = texas
+		nameF = nameF_texas
+		nameL = nameL_PenguinLogistics
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Yan
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_skgoat = {
+	RI_create_operator = {
+		code = skgoat
+		nameF = nameF_skgoat
+		nameL = nameL_Leithanien
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Leithanien
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_jesca2 = {
+	RI_create_operator = {
+		code = jesca2
+		nameF = nameF_jesca2
+		nameL = nameL_Blacksteel
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Columbia
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_tippi = {
+	RI_create_operator = {
+		code = tippi
+		nameF = nameF_tippi
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_radian = {
+	RI_create_operator = {
+		code = radian
+		nameF = nameF_radian
+		nameL = nameL_RhodesElite
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_flower = {
+	RI_create_operator = {
+		code = flower
+		nameF = nameF_flower
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = medic
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_wintim = {
+	RI_create_operator = {
+		code = wintim
+		nameF = nameF_wintim
+		nameL = nameL_Ursus
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Ursus
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_bstalk = {
+	RI_create_operator = {
+		code = bstalk
+		nameF = nameF_bstalk
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Columbia
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_doberm = {
+	RI_create_operator = {
+		code = doberm
+		nameF = nameF_doberm
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_durin = {
+	RI_create_operator = {
+		code = durin
+		nameF = nameF_durin
+		nameL = nameL_OpTeamA4
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 70
+	}
+}
+RI_create_operator_mitm = {
+	RI_create_operator = {
+		code = mitm
+		nameF = nameF_mitm
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_ayer = {
+	RI_create_operator = {
+		code = ayer
+		nameF = nameF_ayer
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RimBilliton
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_peacok = {
+	RI_create_operator = {
+		code = peacok
+		nameF = nameF_peacok
+		nameL = nameL_Minos
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Minos
+		female_bool = no
+		ability_level = 85
+	}
+}
+RI_create_operator_doroth = {
+	RI_create_operator = {
+		code = doroth
+		nameF = nameF_doroth
+		nameL = nameL_RhineLab
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Columbia
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_chimes = {
+	RI_create_operator = {
+		code = chimes
+		nameF = nameF_chimes
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Yan
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_spikes = {
+	RI_create_operator = {
+		code = spikes
+		nameF = nameF_spikes
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Laterano
+		female_bool = no
+		ability_level = 85
+	}
+}
+RI_create_operator_philae = {
+	RI_create_operator = {
+		code = philae
+		nameF = nameF_philae
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Sargon
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_phenxi = {
+	RI_create_operator = {
+		code = phenxi
+		nameF = nameF_phenxi
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Laterano
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_fang = {
+	RI_create_operator = {
+		code = fang
+		nameF = nameF_fang
+		nameL = nameL_ReserveA1
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 80
+	}
+}
+RI_create_operator_oblvns = {
+	RI_create_operator = {
+		code = oblvns
+		nameF = nameF_oblvns
+		nameL = nameL_AveMujica
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_bpipe = {
+	RI_create_operator = {
+		code = bpipe
+		nameF = nameF_bpipe
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Victoria
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_kazema = {
+	RI_create_operator = {
+		code = kazema
+		nameF = nameF_kazema
+		nameL = nameL_Higashi
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Higashi
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_taraxa = {
+	RI_create_operator = {
+		code = taraxa
+		nameF = nameF_taraxa
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Yan
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_franka = {
+	RI_create_operator = {
+		code = franka
+		nameF = nameF_franka
+		nameL = nameL_Blacksteel
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_hibisc = {
+	RI_create_operator = {
+		code = hibisc
+		nameF = nameF_hibisc
+		nameL = nameL_ReserveA1
+		age = 20
+		immortal = no
+		profession = medic
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 80
+	}
+}
+RI_create_operator_liesel = {
+	RI_create_operator = {
+		code = liesel
+		nameF = nameF_liesel
+		nameL = nameL_Siracusa
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Siracusa
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_glady = {
+	RI_create_operator = {
+		code = glady
+		nameF = nameF_glady
+		nameL = nameL_AbyssalHunters
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Aegir
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_grani = {
+	RI_create_operator = {
+		code = grani
+		nameF = nameF_grani
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_glacus = {
+	RI_create_operator = {
+		code = glacus
+		nameF = nameF_glacus
+		nameL = nameL_Iberia
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Iberia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_greyy = {
+	RI_create_operator = {
+		code = greyy
+		nameF = nameF_greyy
+		nameL = nameL_Bolivar
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Bolivar
+		female_bool = no
+		ability_level = 85
+	}
+}
+RI_create_operator_sunbr = {
+	RI_create_operator = {
+		code = sunbr
+		nameF = nameF_sunbr
+		nameL = nameL_USSG
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Ursus
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_ghost2 = {
+	RI_create_operator = {
+		code = ghost2
+		nameF = nameF_ghost2
+		nameL = nameL_AbyssalHunters
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Aegir
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_rosesa = {
+	RI_create_operator = {
+		code = rosesa
+		nameF = nameF_rosesa
+		nameL = nameL_Iberia
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Iberia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_hadiya = {
+	RI_create_operator = {
+		code = hadiya
+		nameF = nameF_hadiya
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Sargon
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_harold = {
+	RI_create_operator = {
+		code = harold
+		nameF = nameF_harold
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Victoria
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_heidi = {
+	RI_create_operator = {
+		code = heidi
+		nameF = nameF_heidi
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_highmo = {
+	RI_create_operator = {
+		code = highmo
+		nameF = nameF_highmo
+		nameL = nameL_Iberia
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Iberia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_haini = {
+	RI_create_operator = {
+		code = haini
+		nameF = nameF_haini
+		nameL = nameL_Aegir
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Aegir
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_kroos2 = {
+	RI_create_operator = {
+		code = kroos2
+		nameF = nameF_kroos2
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_sntlla = {
+	RI_create_operator = {
+		code = sntlla
+		nameF = nameF_sntlla
+		nameL = nameL_Sami
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Sami
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_horn = {
+	RI_create_operator = {
+		code = horn
+		nameF = nameF_horn
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Victoria
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_hamoni = {
+	RI_create_operator = {
+		code = hamoni
+		nameF = nameF_hamoni
+		nameL = nameL_Tara
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_hodrer = {
+	RI_create_operator = {
+		code = hodrer
+		nameF = nameF_hodrer
+		nameL = nameL_Babel
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_helage = {
+	RI_create_operator = {
+		code = helage
+		nameF = nameF_helage
+		nameL = nameL_Ursus
+		age = 20 # 老将(成年档)
+		immortal = no
+		profession = guard
+		belong = Ursus
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_silent = {
+	RI_create_operator = {
+		code = silent
+		nameF = nameF_silent
+		nameL = nameL_RhineLab
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_chnut = {
+	RI_create_operator = {
+		code = chnut
+		nameF = nameF_chnut
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = medic
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 85
+	}
+}
+RI_create_operator_shwaz = {
+	RI_create_operator = {
+		code = shwaz
+		nameF = nameF_shwaz
+		nameL = nameL_Siesta
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Columbia
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_ebnhlz = {
+	RI_create_operator = {
+		code = ebnhlz
+		nameF = nameF_ebnhlz
+		nameL = nameL_Leithanien
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Leithanien
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_noirc = {
+	RI_create_operator = {
+		code = noirc
+		nameF = nameF_noirc
+		nameL = nameL_OpTeamA4
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 70
+	}
+}
+RI_create_operator_lasher = {
+	RI_create_operator = {
+		code = lasher
+		nameF = nameF_lasher
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Sargon
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_hmau = {
+	RI_create_operator = {
+		code = hmau
+		nameF = nameF_hmau
+		nameL = nameL_LeesAgency
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Yan
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_red = {
+	RI_create_operator = {
+		code = red
+		nameF = nameF_red
+		nameL = nameL_SWEEP
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_vigna = {
+	RI_create_operator = {
+		code = vigna
+		nameF = nameF_vigna
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Columbia
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_rfalcn = {
+	RI_create_operator = {
+		code = rfalcn
+		nameF = nameF_rfalcn
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Sargon
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_clour = {
+	RI_create_operator = {
+		code = clour
+		nameF = nameF_clour
+		nameL = nameL_Siracusa
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Siracusa
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_bgsnow = {
+	RI_create_operator = {
+		code = bgsnow
+		nameF = nameF_bgsnow
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_kormr = {
+	RI_create_operator = {
+		code = kormr
+		nameF = nameF_kormr
+		nameL = nameL_SEES
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 40
+	}
+}
+RI_create_operator_bldsk = {
+	RI_create_operator = {
+		code = bldsk
+		nameF = nameF_bldsk
+		nameL = nameL_RhodesIsland
+		age = 24 # 血魔
+		immortal = yes
+		profession = medic
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_waaifu = {
+	RI_create_operator = {
+		code = waaifu
+		nameF = nameF_waaifu
+		nameL = nameL_LeesAgency
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Yan
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_whitw2 = {
+	RI_create_operator = {
+		code = whitw2
+		nameF = nameF_whitw2
+		nameL = nameL_Siracusa
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Siracusa
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_huang = {
+	RI_create_operator = {
+		code = huang
+		nameF = nameF_huang
+		nameL = nameL_RhodesElite
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_ashlok = {
+	RI_create_operator = {
+		code = ashlok
+		nameF = nameF_ashlok
+		nameL = nameL_RedPineKnights
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Kazimierz
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_swllow = {
+	RI_create_operator = {
+		code = swllow
+		nameF = nameF_swllow
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_ash = {
+	RI_create_operator = {
+		code = ash
+		nameF = nameF_ash
+		nameL = nameL_RainbowTeam
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_noirc2 = {
+	RI_create_operator = {
+		code = noirc2
+		nameF = nameF_noirc2
+		nameL = nameL_OpTeamA4
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_firwhl = {
+	RI_create_operator = {
+		code = firwhl
+		nameF = nameF_firwhl
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RimBilliton
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_hpsts = {
+	RI_create_operator = {
+		code = hpsts
+		nameF = nameF_hpsts
+		nameL = nameL_Minos
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Minos
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_heyak = {
+	RI_create_operator = {
+		code = heyak
+		nameF = nameF_heyak
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Columbia
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_mcnist = {
+	RI_create_operator = {
+		code = mcnist
+		nameF = nameF_mcnist
+		nameL = nameL_RhodesElite
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_kichi = {
+	RI_create_operator = {
+		code = kichi
+		nameF = nameF_kichi
+		nameL = nameL_Higashi
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Higashi
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_aurora = {
+	RI_create_operator = {
+		code = aurora
+		nameF = nameF_aurora
+		nameL = nameL_Kjerag
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Kjerag
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_elysm = {
+	RI_create_operator = {
+		code = elysm
+		nameF = nameF_elysm
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_thorns = {
+	RI_create_operator = {
+		code = thorns
+		nameF = nameF_thorns
+		nameL = nameL_Iberia
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Iberia
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_ccheal = {
+	RI_create_operator = {
+		code = ccheal
+		nameF = nameF_ccheal
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = medic
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_jcinta = {
+	RI_create_operator = {
+		code = jcinta
+		nameF = nameF_jcinta
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = RimBilliton
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_chiave = {
+	RI_create_operator = {
+		code = chiave
+		nameF = nameF_chiave
+		nameL = nameL_ChiaveGang
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Siracusa
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_chen2 = {
+	RI_create_operator = {
+		code = chen2
+		nameF = nameF_chen2
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_durnar = {
+	RI_create_operator = {
+		code = durnar
+		nameF = nameF_durnar
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_texas2 = {
+	RI_create_operator = {
+		code = texas2
+		nameF = nameF_texas2
+		nameL = nameL_PenguinLogistics
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_blkkgt = {
+	RI_create_operator = {
+		code = blkkgt
+		nameF = nameF_blkkgt
+		nameL = nameL_KarlanTrade
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Kjerag
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_forcer = {
+	RI_create_operator = {
+		code = forcer
+		nameF = nameF_forcer
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Laterano
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_yak = {
+	RI_create_operator = {
+		code = yak
+		nameF = nameF_yak
+		nameL = nameL_KarlanTrade
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Kjerag
+		female_bool = no
+		ability_level = 85
+	}
+}
+RI_create_operator_strong = {
+	RI_create_operator = {
+		code = strong
+		nameF = nameF_strong
+		nameL = nameL_Lungmen
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Yan
+		female_bool = no
+		ability_level = 85
+	}
+}
+RI_create_operator_jaksel = {
+	RI_create_operator = {
+		code = jaksel
+		nameF = nameF_jaksel
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Columbia
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_jesica = {
+	RI_create_operator = {
+		code = jesica
+		nameF = nameF_jesica
+		nameL = nameL_Blacksteel
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Columbia
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_makoto = {
+	RI_create_operator = {
+		code = makoto
+		nameF = nameF_makoto
+		nameL = nameL_SEES
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_bdhkgt = {
+	RI_create_operator = {
+		code = bdhkgt
+		nameF = nameF_bdhkgt
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Yan
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_leizi = {
+	RI_create_operator = {
+		code = leizi
+		nameF = nameF_leizi
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Yan
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_ncdeer = {
+	RI_create_operator = {
+		code = ncdeer
+		nameF = nameF_ncdeer
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Yan
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_phatm2 = {
+	RI_create_operator = {
+		code = phatm2
+		nameF = nameF_phatm2
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Victoria
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_ju = {
+	RI_create_operator = {
+		code = ju
+		nameF = nameF_ju
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Yan
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_cammou = {
+	RI_create_operator = {
+		code = cammou
+		nameF = nameF_cammou
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_kafka = {
+	RI_create_operator = {
+		code = kafka
+		nameF = nameF_kafka
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_billro = {
+	RI_create_operator = {
+		code = billro
+		nameF = nameF_billro
+		nameL = nameL_Leithanien
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Leithanien
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_ardign = {
+	RI_create_operator = {
+		code = ardign
+		nameF = nameF_ardign
+		nameL = nameL_ReserveA4
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 80
+	}
+}
+RI_create_operator_kalts = {
+	RI_create_operator = {
+		code = kalts
+		nameF = nameF_kalts
+		nameL = nameL_RhodesIsland
+		age = 24 # 活过数百年的罗德岛元老
+		immortal = yes
+		profession = medic
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_kalts2 = {
+	RI_create_operator = {
+		code = kalts2
+		nameF = nameF_kalts2
+		nameL = nameL_RhodesIsland
+		age = 24 # 凯尔希异格
+		immortal = yes
+		profession = medic
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_cathy = {
+	RI_create_operator = {
+		code = cathy
+		nameF = nameF_cathy
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_closur = {
+	RI_create_operator = {
+		code = closur
+		nameF = nameF_closur
+		nameL = nameL_RhodesIsland
+		age = 24 # 血魔后裔
+		immortal = yes
+		profession = vanguard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_moeshd = {
+	RI_create_operator = {
+		code = moeshd
+		nameF = nameF_moeshd
+		nameL = nameL_PenguinLogistics
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Yan
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_kroos = {
+	RI_create_operator = {
+		code = kroos
+		nameF = nameF_kroos
+		nameL = nameL_ReserveA1
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 80
+	}
+}
+RI_create_operator_cutter = {
+	RI_create_operator = {
+		code = cutter
+		nameF = nameF_cutter
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Columbia
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_cerber = {
+	RI_create_operator = {
+		code = cerber
+		nameF = nameF_cerber
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_sora = {
+	RI_create_operator = {
+		code = sora
+		nameF = nameF_sora
+		nameL = nameL_PenguinLogistics
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Yan
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_catap = {
+	RI_create_operator = {
+		code = catap
+		nameF = nameF_catap
+		nameL = nameL_ReserveA6
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 80
+	}
+}
+RI_create_operator_spuria = {
+	RI_create_operator = {
+		code = spuria
+		nameF = nameF_spuria
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Laterano
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_archet = {
+	RI_create_operator = {
+		code = archet
+		nameF = nameF_archet
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Laterano
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_absin = {
+	RI_create_operator = {
+		code = absin
+		nameF = nameF_absin
+		nameL = nameL_USSG
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Ursus
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_phatom = {
+	RI_create_operator = {
+		code = phatom
+		nameF = nameF_phatom
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Victoria
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_whitew = {
+	RI_create_operator = {
+		code = whitew
+		nameF = nameF_whitew
+		nameL = nameL_Siracusa
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Siracusa
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_lionhd = {
+	RI_create_operator = {
+		code = lionhd
+		nameF = nameF_lionhd
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RimBilliton
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_laios = {
+	RI_create_operator = {
+		code = laios
+		nameF = nameF_laios
+		nameL = nameL_LaiosParty
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_ray = {
+	RI_create_operator = {
+		code = ray
+		nameF = nameF_ray
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RimBilliton
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_bluep = {
+	RI_create_operator = {
+		code = bluep
+		nameF = nameF_bluep
+		nameL = nameL_Iberia
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Iberia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_lmlee = {
+	RI_create_operator = {
+		code = lmlee
+		nameF = nameF_lmlee
+		nameL = nameL_LeesAgency
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Yan
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_catap2 = {
+	RI_create_operator = {
+		code = catap2
+		nameF = nameF_catap2
+		nameL = nameL_ReserveA6
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_liskam = {
+	RI_create_operator = {
+		code = liskam
+		nameF = nameF_liskam
+		nameL = nameL_Blacksteel
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_lemuen = {
+	RI_create_operator = {
+		code = lemuen
+		nameF = nameF_lemuen
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Laterano
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_fang2 = {
+	RI_create_operator = {
+		code = fang2
+		nameF = nameF_fang2
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_gravel = {
+	RI_create_operator = {
+		code = gravel
+		nameF = nameF_gravel
+		nameL = nameL_Kazimierz
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Kazimierz
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_leto = {
+	RI_create_operator = {
+		code = leto
+		nameF = nameF_leto
+		nameL = nameL_USSG
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Ursus
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_brownb = {
+	RI_create_operator = {
+		code = brownb
+		nameF = nameF_brownb
+		nameL = nameL_Ursus
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Ursus
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_tanya = {
+	RI_create_operator = {
+		code = tanya
+		nameF = nameF_tanya
+		nameL = nameL_Ursus
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Ursus
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_lin = {
+	RI_create_operator = {
+		code = lin
+		nameF = nameF_lin
+		nameL = nameL_Lungmen
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_nearl = {
+	RI_create_operator = {
+		code = nearl
+		nameF = nameF_nearl
+		nameL = nameL_Followers
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Kazimierz
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_swire2 = {
+	RI_create_operator = {
+		code = swire2
+		nameF = nameF_swire2
+		nameL = nameL_Lungmen
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_headbr = {
+	RI_create_operator = {
+		code = headbr
+		nameF = nameF_headbr
+		nameL = nameL_USSG
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Ursus
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_threye = {
+	RI_create_operator = {
+		code = threye
+		nameF = nameF_threye
+		nameL = nameL_Sami
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Sami
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_svash2 = {
+	RI_create_operator = {
+		code = svash2
+		nameF = nameF_svash2
+		nameL = nameL_Kjerag
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Kjerag
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_gnosis = {
+	RI_create_operator = {
+		code = gnosis
+		nameF = nameF_gnosis
+		nameL = nameL_KarlanTrade
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Kjerag
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_lisa = {
+	RI_create_operator = {
+		code = lisa
+		nameF = nameF_lisa
+		nameL = nameL_Siracusa
+		age = 12 # 幼年形象
+		immortal = no
+		profession = supporter
+		belong = Siracusa
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_graceb = {
+	RI_create_operator = {
+		code = graceb
+		nameF = nameF_graceb
+		nameL = nameL_Bolivar
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Bolivar
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_falco = {
+	RI_create_operator = {
+		code = falco
+		nameF = nameF_falco
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Laterano
+		female_bool = yes
+		ability_level = 80
+	}
+}
+RI_create_operator_ling = {
+	RI_create_operator = {
+		code = ling
+		nameF = nameF_ling
+		nameL = nameL_YanSui
+		age = 24 # 岁兽
+		immortal = yes
+		profession = supporter
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_lumen = {
+	RI_create_operator = {
+		code = lumen
+		nameF = nameF_lumen
+		nameL = nameL_Iberia
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Iberia
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_shotst = {
+	RI_create_operator = {
+		code = shotst
+		nameF = nameF_shotst
+		nameL = nameL_Kazimierz
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Kazimierz
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_takila = {
+	RI_create_operator = {
+		code = takila
+		nameF = nameF_takila
+		nameL = nameL_Bolivar
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Bolivar
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_reckpr = {
+	RI_create_operator = {
+		code = reckpr
+		nameF = nameF_reckpr
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Yan
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_luton = {
+	RI_create_operator = {
+		code = luton
+		nameF = nameF_luton
+		nameL = nameL_Bolivar
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Bolivar
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_robrta = {
+	RI_create_operator = {
+		code = robrta
+		nameF = nameF_robrta
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Columbia
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_robin = {
+	RI_create_operator = {
+		code = robin
+		nameF = nameF_robin
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_buddy = {
+	RI_create_operator = {
+		code = buddy
+		nameF = nameF_buddy
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 40
+	}
+}
+RI_create_operator_lolxh = {
+	RI_create_operator = {
+		code = lolxh
+		nameF = nameF_lolxh
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Yan
+		female_bool = no
+		ability_level = 85
+	}
+}
+RI_create_operator_logos = {
+	RI_create_operator = {
+		code = logos
+		nameF = nameF_logos
+		nameL = nameL_RhodesElite
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_rockr = {
+	RI_create_operator = {
+		code = rockr
+		nameF = nameF_rockr
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_windft = {
+	RI_create_operator = {
+		code = windft
+		nameF = nameF_windft
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Columbia
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_mlynar = {
+	RI_create_operator = {
+		code = mlynar
+		nameF = nameF_mlynar
+		nameL = nameL_Kazimierz
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Kazimierz
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_marcil = {
+	RI_create_operator = {
+		code = marcil
+		nameF = nameF_marcil
+		nameL = nameL_LaiosParty
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_mgllan = {
+	RI_create_operator = {
+		code = mgllan
+		nameF = nameF_mgllan
+		nameL = nameL_RhineLab
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Columbia
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_melnte = {
+	RI_create_operator = {
+		code = melnte
+		nameF = nameF_melnte
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_melan = {
+	RI_create_operator = {
+		code = melan
+		nameF = nameF_melan
+		nameL = nameL_ReserveA4
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 80
+	}
+}
+RI_create_operator_mm = {
+	RI_create_operator = {
+		code = mm
+		nameF = nameF_mm
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Victoria
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_otter = {
+	RI_create_operator = {
+		code = otter
+		nameF = nameF_otter
+		nameL = nameL_RhineLab
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_rosmon = {
+	RI_create_operator = {
+		code = rosmon
+		nameF = nameF_rosmon
+		nameL = nameL_RhodesElite
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_puzzle = {
+	RI_create_operator = {
+		code = puzzle
+		nameF = nameF_puzzle
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Victoria
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_beagle = {
+	RI_create_operator = {
+		code = beagle
+		nameF = nameF_beagle
+		nameL = nameL_ReserveA1
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 80
+	}
+}
+RI_create_operator_beewax = {
+	RI_create_operator = {
+		code = beewax
+		nameF = nameF_beewax
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Sargon
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_glider = {
+	RI_create_operator = {
+		code = glider
+		nameF = nameF_glider
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = medic
+		belong = RimBilliton
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_peper = {
+	RI_create_operator = {
+		code = peper
+		nameF = nameF_peper
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = medic
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_aphris = {
+	RI_create_operator = {
+		code = aphris
+		nameF = nameF_aphris
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Columbia
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_morgan = {
+	RI_create_operator = {
+		code = morgan
+		nameF = nameF_morgan
+		nameL = nameL_GlasgowGang
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_cetsyr = {
+	RI_create_operator = {
+		code = cetsyr
+		nameF = nameF_cetsyr
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_myrrh = {
+	RI_create_operator = {
+		code = myrrh
+		nameF = nameF_myrrh
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = medic
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_mostma = {
+	RI_create_operator = {
+		code = mostma
+		nameF = nameF_mostma
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Laterano
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_mlyss = {
+	RI_create_operator = {
+		code = mlyss
+		nameF = nameF_mlyss
+		nameL = nameL_RhineLab
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Columbia
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_wulfen = {
+	RI_create_operator = {
+		code = wulfen
+		nameF = nameF_wulfen
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Sargon
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_frncat = {
+	RI_create_operator = {
+		code = frncat
+		nameF = nameF_frncat
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Victoria
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_aprot = {
+	RI_create_operator = {
+		code = aprot
+		nameF = nameF_aprot
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Victoria
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_narant = {
+	RI_create_operator = {
+		code = narant
+		nameF = nameF_narant
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Sargon
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_nasti = {
+	RI_create_operator = {
+		code = nasti
+		nameF = nameF_nasti
+		nameL = nameL_RhineLab
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Columbia
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_angel = {
+	RI_create_operator = {
+		code = angel
+		nameF = nameF_angel
+		nameL = nameL_PenguinLogistics
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_nymph = {
+	RI_create_operator = {
+		code = nymph
+		nameF = nameF_nymph
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_mudrok = {
+	RI_create_operator = {
+		code = mudrok
+		nameF = nameF_mudrok
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_nian = {
+	RI_create_operator = {
+		code = nian
+		nameF = nameF_nian
+		nameL = nameL_YanSui
+		age = 24 # 岁兽
+		immortal = yes
+		profession = defender
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_headb2 = {
+	RI_create_operator = {
+		code = headb2
+		nameF = nameF_headb2
+		nameL = nameL_USSG
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Ursus
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_nowell = {
+	RI_create_operator = {
+		code = nowell
+		nameF = nameF_nowell
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Victoria
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_pallas = {
+	RI_create_operator = {
+		code = pallas
+		nameF = nameF_pallas
+		nameL = nameL_Minos
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Minos
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_bubble = {
+	RI_create_operator = {
+		code = bubble
+		nameF = nameF_bubble
+		nameL = nameL_Sargon
+		age = 12 # 幼年形象
+		immortal = no
+		profession = defender
+		belong = Sargon
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_popka = {
+	RI_create_operator = {
+		code = popka
+		nameF = nameF_popka
+		nameL = nameL_ReserveA6
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 80
+	}
+}
+RI_create_operator_pedro = {
+	RI_create_operator = {
+		code = pedro
+		nameF = nameF_pedro
+		nameL = nameL_Bolivar
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Bolivar
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_pepe = {
+	RI_create_operator = {
+		code = pepe
+		nameF = nameF_pepe
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Sargon
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_prove = {
+	RI_create_operator = {
+		code = prove
+		nameF = nameF_prove
+		nameL = nameL_Siracusa
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Siracusa
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_chilc = {
+	RI_create_operator = {
+		code = chilc
+		nameF = nameF_chilc
+		nameL = nameL_LaiosParty
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_yato2 = {
+	RI_create_operator = {
+		code = yato2
+		nameF = nameF_yato2
+		nameL = nameL_OpTeamA4
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_kirara = {
+	RI_create_operator = {
+		code = kirara
+		nameF = nameF_kirara
+		nameL = nameL_Higashi
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Higashi
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_totter = {
+	RI_create_operator = {
+		code = totter
+		nameF = nameF_totter
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Sargon
+		female_bool = no
+		ability_level = 85
+	}
+}
+RI_create_operator_sleach = {
+	RI_create_operator = {
+		code = sleach
+		nameF = nameF_sleach
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Victoria
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_buildr = {
+	RI_create_operator = {
+		code = buildr
+		nameF = nameF_buildr
+		nameL = nameL_Siesta
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_scave = {
+	RI_create_operator = {
+		code = scave
+		nameF = nameF_scave
+		nameL = nameL_SWEEP
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_finlpp = {
+	RI_create_operator = {
+		code = finlpp
+		nameF = nameF_finlpp
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Yan
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_vulpis = {
+	RI_create_operator = {
+		code = vulpis
+		nameF = nameF_vulpis
+		nameL = nameL_Siracusa
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Siracusa
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_toddi = {
+	RI_create_operator = {
+		code = toddi
+		nameF = nameF_toddi
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_mortis = {
+	RI_create_operator = {
+		code = mortis
+		nameF = nameF_mortis
+		nameL = nameL_AveMujica
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_demkni = {
+	RI_create_operator = {
+		code = demkni
+		nameF = nameF_demkni
+		nameL = nameL_RhineLab
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Columbia
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_dolris = {
+	RI_create_operator = {
+		code = dolris
+		nameF = nameF_dolris
+		nameL = nameL_AveMujica
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_mberry = {
+	RI_create_operator = {
+		code = mberry
+		nameF = nameF_mberry
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Yan
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_zumama = {
+	RI_create_operator = {
+		code = zumama
+		nameF = nameF_zumama
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Sargon
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_sensi = {
+	RI_create_operator = {
+		code = sensi
+		nameF = nameF_sensi
+		nameL = nameL_LaiosParty
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_papyrs = {
+	RI_create_operator = {
+		code = papyrs
+		nameF = nameF_papyrs
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Sargon
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_f12yin = {
+	RI_create_operator = {
+		code = f12yin
+		nameF = nameF_f12yin
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Columbia
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_thumpy = {
+	RI_create_operator = {
+		code = thumpy
+		nameF = nameF_thumpy
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RimBilliton
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_blitz = {
+	RI_create_operator = {
+		code = blitz
+		nameF = nameF_blitz
+		nameL = nameL_RainbowTeam
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_shining = {
+	RI_create_operator = {
+		code = shining
+		nameF = nameF_shining
+		nameL = nameL_Followers
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Kazdel
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_snakek = {
+	RI_create_operator = {
+		code = snakek
+		nameF = nameF_snakek
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Columbia
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_sesa = {
+	RI_create_operator = {
+		code = sesa
+		nameF = nameF_sesa
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Sargon
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_indigo = {
+	RI_create_operator = {
+		code = indigo
+		nameF = nameF_indigo
+		nameL = nameL_Iberia
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Iberia
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_deepcl = {
+	RI_create_operator = {
+		code = deepcl
+		nameF = nameF_deepcl
+		nameL = nameL_Aegir
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Aegir
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_baslin = {
+	RI_create_operator = {
+		code = baslin
+		nameF = nameF_baslin
+		nameL = nameL_Leithanien
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Leithanien
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_udflow = {
+	RI_create_operator = {
+		code = udflow
+		nameF = nameF_udflow
+		nameL = nameL_Aegir
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Aegir
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_sbell2 = {
+	RI_create_operator = {
+		code = sbell2
+		nameF = nameF_sbell2
+		nameL = nameL_Kjerag
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Kjerag
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_excu2 = {
+	RI_create_operator = {
+		code = excu2
+		nameF = nameF_excu2
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Laterano
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_swire = {
+	RI_create_operator = {
+		code = swire
+		nameF = nameF_swire
+		nameL = nameL_LungmenGuard
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Yan
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_mantic = {
+	RI_create_operator = {
+		code = mantic
+		nameF = nameF_mantic
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Sargon
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_asbest = {
+	RI_create_operator = {
+		code = asbest
+		nameF = nameF_asbest
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RimBilliton
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_quartz = {
+	RI_create_operator = {
+		code = quartz
+		nameF = nameF_quartz
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Columbia
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_tmslot = {
+	RI_create_operator = {
+		code = tmslot
+		nameF = nameF_tmslot
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RimBilliton
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_panda = {
+	RI_create_operator = {
+		code = panda
+		nameF = nameF_panda
+		nameL = nameL_Lungmen
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Yan
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_serum = {
+	RI_create_operator = {
+		code = serum
+		nameF = nameF_serum
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Columbia
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_stward = {
+	RI_create_operator = {
+		code = stward
+		nameF = nameF_stward
+		nameL = nameL_ReserveA4
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 80
+	}
+}
+RI_create_operator_surtr = {
+	RI_create_operator = {
+		code = surtr
+		nameF = nameF_surtr
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_crosly = {
+	RI_create_operator = {
+		code = crosly
+		nameF = nameF_crosly
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_milu = {
+	RI_create_operator = {
+		code = milu
+		nameF = nameF_milu
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_shu = {
+	RI_create_operator = {
+		code = shu
+		nameF = nameF_shu
+		nameL = nameL_YanSui
+		age = 24 # 岁兽
+		immortal = yes
+		profession = defender
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_iana = {
+	RI_create_operator = {
+		code = iana
+		nameF = nameF_iana
+		nameL = nameL_RainbowTeam
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_rfrost = {
+	RI_create_operator = {
+		code = rfrost
+		nameF = nameF_rfrost
+		nameL = nameL_RainbowTeam
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_frostl = {
+	RI_create_operator = {
+		code = frostl
+		nameF = nameF_frostl
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_brigid = {
+	RI_create_operator = {
+		code = brigid
+		nameF = nameF_brigid
+		nameL = nameL_Tara
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_mizuki = {
+	RI_create_operator = {
+		code = mizuki
+		nameF = nameF_mizuki
+		nameL = nameL_Higashi
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Higashi
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_leizi2 = {
+	RI_create_operator = {
+		code = leizi2
+		nameF = nameF_leizi2
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_skadi = {
+	RI_create_operator = {
+		code = skadi
+		nameF = nameF_skadi
+		nameL = nameL_AbyssalHunters
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Aegir
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_necras = {
+	RI_create_operator = {
+		code = necras
+		nameF = nameF_necras
+		nameL = nameL_Tara
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Victoria
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_aprl = {
+	RI_create_operator = {
+		code = aprl
+		nameF = nameF_aprl
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RimBilliton
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_pinecn = {
+	RI_create_operator = {
+		code = pinecn
+		nameF = nameF_pinecn
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Columbia
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_makiri = {
+	RI_create_operator = {
+		code = makiri
+		nameF = nameF_makiri
+		nameL = nameL_Higashi
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Higashi
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_excu = {
+	RI_create_operator = {
+		code = excu
+		nameF = nameF_excu
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Laterano
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_susuro = {
+	RI_create_operator = {
+		code = susuro
+		nameF = nameF_susuro
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = medic
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_cello = {
+	RI_create_operator = {
+		code = cello
+		nameF = nameF_cello
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Laterano
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_halo2 = {
+	RI_create_operator = {
+		code = halo2
+		nameF = nameF_halo2
+		nameL = nameL_RhineLab
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Columbia
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_acdrop = {
+	RI_create_operator = {
+		code = acdrop
+		nameF = nameF_acdrop
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Columbia
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_flint = {
+	RI_create_operator = {
+		code = flint
+		nameF = nameF_flint
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Sargon
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_palico = {
+	RI_create_operator = {
+		code = palico
+		nameF = nameF_palico
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 40
+	}
+}
+RI_create_operator_myrtle = {
+	RI_create_operator = {
+		code = myrtle
+		nameF = nameF_myrtle
+		nameL = nameL_RhodesIsland
+		age = 12 # 幼年形象
+		immortal = no
+		profession = vanguard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_tecno = {
+	RI_create_operator = {
+		code = tecno
+		nameF = nameF_tecno
+		nameL = nameL_Bolivar
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Bolivar
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_tomimi = {
+	RI_create_operator = {
+		code = tomimi
+		nameF = nameF_tomimi
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Sargon
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_typhon = {
+	RI_create_operator = {
+		code = typhon
+		nameF = nameF_typhon
+		nameL = nameL_Sami
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Sami
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_titi = {
+	RI_create_operator = {
+		code = titi
+		nameF = nameF_titi
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Sargon
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_skfire = {
+	RI_create_operator = {
+		code = skfire
+		nameF = nameF_skfire
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_skybx = {
+	RI_create_operator = {
+		code = skybx
+		nameF = nameF_skybx
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Columbia
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_tuye = {
+	RI_create_operator = {
+		code = tuye
+		nameF = nameF_tuye
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Sargon
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_siege = {
+	RI_create_operator = {
+		code = siege
+		nameF = nameF_siege
+		nameL = nameL_GlasgowGang
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Victoria
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_wanqin = {
+	RI_create_operator = {
+		code = wanqin
+		nameF = nameF_wanqin
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Yan
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_wang = {
+	RI_create_operator = {
+		code = wang
+		nameF = nameF_wang
+		nameL = nameL_YanSui
+		age = 24 # 岁兽
+		immortal = yes
+		profession = specialist
+		belong = Yan
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_breeze = {
+	RI_create_operator = {
+		code = breeze
+		nameF = nameF_breeze
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_vvana = {
+	RI_create_operator = {
+		code = vvana
+		nameF = nameF_vvana
+		nameL = nameL_Leithanien
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Leithanien
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_vrdant = {
+	RI_create_operator = {
+		code = vrdant
+		nameF = nameF_vrdant
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Victoria
+		female_bool = no
+		ability_level = 85
+	}
+}
+RI_create_operator_siege2 = {
+	RI_create_operator = {
+		code = siege2
+		nameF = nameF_siege2
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Victoria
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_wisdel = {
+	RI_create_operator = {
+		code = wisdel
+		nameF = nameF_wisdel
+		nameL = nameL_Babel
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_veen = {
+	RI_create_operator = {
+		code = veen
+		nameF = nameF_veen
+		nameL = nameL_Ursus
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Ursus
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_sddrag = {
+	RI_create_operator = {
+		code = sddrag
+		nameF = nameF_sddrag
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_weedy = {
+	RI_create_operator = {
+		code = weedy
+		nameF = nameF_weedy
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_warmy = {
+	RI_create_operator = {
+		code = warmy
+		nameF = nameF_warmy
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RimBilliton
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_ulpia = {
+	RI_create_operator = {
+		code = ulpia
+		nameF = nameF_ulpia
+		nameL = nameL_AbyssalHunters
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Aegir
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_turdus = {
+	RI_create_operator = {
+		code = turdus
+		nameF = nameF_turdus
+		nameL = nameL_Ursus
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Ursus
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_nothin = {
+	RI_create_operator = {
+		code = nothin
+		nameF = nameF_nothin
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Yan
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_vodfox = {
+	RI_create_operator = {
+		code = vodfox
+		nameF = nameF_vodfox
+		nameL = nameL_Siracusa
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Siracusa
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_dusk = {
+	RI_create_operator = {
+		code = dusk
+		nameF = nameF_dusk
+		nameL = nameL_YanSui
+		age = 24 # 岁兽
+		immortal = yes
+		profession = caster
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_folivo = {
+	RI_create_operator = {
+		code = folivo
+		nameF = nameF_folivo
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Sargon
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_ceylon = {
+	RI_create_operator = {
+		code = ceylon
+		nameF = nameF_ceylon
+		nameL = nameL_Siesta
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_tinman = {
+	RI_create_operator = {
+		code = tinman
+		nameF = nameF_tinman
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Columbia
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_blemsh = {
+	RI_create_operator = {
+		code = blemsh
+		nameF = nameF_blemsh
+		nameL = nameL_Kazimierz
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Kazimierz
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_quercu = {
+	RI_create_operator = {
+		code = quercu
+		nameF = nameF_quercu
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_wyvern = {
+	RI_create_operator = {
+		code = wyvern
+		nameF = nameF_wyvern
+		nameL = nameL_Blacksteel
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Columbia
+		female_bool = yes
+		ability_level = 80
+	}
+}
+RI_create_operator_cairn = {
+	RI_create_operator = {
+		code = cairn
+		nameF = nameF_cairn
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_grabds = {
+	RI_create_operator = {
+		code = grabds
+		nameF = nameF_grabds
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Yan
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_ctable = {
+	RI_create_operator = {
+		code = ctable
+		nameF = nameF_ctable
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_akkord = {
+	RI_create_operator = {
+		code = akkord
+		nameF = nameF_akkord
+		nameL = nameL_Leithanien
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Leithanien
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_flwr2 = {
+	RI_create_operator = {
+		code = flwr2
+		nameF = nameF_flwr2
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_angel2 = {
+	RI_create_operator = {
+		code = angel2
+		nameF = nameF_angel2
+		nameL = nameL_PenguinLogistics
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_rmixer = {
+	RI_create_operator = {
+		code = rmixer
+		nameF = nameF_rmixer
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Laterano
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_astesi = {
+	RI_create_operator = {
+		code = astesi
+		nameF = nameF_astesi
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_hsguma = {
+	RI_create_operator = {
+		code = hsguma
+		nameF = nameF_hsguma
+		nameL = nameL_LungmenGuard
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_halo = {
+	RI_create_operator = {
+		code = halo
+		nameF = nameF_halo
+		nameL = nameL_RhineLab
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_xingzh = {
+	RI_create_operator = {
+		code = xingzh
+		nameF = nameF_xingzh
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Yan
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_almond = {
+	RI_create_operator = {
+		code = almond
+		nameF = nameF_almond
+		nameL = nameL_Blacksteel
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_humus = {
+	RI_create_operator = {
+		code = humus
+		nameF = nameF_humus
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 85
+	}
+}
+RI_create_operator_whispr = {
+	RI_create_operator = {
+		code = whispr
+		nameF = nameF_whispr
+		nameL = nameL_Iberia
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Iberia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_snhunt = {
+	RI_create_operator = {
+		code = snhunt
+		nameF = nameF_snhunt
+		nameL = nameL_Kjerag
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Kjerag
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_qanik = {
+	RI_create_operator = {
+		code = qanik
+		nameF = nameF_qanik
+		nameL = nameL_Sami
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Sami
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_snsant = {
+	RI_create_operator = {
+		code = snsant
+		nameF = nameF_snsant
+		nameL = nameL_Lungmen
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Yan
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_surfer = {
+	RI_create_operator = {
+		code = surfer
+		nameF = nameF_surfer
+		nameL = nameL_Blacksteel
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Columbia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_rang = {
+	RI_create_operator = {
+		code = rang
+		nameF = nameF_rang
+		nameL = nameL_OpTeamA4
+		age = 20 # 老干员(成年档)
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 70
+	}
+}
+RI_create_operator_blackd = {
+	RI_create_operator = {
+		code = blackd
+		nameF = nameF_blackd
+		nameL = nameL_KarlanTrade
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Kjerag
+		female_bool = no
+		ability_level = 85
+	}
+}
+RI_create_operator_slchan = {
+	RI_create_operator = {
+		code = slchan
+		nameF = nameF_slchan
+		nameL = nameL_Kjerag
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Kjerag
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_folnic = {
+	RI_create_operator = {
+		code = folnic
+		nameF = nameF_folnic
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = medic
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_flameb = {
+	RI_create_operator = {
+		code = flameb
+		nameF = nameF_flameb
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_lava = {
+	RI_create_operator = {
+		code = lava
+		nameF = nameF_lava
+		nameL = nameL_ReserveA1
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 80
+	}
+}
+RI_create_operator_lava2 = {
+	RI_create_operator = {
+		code = lava2
+		nameF = nameF_lava2
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_utage = {
+	RI_create_operator = {
+		code = utage
+		nameF = nameF_utage
+		nameL = nameL_Higashi
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Higashi
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_orchd2 = {
+	RI_create_operator = {
+		code = orchd2
+		nameF = nameF_orchd2
+		nameL = nameL_ReserveA6
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_flamtl = {
+	RI_create_operator = {
+		code = flamtl
+		nameF = nameF_flamtl
+		nameL = nameL_RedPineKnights
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Kazimierz
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_reed2 = {
+	RI_create_operator = {
+		code = reed2
+		nameF = nameF_reed2
+		nameL = nameL_Tara
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Victoria
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_cement = {
+	RI_create_operator = {
+		code = cement
+		nameF = nameF_cement
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = defender
+		belong = RimBilliton
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_haruka = {
+	RI_create_operator = {
+		code = haruka
+		nameF = nameF_haruka
+		nameL = nameL_Higashi
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Higashi
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_nearl2 = {
+	RI_create_operator = {
+		code = nearl2
+		nameF = nameF_nearl2
+		nameL = nameL_Kazimierz
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Kazimierz
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_kjera = {
+	RI_create_operator = {
+		code = kjera
+		nameF = nameF_kjera
+		nameL = nameL_Kjerag
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Kjerag
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_wildmn = {
+	RI_create_operator = {
+		code = wildmn
+		nameF = nameF_wildmn
+		nameL = nameL_RedPineKnights
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = Kazimierz
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_blkngt = {
+	RI_create_operator = {
+		code = blkngt
+		nameF = nameF_blkngt
+		nameL = nameL_RimBilliton
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = RimBilliton
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_nblade = {
+	RI_create_operator = {
+		code = nblade
+		nameF = nameF_nblade
+		nameL = nameL_OpTeamA4
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 70
+	}
+}
+RI_create_operator_nightm = {
+	RI_create_operator = {
+		code = nightm
+		nameF = nameF_nightm
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_nights = {
+	RI_create_operator = {
+		code = nights
+		nameF = nameF_nights
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Victoria
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_cgbird = {
+	RI_create_operator = {
+		code = cgbird
+		nameF = nameF_cgbird
+		nameL = nameL_Followers
+		age = 20
+		immortal = no
+		profession = medic
+		belong = Kazdel
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_ifrit = {
+	RI_create_operator = {
+		code = ifrit
+		nameF = nameF_ifrit
+		nameL = nameL_RhineLab
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Columbia
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_ines = {
+	RI_create_operator = {
+		code = ines
+		nameF = nameF_ines
+		nameL = nameL_Babel
+		age = 20
+		immortal = no
+		profession = vanguard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_ethan = {
+	RI_create_operator = {
+		code = ethan
+		nameF = nameF_ethan
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 85
+	}
+}
+RI_create_operator_rdoc = {
+	RI_create_operator = {
+		code = rdoc
+		nameF = nameF_rdoc
+		nameL = nameL_RainbowTeam
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_pasngr = {
+	RI_create_operator = {
+		code = pasngr
+		nameF = nameF_pasngr
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Sargon
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_tiger = {
+	RI_create_operator = {
+		code = tiger
+		nameF = nameF_tiger
+		nameL = nameL_GlasgowGang
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_svrash = {
+	RI_create_operator = {
+		code = svrash
+		nameF = nameF_svrash
+		nameL = nameL_KarlanTrade
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Kjerag
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_thorn2 = {
+	RI_create_operator = {
+		code = thorn2
+		nameF = nameF_thorn2
+		nameL = nameL_Iberia
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Iberia
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_etlchi = {
+	RI_create_operator = {
+		code = etlchi
+		nameF = nameF_etlchi
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_inside = {
+	RI_create_operator = {
+		code = inside
+		nameF = nameF_inside
+		nameL = nameL_Laterano
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Laterano
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_ghost = {
+	RI_create_operator = {
+		code = ghost
+		nameF = nameF_ghost
+		nameL = nameL_AbyssalHunters
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Aegir
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_amoris = {
+	RI_create_operator = {
+		code = amoris
+		nameF = nameF_amoris
+		nameL = nameL_AveMujica
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_yu = {
+	RI_create_operator = {
+		code = yu
+		nameF = nameF_yu
+		nameL = nameL_YanSui
+		age = 24 # 岁兽
+		immortal = yes
+		profession = defender
+		belong = Yan
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_aglna2 = {
+	RI_create_operator = {
+		code = aglna2
+		nameF = nameF_aglna2
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_crow = {
+	RI_create_operator = {
+		code = crow
+		nameF = nameF_crow
+		nameL = nameL_Bolivar
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Bolivar
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_fmout = {
+	RI_create_operator = {
+		code = fmout
+		nameF = nameF_fmout
+		nameL = nameL_Sami
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Sami
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_fartth = {
+	RI_create_operator = {
+		code = fartth
+		nameF = nameF_fartth
+		nameL = nameL_RedPineKnights
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Kazimierz
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_tknogi = {
+	RI_create_operator = {
+		code = tknogi
+		nameF = nameF_tknogi
+		nameL = nameL_Higashi
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Higashi
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_midn = {
+	RI_create_operator = {
+		code = midn
+		nameF = nameF_midn
+		nameL = nameL_ReserveA6
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 80
+	}
+}
+RI_create_operator_yukari = {
+	RI_create_operator = {
+		code = yukari
+		nameF = nameF_yukari
+		nameL = nameL_SEES
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_caper = {
+	RI_create_operator = {
+		code = caper
+		nameF = nameF_caper
+		nameL = nameL_Bolivar
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Bolivar
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_ctrail = {
+	RI_create_operator = {
+		code = ctrail
+		nameF = nameF_ctrail
+		nameL = nameL_Columbia
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Columbia
+		female_bool = yes
+		ability_level = 85
+	}
+}
+RI_create_operator_meteo = {
+	RI_create_operator = {
+		code = meteo
+		nameF = nameF_meteo
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_poca = {
+	RI_create_operator = {
+		code = poca
+		nameF = nameF_poca
+		nameL = nameL_USSG
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Ursus
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_hsgma2 = {
+	RI_create_operator = {
+		code = hsgma2
+		nameF = nameF_hsgma2
+		nameL = nameL_LungmenGuard
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Yan
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_tachak = {
+	RI_create_operator = {
+		code = tachak
+		nameF = nameF_tachak
+		nameL = nameL_RainbowTeam
+		age = 20
+		immortal = no
+		profession = guard
+		belong = RhodesIsland
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_kaitou = {
+	RI_create_operator = {
+		code = kaitou
+		nameF = nameF_kaitou
+		nameL = nameL_Leithanien
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Leithanien
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_branch = {
+	RI_create_operator = {
+		code = branch
+		nameF = nameF_branch
+		nameL = nameL_Ursus
+		age = 20
+		immortal = no
+		profession = defender
+		belong = Ursus
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_glassb = {
+	RI_create_operator = {
+		code = glassb
+		nameF = nameF_glassb
+		nameL = nameL_USSG
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Ursus
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_mantra = {
+	RI_create_operator = {
+		code = mantra
+		nameF = nameF_mantra
+		nameL = nameL_RhodesElite
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_jnight = {
+	RI_create_operator = {
+		code = jnight
+		nameF = nameF_jnight
+		nameL = nameL_RedPineKnights
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Kazimierz
+		female_bool = yes
+		ability_level = 40
+	}
+}
+RI_create_operator_lessng = {
+	RI_create_operator = {
+		code = lessng
+		nameF = nameF_lessng
+		nameL = nameL_Leithanien
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Leithanien
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_malist = {
+	RI_create_operator = {
+		code = malist
+		nameF = nameF_malist
+		nameL = nameL_Sargon
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Sargon
+		female_bool = no
+		ability_level = 90
+	}
+}
+RI_create_operator_chyue = {
+	RI_create_operator = {
+		code = chyue
+		nameF = nameF_chyue
+		nameL = nameL_YanSui
+		age = 24 # 岁兽
+		immortal = yes
+		profession = guard
+		belong = Yan
+		female_bool = no
+		ability_level = 95
+	}
+}
+RI_create_operator_blaze2 = {
+	RI_create_operator = {
+		code = blaze2
+		nameF = nameF_blaze2
+		nameL = nameL_RhodesElite
+		age = 20
+		immortal = no
+		profession = caster
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_sidero = {
+	RI_create_operator = {
+		code = sidero
+		nameF = nameF_sidero
+		nameL = nameL_Minos
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Minos
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_skadi2 = {
+	RI_create_operator = {
+		code = skadi2
+		nameF = nameF_skadi2
+		nameL = nameL_Aegir
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Aegir
+		female_bool = yes
+		ability_level = 95
+	}
+}
+RI_create_operator_hbisc2 = {
+	RI_create_operator = {
+		code = hbisc2
+		nameF = nameF_hbisc2
+		nameL = nameL_RhodesIsland
+		age = 20
+		immortal = no
+		profession = medic
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_lunacu = {
+	RI_create_operator = {
+		code = lunacu
+		nameF = nameF_lunacu
+		nameL = nameL_Siracusa
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Siracusa
+		female_bool = yes
+		ability_level = 90
+	}
+}
+RI_create_operator_orchid = {
+	RI_create_operator = {
+		code = orchid
+		nameF = nameF_orchid
+		nameL = nameL_ReserveA6
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 80
+	}
+}
+RI_create_operator_zuole = {
+	RI_create_operator = {
+		code = zuole
+		nameF = nameF_zuole
+		nameL = nameL_Yan
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Yan
+		female_bool = no
+		ability_level = 95
+	}
+}
+
+# ================= 随机抽取（M2：全量 431 名实装干员等权） =================
+RI_create_operator_random = {
+    custom_tooltip = {
+        text = RI_create_operator_random_tooltip
+        random_list = {
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_c12fce_01_trait_leader } } }
+				RI_create_operator_c12fce = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_cast3_01_trait_leader } } }
+				RI_create_operator_cast3 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_confes_01_trait_leader } } }
+				RI_create_operator_confes = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_frston_01_trait_leader } } }
+				RI_create_operator_frston = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_gallus_01_trait_leader } } }
+				RI_create_operator_gallus = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_medic2_01_trait_leader } } }
+				RI_create_operator_medic2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_christ_01_trait_leader } } }
+				RI_create_operator_christ = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_monstr_01_trait_leader } } }
+				RI_create_operator_monstr = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_phonor_01_trait_leader } } }
+				RI_create_operator_phonor = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_therex_01_trait_leader } } }
+				RI_create_operator_therex = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ulika_01_trait_leader } } }
+				RI_create_operator_ulika = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_cqbw_01_trait_leader } } }
+				RI_create_operator_cqbw = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_haak_01_trait_leader } } }
+				RI_create_operator_haak = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_alanna_01_trait_leader } } }
+				RI_create_operator_alanna = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_aroma_01_trait_leader } } }
+				RI_create_operator_aroma = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_amiya_01_trait_leader } } }
+				RI_create_operator_amiya = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_amiya2_01_trait_leader } } }
+				RI_create_operator_amiya2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_amiya3_01_trait_leader } } }
+				RI_create_operator_amiya3 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ascln_01_trait_leader } } }
+				RI_create_operator_ascln = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_sqrrel_01_trait_leader } } }
+				RI_create_operator_sqrrel = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_aigis_01_trait_leader } } }
+				RI_create_operator_aigis = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_erato_01_trait_leader } } }
+				RI_create_operator_erato = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ela_01_trait_leader } } }
+				RI_create_operator_ela = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_irene_01_trait_leader } } }
+				RI_create_operator_irene = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_estell_01_trait_leader } } }
+				RI_create_operator_estell = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_amgoat_01_trait_leader } } }
+				RI_create_operator_amgoat = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_iris_01_trait_leader } } }
+				RI_create_operator_iris = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_glaze_01_trait_leader } } }
+				RI_create_operator_glaze = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_adnach_01_trait_leader } } }
+				RI_create_operator_adnach = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_aglina_01_trait_leader } } }
+				RI_create_operator_aglina = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ansel_01_trait_leader } } }
+				RI_create_operator_ansel = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_cuttle_01_trait_leader } } }
+				RI_create_operator_cuttle = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_rope_01_trait_leader } } }
+				RI_create_operator_rope = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_odda_01_trait_leader } } }
+				RI_create_operator_odda = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_aosta_01_trait_leader } } }
+				RI_create_operator_aosta = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_tmoris_01_trait_leader } } }
+				RI_create_operator_tmoris = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_platnm_01_trait_leader } } }
+				RI_create_operator_platnm = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_plosis_01_trait_leader } } }
+				RI_create_operator_plosis = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ironmn_01_trait_leader } } }
+				RI_create_operator_ironmn = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_yuki_01_trait_leader } } }
+				RI_create_operator_yuki = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_gvial2_01_trait_leader } } }
+				RI_create_operator_gvial2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_bibeak_01_trait_leader } } }
+				RI_create_operator_bibeak = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_varkis_01_trait_leader } } }
+				RI_create_operator_varkis = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_bison_01_trait_leader } } }
+				RI_create_operator_bison = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_spot_01_trait_leader } } }
+				RI_create_operator_spot = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_mint_01_trait_leader } } }
+				RI_create_operator_mint = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_savage_01_trait_leader } } }
+				RI_create_operator_savage = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_zebra_01_trait_leader } } }
+				RI_create_operator_zebra = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_demetr_01_trait_leader } } }
+				RI_create_operator_demetr = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_bena_01_trait_leader } } }
+				RI_create_operator_bena = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_sophia_01_trait_leader } } }
+				RI_create_operator_sophia = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_coldst_01_trait_leader } } }
+				RI_create_operator_coldst = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_bobb_01_trait_leader } } }
+				RI_create_operator_bobb = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_podego_01_trait_leader } } }
+				RI_create_operator_podego = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_botany_01_trait_leader } } }
+				RI_create_operator_botany = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_pudd_01_trait_leader } } }
+				RI_create_operator_pudd = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_broca_01_trait_leader } } }
+				RI_create_operator_broca = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_talr_01_trait_leader } } }
+				RI_create_operator_talr = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_bryota_01_trait_leader } } }
+				RI_create_operator_bryota = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_gyuki_01_trait_leader } } }
+				RI_create_operator_gyuki = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_pianst_01_trait_leader } } }
+				RI_create_operator_pianst = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_chen_01_trait_leader } } }
+				RI_create_operator_chen = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_greyy2_01_trait_leader } } }
+				RI_create_operator_greyy2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_gdglow_01_trait_leader } } }
+				RI_create_operator_gdglow = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_wscoot_01_trait_leader } } }
+				RI_create_operator_wscoot = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_judge_01_trait_leader } } }
+				RI_create_operator_judge = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_akafyu_01_trait_leader } } }
+				RI_create_operator_akafyu = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_chen3_01_trait_leader } } }
+				RI_create_operator_chen3 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_qiubai_01_trait_leader } } }
+				RI_create_operator_qiubai = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_slbell_01_trait_leader } } }
+				RI_create_operator_slbell = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_agoat2_01_trait_leader } } }
+				RI_create_operator_agoat2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_vigil_01_trait_leader } } }
+				RI_create_operator_vigil = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_vendla_01_trait_leader } } }
+				RI_create_operator_vendla = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_slent2_01_trait_leader } } }
+				RI_create_operator_slent2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_saga_01_trait_leader } } }
+				RI_create_operator_saga = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_dagda_01_trait_leader } } }
+				RI_create_operator_dagda = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_delphn_01_trait_leader } } }
+				RI_create_operator_delphn = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_provs_01_trait_leader } } }
+				RI_create_operator_provs = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_fuze_01_trait_leader } } }
+				RI_create_operator_fuze = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_texas_01_trait_leader } } }
+				RI_create_operator_texas = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_skgoat_01_trait_leader } } }
+				RI_create_operator_skgoat = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_jesca2_01_trait_leader } } }
+				RI_create_operator_jesca2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_tippi_01_trait_leader } } }
+				RI_create_operator_tippi = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_radian_01_trait_leader } } }
+				RI_create_operator_radian = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_flower_01_trait_leader } } }
+				RI_create_operator_flower = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_wintim_01_trait_leader } } }
+				RI_create_operator_wintim = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_bstalk_01_trait_leader } } }
+				RI_create_operator_bstalk = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_doberm_01_trait_leader } } }
+				RI_create_operator_doberm = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_durin_01_trait_leader } } }
+				RI_create_operator_durin = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_mitm_01_trait_leader } } }
+				RI_create_operator_mitm = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ayer_01_trait_leader } } }
+				RI_create_operator_ayer = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_peacok_01_trait_leader } } }
+				RI_create_operator_peacok = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_doroth_01_trait_leader } } }
+				RI_create_operator_doroth = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_chimes_01_trait_leader } } }
+				RI_create_operator_chimes = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_spikes_01_trait_leader } } }
+				RI_create_operator_spikes = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_philae_01_trait_leader } } }
+				RI_create_operator_philae = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_phenxi_01_trait_leader } } }
+				RI_create_operator_phenxi = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_fang_01_trait_leader } } }
+				RI_create_operator_fang = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_oblvns_01_trait_leader } } }
+				RI_create_operator_oblvns = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_bpipe_01_trait_leader } } }
+				RI_create_operator_bpipe = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_kazema_01_trait_leader } } }
+				RI_create_operator_kazema = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_taraxa_01_trait_leader } } }
+				RI_create_operator_taraxa = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_franka_01_trait_leader } } }
+				RI_create_operator_franka = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_hibisc_01_trait_leader } } }
+				RI_create_operator_hibisc = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_liesel_01_trait_leader } } }
+				RI_create_operator_liesel = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_glady_01_trait_leader } } }
+				RI_create_operator_glady = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_grani_01_trait_leader } } }
+				RI_create_operator_grani = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_glacus_01_trait_leader } } }
+				RI_create_operator_glacus = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_greyy_01_trait_leader } } }
+				RI_create_operator_greyy = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_sunbr_01_trait_leader } } }
+				RI_create_operator_sunbr = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ghost2_01_trait_leader } } }
+				RI_create_operator_ghost2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_rosesa_01_trait_leader } } }
+				RI_create_operator_rosesa = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_hadiya_01_trait_leader } } }
+				RI_create_operator_hadiya = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_harold_01_trait_leader } } }
+				RI_create_operator_harold = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_heidi_01_trait_leader } } }
+				RI_create_operator_heidi = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_highmo_01_trait_leader } } }
+				RI_create_operator_highmo = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_haini_01_trait_leader } } }
+				RI_create_operator_haini = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_kroos2_01_trait_leader } } }
+				RI_create_operator_kroos2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_sntlla_01_trait_leader } } }
+				RI_create_operator_sntlla = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_horn_01_trait_leader } } }
+				RI_create_operator_horn = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_hamoni_01_trait_leader } } }
+				RI_create_operator_hamoni = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_hodrer_01_trait_leader } } }
+				RI_create_operator_hodrer = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_helage_01_trait_leader } } }
+				RI_create_operator_helage = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_silent_01_trait_leader } } }
+				RI_create_operator_silent = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_chnut_01_trait_leader } } }
+				RI_create_operator_chnut = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_shwaz_01_trait_leader } } }
+				RI_create_operator_shwaz = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ebnhlz_01_trait_leader } } }
+				RI_create_operator_ebnhlz = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_noirc_01_trait_leader } } }
+				RI_create_operator_noirc = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_lasher_01_trait_leader } } }
+				RI_create_operator_lasher = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_hmau_01_trait_leader } } }
+				RI_create_operator_hmau = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_red_01_trait_leader } } }
+				RI_create_operator_red = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_vigna_01_trait_leader } } }
+				RI_create_operator_vigna = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_rfalcn_01_trait_leader } } }
+				RI_create_operator_rfalcn = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_clour_01_trait_leader } } }
+				RI_create_operator_clour = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_bgsnow_01_trait_leader } } }
+				RI_create_operator_bgsnow = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_kormr_01_trait_leader } } }
+				RI_create_operator_kormr = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_bldsk_01_trait_leader } } }
+				RI_create_operator_bldsk = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_waaifu_01_trait_leader } } }
+				RI_create_operator_waaifu = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_whitw2_01_trait_leader } } }
+				RI_create_operator_whitw2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_huang_01_trait_leader } } }
+				RI_create_operator_huang = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ashlok_01_trait_leader } } }
+				RI_create_operator_ashlok = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_swllow_01_trait_leader } } }
+				RI_create_operator_swllow = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ash_01_trait_leader } } }
+				RI_create_operator_ash = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_noirc2_01_trait_leader } } }
+				RI_create_operator_noirc2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_firwhl_01_trait_leader } } }
+				RI_create_operator_firwhl = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_hpsts_01_trait_leader } } }
+				RI_create_operator_hpsts = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_heyak_01_trait_leader } } }
+				RI_create_operator_heyak = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_mcnist_01_trait_leader } } }
+				RI_create_operator_mcnist = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_kichi_01_trait_leader } } }
+				RI_create_operator_kichi = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_aurora_01_trait_leader } } }
+				RI_create_operator_aurora = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_elysm_01_trait_leader } } }
+				RI_create_operator_elysm = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_thorns_01_trait_leader } } }
+				RI_create_operator_thorns = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ccheal_01_trait_leader } } }
+				RI_create_operator_ccheal = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_jcinta_01_trait_leader } } }
+				RI_create_operator_jcinta = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_chiave_01_trait_leader } } }
+				RI_create_operator_chiave = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_chen2_01_trait_leader } } }
+				RI_create_operator_chen2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_durnar_01_trait_leader } } }
+				RI_create_operator_durnar = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_texas2_01_trait_leader } } }
+				RI_create_operator_texas2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_blkkgt_01_trait_leader } } }
+				RI_create_operator_blkkgt = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_forcer_01_trait_leader } } }
+				RI_create_operator_forcer = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_yak_01_trait_leader } } }
+				RI_create_operator_yak = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_strong_01_trait_leader } } }
+				RI_create_operator_strong = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_jaksel_01_trait_leader } } }
+				RI_create_operator_jaksel = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_jesica_01_trait_leader } } }
+				RI_create_operator_jesica = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_makoto_01_trait_leader } } }
+				RI_create_operator_makoto = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_bdhkgt_01_trait_leader } } }
+				RI_create_operator_bdhkgt = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_leizi_01_trait_leader } } }
+				RI_create_operator_leizi = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ncdeer_01_trait_leader } } }
+				RI_create_operator_ncdeer = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_phatm2_01_trait_leader } } }
+				RI_create_operator_phatm2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ju_01_trait_leader } } }
+				RI_create_operator_ju = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_cammou_01_trait_leader } } }
+				RI_create_operator_cammou = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_kafka_01_trait_leader } } }
+				RI_create_operator_kafka = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_billro_01_trait_leader } } }
+				RI_create_operator_billro = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ardign_01_trait_leader } } }
+				RI_create_operator_ardign = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_kalts_01_trait_leader } } }
+				RI_create_operator_kalts = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_kalts2_01_trait_leader } } }
+				RI_create_operator_kalts2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_cathy_01_trait_leader } } }
+				RI_create_operator_cathy = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_closur_01_trait_leader } } }
+				RI_create_operator_closur = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_moeshd_01_trait_leader } } }
+				RI_create_operator_moeshd = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_kroos_01_trait_leader } } }
+				RI_create_operator_kroos = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_cutter_01_trait_leader } } }
+				RI_create_operator_cutter = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_cerber_01_trait_leader } } }
+				RI_create_operator_cerber = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_sora_01_trait_leader } } }
+				RI_create_operator_sora = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_catap_01_trait_leader } } }
+				RI_create_operator_catap = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_spuria_01_trait_leader } } }
+				RI_create_operator_spuria = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_archet_01_trait_leader } } }
+				RI_create_operator_archet = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_absin_01_trait_leader } } }
+				RI_create_operator_absin = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_phatom_01_trait_leader } } }
+				RI_create_operator_phatom = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_whitew_01_trait_leader } } }
+				RI_create_operator_whitew = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_lionhd_01_trait_leader } } }
+				RI_create_operator_lionhd = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_laios_01_trait_leader } } }
+				RI_create_operator_laios = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ray_01_trait_leader } } }
+				RI_create_operator_ray = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_bluep_01_trait_leader } } }
+				RI_create_operator_bluep = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_lmlee_01_trait_leader } } }
+				RI_create_operator_lmlee = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_catap2_01_trait_leader } } }
+				RI_create_operator_catap2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_liskam_01_trait_leader } } }
+				RI_create_operator_liskam = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_lemuen_01_trait_leader } } }
+				RI_create_operator_lemuen = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_fang2_01_trait_leader } } }
+				RI_create_operator_fang2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_gravel_01_trait_leader } } }
+				RI_create_operator_gravel = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_leto_01_trait_leader } } }
+				RI_create_operator_leto = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_brownb_01_trait_leader } } }
+				RI_create_operator_brownb = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_tanya_01_trait_leader } } }
+				RI_create_operator_tanya = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_lin_01_trait_leader } } }
+				RI_create_operator_lin = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_nearl_01_trait_leader } } }
+				RI_create_operator_nearl = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_swire2_01_trait_leader } } }
+				RI_create_operator_swire2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_headbr_01_trait_leader } } }
+				RI_create_operator_headbr = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_threye_01_trait_leader } } }
+				RI_create_operator_threye = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_svash2_01_trait_leader } } }
+				RI_create_operator_svash2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_gnosis_01_trait_leader } } }
+				RI_create_operator_gnosis = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_lisa_01_trait_leader } } }
+				RI_create_operator_lisa = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_graceb_01_trait_leader } } }
+				RI_create_operator_graceb = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_falco_01_trait_leader } } }
+				RI_create_operator_falco = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ling_01_trait_leader } } }
+				RI_create_operator_ling = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_lumen_01_trait_leader } } }
+				RI_create_operator_lumen = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_shotst_01_trait_leader } } }
+				RI_create_operator_shotst = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_takila_01_trait_leader } } }
+				RI_create_operator_takila = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_reckpr_01_trait_leader } } }
+				RI_create_operator_reckpr = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_luton_01_trait_leader } } }
+				RI_create_operator_luton = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_robrta_01_trait_leader } } }
+				RI_create_operator_robrta = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_robin_01_trait_leader } } }
+				RI_create_operator_robin = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_buddy_01_trait_leader } } }
+				RI_create_operator_buddy = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_lolxh_01_trait_leader } } }
+				RI_create_operator_lolxh = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_logos_01_trait_leader } } }
+				RI_create_operator_logos = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_rockr_01_trait_leader } } }
+				RI_create_operator_rockr = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_windft_01_trait_leader } } }
+				RI_create_operator_windft = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_mlynar_01_trait_leader } } }
+				RI_create_operator_mlynar = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_marcil_01_trait_leader } } }
+				RI_create_operator_marcil = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_mgllan_01_trait_leader } } }
+				RI_create_operator_mgllan = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_melnte_01_trait_leader } } }
+				RI_create_operator_melnte = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_melan_01_trait_leader } } }
+				RI_create_operator_melan = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_mm_01_trait_leader } } }
+				RI_create_operator_mm = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_otter_01_trait_leader } } }
+				RI_create_operator_otter = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_rosmon_01_trait_leader } } }
+				RI_create_operator_rosmon = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_puzzle_01_trait_leader } } }
+				RI_create_operator_puzzle = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_beagle_01_trait_leader } } }
+				RI_create_operator_beagle = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_beewax_01_trait_leader } } }
+				RI_create_operator_beewax = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_glider_01_trait_leader } } }
+				RI_create_operator_glider = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_peper_01_trait_leader } } }
+				RI_create_operator_peper = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_aphris_01_trait_leader } } }
+				RI_create_operator_aphris = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_morgan_01_trait_leader } } }
+				RI_create_operator_morgan = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_cetsyr_01_trait_leader } } }
+				RI_create_operator_cetsyr = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_myrrh_01_trait_leader } } }
+				RI_create_operator_myrrh = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_mostma_01_trait_leader } } }
+				RI_create_operator_mostma = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_mlyss_01_trait_leader } } }
+				RI_create_operator_mlyss = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_wulfen_01_trait_leader } } }
+				RI_create_operator_wulfen = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_frncat_01_trait_leader } } }
+				RI_create_operator_frncat = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_aprot_01_trait_leader } } }
+				RI_create_operator_aprot = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_narant_01_trait_leader } } }
+				RI_create_operator_narant = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_nasti_01_trait_leader } } }
+				RI_create_operator_nasti = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_angel_01_trait_leader } } }
+				RI_create_operator_angel = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_nymph_01_trait_leader } } }
+				RI_create_operator_nymph = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_mudrok_01_trait_leader } } }
+				RI_create_operator_mudrok = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_nian_01_trait_leader } } }
+				RI_create_operator_nian = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_headb2_01_trait_leader } } }
+				RI_create_operator_headb2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_nowell_01_trait_leader } } }
+				RI_create_operator_nowell = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_pallas_01_trait_leader } } }
+				RI_create_operator_pallas = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_bubble_01_trait_leader } } }
+				RI_create_operator_bubble = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_popka_01_trait_leader } } }
+				RI_create_operator_popka = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_pedro_01_trait_leader } } }
+				RI_create_operator_pedro = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_pepe_01_trait_leader } } }
+				RI_create_operator_pepe = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_prove_01_trait_leader } } }
+				RI_create_operator_prove = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_chilc_01_trait_leader } } }
+				RI_create_operator_chilc = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_yato2_01_trait_leader } } }
+				RI_create_operator_yato2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_kirara_01_trait_leader } } }
+				RI_create_operator_kirara = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_totter_01_trait_leader } } }
+				RI_create_operator_totter = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_sleach_01_trait_leader } } }
+				RI_create_operator_sleach = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_buildr_01_trait_leader } } }
+				RI_create_operator_buildr = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_scave_01_trait_leader } } }
+				RI_create_operator_scave = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_finlpp_01_trait_leader } } }
+				RI_create_operator_finlpp = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_vulpis_01_trait_leader } } }
+				RI_create_operator_vulpis = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_toddi_01_trait_leader } } }
+				RI_create_operator_toddi = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_mortis_01_trait_leader } } }
+				RI_create_operator_mortis = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_demkni_01_trait_leader } } }
+				RI_create_operator_demkni = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_dolris_01_trait_leader } } }
+				RI_create_operator_dolris = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_mberry_01_trait_leader } } }
+				RI_create_operator_mberry = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_zumama_01_trait_leader } } }
+				RI_create_operator_zumama = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_sensi_01_trait_leader } } }
+				RI_create_operator_sensi = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_papyrs_01_trait_leader } } }
+				RI_create_operator_papyrs = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_f12yin_01_trait_leader } } }
+				RI_create_operator_f12yin = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_thumpy_01_trait_leader } } }
+				RI_create_operator_thumpy = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_blitz_01_trait_leader } } }
+				RI_create_operator_blitz = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_shining_01_trait_leader } } }
+				RI_create_operator_shining = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_snakek_01_trait_leader } } }
+				RI_create_operator_snakek = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_sesa_01_trait_leader } } }
+				RI_create_operator_sesa = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_indigo_01_trait_leader } } }
+				RI_create_operator_indigo = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_deepcl_01_trait_leader } } }
+				RI_create_operator_deepcl = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_baslin_01_trait_leader } } }
+				RI_create_operator_baslin = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_udflow_01_trait_leader } } }
+				RI_create_operator_udflow = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_sbell2_01_trait_leader } } }
+				RI_create_operator_sbell2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_excu2_01_trait_leader } } }
+				RI_create_operator_excu2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_swire_01_trait_leader } } }
+				RI_create_operator_swire = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_mantic_01_trait_leader } } }
+				RI_create_operator_mantic = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_asbest_01_trait_leader } } }
+				RI_create_operator_asbest = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_quartz_01_trait_leader } } }
+				RI_create_operator_quartz = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_tmslot_01_trait_leader } } }
+				RI_create_operator_tmslot = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_panda_01_trait_leader } } }
+				RI_create_operator_panda = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_serum_01_trait_leader } } }
+				RI_create_operator_serum = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_stward_01_trait_leader } } }
+				RI_create_operator_stward = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_surtr_01_trait_leader } } }
+				RI_create_operator_surtr = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_crosly_01_trait_leader } } }
+				RI_create_operator_crosly = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_milu_01_trait_leader } } }
+				RI_create_operator_milu = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_shu_01_trait_leader } } }
+				RI_create_operator_shu = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_iana_01_trait_leader } } }
+				RI_create_operator_iana = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_rfrost_01_trait_leader } } }
+				RI_create_operator_rfrost = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_frostl_01_trait_leader } } }
+				RI_create_operator_frostl = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_brigid_01_trait_leader } } }
+				RI_create_operator_brigid = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_mizuki_01_trait_leader } } }
+				RI_create_operator_mizuki = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_leizi2_01_trait_leader } } }
+				RI_create_operator_leizi2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_skadi_01_trait_leader } } }
+				RI_create_operator_skadi = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_necras_01_trait_leader } } }
+				RI_create_operator_necras = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_aprl_01_trait_leader } } }
+				RI_create_operator_aprl = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_pinecn_01_trait_leader } } }
+				RI_create_operator_pinecn = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_makiri_01_trait_leader } } }
+				RI_create_operator_makiri = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_excu_01_trait_leader } } }
+				RI_create_operator_excu = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_susuro_01_trait_leader } } }
+				RI_create_operator_susuro = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_cello_01_trait_leader } } }
+				RI_create_operator_cello = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_halo2_01_trait_leader } } }
+				RI_create_operator_halo2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_acdrop_01_trait_leader } } }
+				RI_create_operator_acdrop = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_flint_01_trait_leader } } }
+				RI_create_operator_flint = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_palico_01_trait_leader } } }
+				RI_create_operator_palico = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_myrtle_01_trait_leader } } }
+				RI_create_operator_myrtle = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_tecno_01_trait_leader } } }
+				RI_create_operator_tecno = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_tomimi_01_trait_leader } } }
+				RI_create_operator_tomimi = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_typhon_01_trait_leader } } }
+				RI_create_operator_typhon = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_titi_01_trait_leader } } }
+				RI_create_operator_titi = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_skfire_01_trait_leader } } }
+				RI_create_operator_skfire = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_skybx_01_trait_leader } } }
+				RI_create_operator_skybx = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_tuye_01_trait_leader } } }
+				RI_create_operator_tuye = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_siege_01_trait_leader } } }
+				RI_create_operator_siege = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_wanqin_01_trait_leader } } }
+				RI_create_operator_wanqin = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_wang_01_trait_leader } } }
+				RI_create_operator_wang = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_breeze_01_trait_leader } } }
+				RI_create_operator_breeze = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_vvana_01_trait_leader } } }
+				RI_create_operator_vvana = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_vrdant_01_trait_leader } } }
+				RI_create_operator_vrdant = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_siege2_01_trait_leader } } }
+				RI_create_operator_siege2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_wisdel_01_trait_leader } } }
+				RI_create_operator_wisdel = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_veen_01_trait_leader } } }
+				RI_create_operator_veen = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_sddrag_01_trait_leader } } }
+				RI_create_operator_sddrag = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_weedy_01_trait_leader } } }
+				RI_create_operator_weedy = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_warmy_01_trait_leader } } }
+				RI_create_operator_warmy = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ulpia_01_trait_leader } } }
+				RI_create_operator_ulpia = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_turdus_01_trait_leader } } }
+				RI_create_operator_turdus = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_nothin_01_trait_leader } } }
+				RI_create_operator_nothin = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_vodfox_01_trait_leader } } }
+				RI_create_operator_vodfox = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_dusk_01_trait_leader } } }
+				RI_create_operator_dusk = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_folivo_01_trait_leader } } }
+				RI_create_operator_folivo = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ceylon_01_trait_leader } } }
+				RI_create_operator_ceylon = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_tinman_01_trait_leader } } }
+				RI_create_operator_tinman = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_blemsh_01_trait_leader } } }
+				RI_create_operator_blemsh = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_quercu_01_trait_leader } } }
+				RI_create_operator_quercu = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_wyvern_01_trait_leader } } }
+				RI_create_operator_wyvern = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_cairn_01_trait_leader } } }
+				RI_create_operator_cairn = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_grabds_01_trait_leader } } }
+				RI_create_operator_grabds = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ctable_01_trait_leader } } }
+				RI_create_operator_ctable = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_akkord_01_trait_leader } } }
+				RI_create_operator_akkord = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_flwr2_01_trait_leader } } }
+				RI_create_operator_flwr2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_angel2_01_trait_leader } } }
+				RI_create_operator_angel2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_rmixer_01_trait_leader } } }
+				RI_create_operator_rmixer = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_astesi_01_trait_leader } } }
+				RI_create_operator_astesi = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_hsguma_01_trait_leader } } }
+				RI_create_operator_hsguma = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_halo_01_trait_leader } } }
+				RI_create_operator_halo = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_xingzh_01_trait_leader } } }
+				RI_create_operator_xingzh = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_almond_01_trait_leader } } }
+				RI_create_operator_almond = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_humus_01_trait_leader } } }
+				RI_create_operator_humus = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_whispr_01_trait_leader } } }
+				RI_create_operator_whispr = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_snhunt_01_trait_leader } } }
+				RI_create_operator_snhunt = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_qanik_01_trait_leader } } }
+				RI_create_operator_qanik = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_snsant_01_trait_leader } } }
+				RI_create_operator_snsant = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_surfer_01_trait_leader } } }
+				RI_create_operator_surfer = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_rang_01_trait_leader } } }
+				RI_create_operator_rang = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_blackd_01_trait_leader } } }
+				RI_create_operator_blackd = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_slchan_01_trait_leader } } }
+				RI_create_operator_slchan = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_folnic_01_trait_leader } } }
+				RI_create_operator_folnic = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_flameb_01_trait_leader } } }
+				RI_create_operator_flameb = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_lava_01_trait_leader } } }
+				RI_create_operator_lava = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_lava2_01_trait_leader } } }
+				RI_create_operator_lava2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_utage_01_trait_leader } } }
+				RI_create_operator_utage = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_orchd2_01_trait_leader } } }
+				RI_create_operator_orchd2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_flamtl_01_trait_leader } } }
+				RI_create_operator_flamtl = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_reed2_01_trait_leader } } }
+				RI_create_operator_reed2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_cement_01_trait_leader } } }
+				RI_create_operator_cement = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_haruka_01_trait_leader } } }
+				RI_create_operator_haruka = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_nearl2_01_trait_leader } } }
+				RI_create_operator_nearl2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_kjera_01_trait_leader } } }
+				RI_create_operator_kjera = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_wildmn_01_trait_leader } } }
+				RI_create_operator_wildmn = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_blkngt_01_trait_leader } } }
+				RI_create_operator_blkngt = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_nblade_01_trait_leader } } }
+				RI_create_operator_nblade = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_nightm_01_trait_leader } } }
+				RI_create_operator_nightm = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_nights_01_trait_leader } } }
+				RI_create_operator_nights = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_cgbird_01_trait_leader } } }
+				RI_create_operator_cgbird = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ifrit_01_trait_leader } } }
+				RI_create_operator_ifrit = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ines_01_trait_leader } } }
+				RI_create_operator_ines = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ethan_01_trait_leader } } }
+				RI_create_operator_ethan = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_rdoc_01_trait_leader } } }
+				RI_create_operator_rdoc = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_pasngr_01_trait_leader } } }
+				RI_create_operator_pasngr = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_tiger_01_trait_leader } } }
+				RI_create_operator_tiger = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_svrash_01_trait_leader } } }
+				RI_create_operator_svrash = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_thorn2_01_trait_leader } } }
+				RI_create_operator_thorn2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_etlchi_01_trait_leader } } }
+				RI_create_operator_etlchi = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_inside_01_trait_leader } } }
+				RI_create_operator_inside = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ghost_01_trait_leader } } }
+				RI_create_operator_ghost = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_amoris_01_trait_leader } } }
+				RI_create_operator_amoris = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_yu_01_trait_leader } } }
+				RI_create_operator_yu = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_aglna2_01_trait_leader } } }
+				RI_create_operator_aglna2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_crow_01_trait_leader } } }
+				RI_create_operator_crow = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_fmout_01_trait_leader } } }
+				RI_create_operator_fmout = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_fartth_01_trait_leader } } }
+				RI_create_operator_fartth = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_tknogi_01_trait_leader } } }
+				RI_create_operator_tknogi = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_midn_01_trait_leader } } }
+				RI_create_operator_midn = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_yukari_01_trait_leader } } }
+				RI_create_operator_yukari = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_caper_01_trait_leader } } }
+				RI_create_operator_caper = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_ctrail_01_trait_leader } } }
+				RI_create_operator_ctrail = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_meteo_01_trait_leader } } }
+				RI_create_operator_meteo = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_poca_01_trait_leader } } }
+				RI_create_operator_poca = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_hsgma2_01_trait_leader } } }
+				RI_create_operator_hsgma2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_tachak_01_trait_leader } } }
+				RI_create_operator_tachak = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_kaitou_01_trait_leader } } }
+				RI_create_operator_kaitou = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_branch_01_trait_leader } } }
+				RI_create_operator_branch = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_glassb_01_trait_leader } } }
+				RI_create_operator_glassb = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_mantra_01_trait_leader } } }
+				RI_create_operator_mantra = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_jnight_01_trait_leader } } }
+				RI_create_operator_jnight = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_lessng_01_trait_leader } } }
+				RI_create_operator_lessng = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_malist_01_trait_leader } } }
+				RI_create_operator_malist = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_chyue_01_trait_leader } } }
+				RI_create_operator_chyue = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_blaze2_01_trait_leader } } }
+				RI_create_operator_blaze2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_sidero_01_trait_leader } } }
+				RI_create_operator_sidero = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_skadi2_01_trait_leader } } }
+				RI_create_operator_skadi2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_hbisc2_01_trait_leader } } }
+				RI_create_operator_hbisc2 = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_lunacu_01_trait_leader } } }
+				RI_create_operator_lunacu = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_orchid_01_trait_leader } } }
+				RI_create_operator_orchid = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_zuole_01_trait_leader } } }
+				RI_create_operator_zuole = yes
+			}
+
+        }
+    }
+}

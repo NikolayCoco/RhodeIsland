@@ -20,12 +20,4 @@ RI_2D_portrait_trigger = {
     has_global_variable = RI_2D_portrait_enabled
     RI_operator_trigger = yes
 }
-# 存在尚未被招募的干员
-RI_exist_operator = {
-    custom_tooltip = {
-        text = RI_exist_operator_tooltip
-        OR = {
-            NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_amiya_01_trait_leader } }
-        }
-    }
-}
+# 存在尚未被招募的干员 → 定义见 RI_exist_operators.txt（M2 生成 431 全量）

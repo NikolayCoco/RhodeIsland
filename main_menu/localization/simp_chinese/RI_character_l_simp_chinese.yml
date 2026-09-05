@@ -33,10 +33,4 @@ l_simp_chinese:
  RI_character_events.1.desc_immortal: "$RI_character_events.1.desc$\n\n#italic [target_character.GetName]经历漫长的岁月，拥有悠长的寿数。#!"
  RI_character_events.1.desc_child: "$RI_character_events.1.desc$\n\n#italic [target_character.GetName]还只是一个孩子，将会在16岁后正式参与事务。#!"
  RI_character_events.1.a: "欢迎加入罗德岛"
- # 干员名与称号
- nameF_Amiya: "阿米娅"
- nameL_RhodesIsland: "罗德岛"
- RI_amiya_01_trait: "阿米娅"
- desc_RI_amiya_01_trait: "罗德岛的公开领袖。作为感染者的她，仍以纤细的肩膀扛起整座罗德岛的前行方向。"
- RI_amiya_01_trait_leader: "阿米娅"
- desc_RI_amiya_01_trait_leader: "「以源石技艺为剑，为感染者的明天而战。」"
+ # 干员名与称号：见 RI_operators_l_simp_chinese.yml（M2 生成 431 实装干员）

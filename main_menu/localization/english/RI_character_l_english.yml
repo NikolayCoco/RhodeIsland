@@ -33,9 +33,4 @@ l_english:
  RI_character_events.1.desc_immortal: "$RI_character_events.1.desc$\n\n#italic [target_character.GetName] has lived through the long years and holds a long lifespan.#!"
  RI_character_events.1.desc_child: "$RI_character_events.1.desc$\n\n#italic [target_character.GetName] is still a child; they will take part in affairs after turning 16.#!"
  RI_character_events.1.a: "Welcome to Rhodes Island"
- nameF_Amiya: "Amiya"
- nameL_RhodesIsland: "Rhodes Island"
- RI_amiya_01_trait: "Amiya"
- desc_RI_amiya_01_trait: "The public leader of Rhodes Island. As an Infected, she still carries the whole of Rhodes Island forward upon her slender shoulders."
- RI_amiya_01_trait_leader: "Amiya"
- desc_RI_amiya_01_trait_leader: "\"With Originium Arts as my blade, I fight for the tomorrow of the Infected.\""
+ # Operator names & epithets: see RI_operators_l_english.yml (M2 generated, 431 released Operators)

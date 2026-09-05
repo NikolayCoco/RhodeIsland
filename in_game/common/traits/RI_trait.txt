@@ -56,13 +56,4 @@ RI_specialist_trait = { # 特种
 	}
 }
 
-# ======== 干员内阁特质（category = cabinet，每名干员一条 _01） ========
-# 阿米娅 Amiya
-RI_amiya_01_trait = {
-	category = cabinet
-	allow = { always = yes }
-	modifier = {
-		army_artillery_power = 0.1
-		research_speed_modifier = 0.05
-	}
-}
+# 每名实装干员的身份特质（RI_<code>_01_trait）见 RI_operator_traits.txt（M2 生成）
