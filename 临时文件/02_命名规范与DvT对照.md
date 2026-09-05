@@ -142,3 +142,23 @@
 ### D. DvT 有、本 mod 无（被砍内容对应文件一并删除，正常）
 cabinet_actions · country_interactions · genes · prices · religion_groups · religions · situation · subject_types · DvT_2DFoil.py(M4 再建 RI_2DFoil.py) · main_menu/gui/shared/DvT_icons.gui
 
+## 12. 本地化（loc）文件对照 DvT（2026-09 整理）
+
+> loc 文件名规则：`<前缀>_l_<语言>.yml`（必须 BOM）。前缀可读、与内容域对应即可。
+> DvT 把「建筑」独立成 `DvT_buliding_l`（其拼写即 buliding，本 mod 用正确拼写 building）；角色 bulk loc 全在 `DvT_character_l`。
+
+### 已对齐（同构）
+| DvT loc 文件 | RI loc 文件 | 内容 |
+|---|---|---|
+| DvT_buliding_l | **RI_building_l**（新建）| 建筑名/desc/维护（RI_rhodes_building、RI_rhodes_building_desc、RI_rhodes_maintenance）|
+| DvT_character_l | RI_character_l | CI / 基底 STATIC_MODIFIER / 干员事件（bulk 拆分见下）|
+| DvT_culture_l | RI_culture_l | 泰拉文化（terra_group/culture）|
+| DvT_estate_l | RI_estate_l | 阶层 ri_estate + pop ri_pop + MODIFIER_TYPE_* |
+| DvT_event_l | RI_event_l | 开局引导事件（RI_events.1.*）+ RI_start 静态 |
+| DvT_IO_l | RI_IO_l | IO RI_rhodes_IO + 货币/动作/提示（建筑 key 已移出，勿放回）|
+
+### C2. loc 拆分文件（对应 DvT_character_l 的 bulk 部分；431 体量需拆分，命名仍 RI_ 语义）
+- `RI_operators_l_*.yml`：431 干员 trait name/desc/leader + belong trait + nameF_*/nameL_*（≈2238 keys）
+- `RI_trait_l_*.yml`：8 职业标签 trait（RI_vanguard_trait 等）
+- ↔ DvT: `DvT_character_l` 单文件承载全部（百人量级可单文件，千级不行）
+
