@@ -1,0 +1,437 @@
+idx	cn	en	charId	rarity	star	ability	prof	branch	belong	surname	gender	origin	race	bday
+	12F	12F	char_009_12fce	1	2	70	术师	扩散术师	罗德岛	罗德岛	男	不明	萨弗拉	3月3日
+	Castle-3	Castle-3	char_286_cast3	0	1	40	近卫	无畏者	罗德岛	罗德岛	男			
+	CONFESS-47	CONFESS-47	char_4188_confes	0	1	40	先锋	尖兵	拉特兰	拉特兰	未知			
+	Friston-3	Friston-3	char_4093_frston	0	1	40	重装	铁卫	罗德岛	罗德岛	男			
+	GALLUS²	GALLUS²	char_4227_gallus	0	1	40	术师	中坚术师	罗德岛	罗德岛				
+	Lancet-2	Lancet-2	char_285_medic2	0	1	40	医疗	医师	罗德岛	罗德岛	女			
+	Miss.Christine	Miss.Christine	char_4198_christ	4	5	90	术师	本源术师	维多利亚	维多利亚	女士	未知	未公开	未知
+	Mon3tr	Mon3tr	char_4179_monstr	5	6	95	医疗	链愈师	罗德岛	罗德岛	女	罗德岛	未公开	7月25日
+	PhonoR-0	PhonoR-0	char_4136_phonor	0	1	40	辅助	巫役	罗德岛	罗德岛	女			
+	Pith	Pith	char_509_acast	4	5	90	术师	扩散术师	罗德岛	罗德岛-精英干员	女	维多利亚	黎博利	6月14日
+	Sharp	Sharp	char_508_aguard	4	5	90	近卫	无畏者	罗德岛	罗德岛-精英干员	男	哥伦比亚	斐迪亚	12月19日
+	Stormeye	Stormeye	char_511_asnipe	4	5	90	狙击	速射手	罗德岛	罗德岛-精英干员	男	卡兹戴尔	萨卡兹	2月12日
+	THRM-EX	Thermal-EX	char_376_therex	0	1	40	特种	处决者	罗德岛	罗德岛	男			
+	Touch	Touch	char_510_amedic	4	5	90	医疗	医师	罗德岛	罗德岛-精英干员	女	莱塔尼亚	卡普里尼	11月12日
+	U-Official	U-Official	char_4091_ulika	0	1	40	辅助	吟游者	罗德岛	罗德岛	女	未公开	札拉克	1月4日
+	W	W	char_113_cqbw	5	6	95	狙击	炮手		巴别塔	女	卡兹戴尔	萨卡兹	本人表示遗忘
+	阿	Aak	char_225_haak	5	6	95	特种	怪杰	龙门	鲤氏侦探事务所	男	龙门	菲林	3月25日
+	阿兰娜	Alanna	char_4178_alanna	4	5	90	辅助	工匠	雷姆必拓	雷姆必拓	女	雷姆必拓	萨弗拉	4月17日
+	阿罗玛	Aroma	char_446_aroma	4	5	90	术师	轰击术师	叙拉古	叙拉古	女	叙拉古	鲁珀	8月1日
+	阿米娅	Amiya	char_002_amiya	4	5	90	术师	中坚术师	罗德岛	罗德岛	女	雷姆必拓	卡特斯/奇美拉	12月23日
+	阿米娅(近卫)	Amiya	char_1001_amiya2	4	5	90	近卫	术战者	罗德岛	罗德岛	女	雷姆必拓	卡特斯/奇美拉	12月23日
+	阿米娅(医疗)	Amiya	char_1037_amiya3	4	5	90	医疗	咒愈师	罗德岛	罗德岛	女	雷姆必拓	卡特斯/奇美拉	12月23日
+	阿斯卡纶	Ascalon	char_4132_ascln	5	6	95	特种	伏击客	罗德岛	S.W.E.E.P.	女	卡兹戴尔	萨卡兹	未知
+	阿消	Shaw	char_277_sqrrel	3	4	85	特种	推击手	龙门	龙门	女	龙门	札拉克	1月5日
+	埃癸斯	Aegis	char_4218_aigis	4	5	90	狙击	裂空炮手		S.E.E.S.	女	未录入	未录入	未录入
+	埃拉托	Erato	char_4043_erato	4	5	90	狙击	攻城手	米诺斯	米诺斯	女	米诺斯	黎博利	3月14日
+	艾拉	Ela	char_4123_ela	5	6	95	特种	陷阱师		彩虹小队	女	未知	未知	11月8日
+	艾丽妮	Irene	char_4009_irene	5	6	95	近卫	剑豪	伊比利亚	伊比利亚	女	伊比利亚	黎博利	1月3日
+	艾丝黛尔	Estelle	char_127_estell	3	4	85	近卫	强攻手	萨尔贡	萨尔贡	女	未公开	阿达克利斯	2月14日
+	艾雅法拉	Eyjafjalla	char_180_amgoat	5	6	95	术师	中坚术师	莱塔尼亚	莱塔尼亚	女	莱塔尼亚	卡普里尼	10月18日
+	爱丽丝	Iris	char_338_iris	4	5	90	术师	秘术师	维多利亚	维多利亚	女	维多利亚	菲林	4月2日
+	安比尔	Ambriel	char_302_glaze	3	4	85	狙击	神射手	拉特兰	拉特兰	女	拉特兰	萨科塔	1月13日
+	安德切尔	Adnachiel	char_211_adnach	2	3	80	狙击	速射手	罗德岛	行动预备组A4	男	拉特兰	萨科塔	5月30日
+	安洁莉娜	Angelina	char_291_aglina	5	6	95	辅助	凝滞师	叙拉古	叙拉古	女	叙拉古	沃尔珀	5月14日
+	安赛尔	Ansel	char_212_ansel	2	3	80	医疗	医师	罗德岛	行动预备组A4	男	雷姆必拓	卡特斯	1月31日
+	安哲拉	Andreana	char_218_cuttle	4	5	90	狙击	神射手	阿戈尔	深海猎人	女	伊比利亚	阿戈尔	11月16日
+	暗索	Rope	char_236_rope	3	4	85	特种	钩索师	龙门	龙门	女	雷姆必拓	卡特斯	4月4日
+	奥达	Odda	char_4131_odda	4	5	90	近卫	撼地者	罗德岛	罗德岛	男	卡兹戴尔	萨卡兹	1月1日
+	奥斯塔	Aosta	char_346_aosta	4	5	90	狙击	散射手	叙拉古	贾维团伙	男	叙拉古	鲁珀	5月9日
+	八幡海铃	Yahata Umiri	char_4186_tmoris	4	5	90	特种	伏击客		Ave Mujica	女	未知	未知	4月7日
+	白金	Platinum	char_204_platnm	4	5	90	狙击	速射手	卡西米尔	卡西米尔	女	卡西米尔	库兰塔	2月13日
+	白面鸮	Ptilopsis	char_128_plosis	4	5	90	医疗	群愈师	哥伦比亚	莱茵生命	女	哥伦比亚	黎博利	10月6日
+	白铁	Stainless	char_4072_ironmn	5	6	95	辅助	工匠	维多利亚	维多利亚	男	维多利亚	菲林	4月11日
+	白雪	ShiraYuki	char_118_yuki	3	4	85	狙击	炮手	东	东	女	东国	阿纳缇	7月20日
+	百炼嘉维尔	Gavial the Invincible	char_1026_gvial2	5	6	95	近卫	强攻手	罗德岛	罗德岛	女	萨尔贡	阿达克利斯	5月1日
+	柏喙	Bibeak	char_252_bibeak	4	5	90	近卫	剑豪	萨米	萨米	女	萨米	黎博利	12月12日
+	摆渡人	Varkáris	char_4166_varkis	4	5	90	近卫	强攻手	米诺斯	米诺斯	男	米诺斯	丰蹄	11月17日
+	拜松	Bison	char_325_bison	4	5	90	重装	铁卫	龙门	龙门	男	龙门	丰蹄	10月15日
+	斑点	Spot	char_284_spot	2	3	80	重装	守护者	罗德岛	行动预备组A6	男	萨尔贡	瑞柏巴	4月30日
+	薄绿	Mint	char_388_mint	4	5	90	术师	阵法术师	维多利亚	维多利亚	女	维多利亚	菲林	2月5日
+	暴行	Savage	char_230_savage	4	5	90	近卫	强攻手	雷姆必拓	雷姆必拓	女	雷姆必拓	卡特斯	6月30日
+	暴雨	Heavyrain	char_304_zebra	4	5	90	重装	铁卫	罗德岛	罗德岛	女	萨尔贡	库兰塔	3月3日
+	贝洛内	Bellone	char_4037_demetr	5	6	95	近卫	斗士	叙拉古	叙拉古	男	叙拉古	鲁珀	8月6日
+	贝娜	Bena	char_369_bena	4	5	90	特种	傀儡师	维多利亚	维多利亚	女	维多利亚	卡普里尼	4月3日
+	鞭刃	Whislash	char_265_sophia	4	5	90	近卫	教官	卡西米尔	卡西米尔	女	卡西米尔	库兰塔	6月28日
+	冰酿	Coldshot	char_4104_coldst	4	5	90	狙击	猎手	哥伦比亚	哥伦比亚	女	哥伦比亚	埃拉菲亚	7月26日
+	波卜	Bobbing	char_487_bobb	4	5	90	辅助	巫役	哥伦比亚	哥伦比亚	男	哥伦比亚	佩洛	3月11日
+	波登可	Podenco	char_258_podego	3	4	85	辅助	凝滞师	罗德岛	罗德岛	女	玻利瓦尔	佩洛	3月25日
+	伯塔尼	Ботани	char_4223_botany	4	5	90	辅助	巫役	乌萨斯	乌萨斯	女	乌萨斯	埃拉菲亚	2月13日
+	布丁	Pudding	char_4004_pudd	3	4	85	术师	链术师	哥伦比亚	哥伦比亚	女	哥伦比亚	阿戈尔	12月21日
+	布洛卡	Broca	char_356_broca	4	5	90	近卫	强攻手	叙拉古	贾维团伙	男	叙拉古	菲林	2月4日
+	裁度	Figurino	char_4155_talr	4	5	90	特种	行商	叙拉古	叙拉古	男	叙拉古	鲁珀	1月21日
+	苍苔	Bryophyta	char_4106_bryota	4	5	90	近卫	教官	哥伦比亚	汐斯塔	男	汐斯塔	黎博利	9月29日
+	缠丸	Matoimaru	char_289_gyuki	3	4	85	近卫	无畏者	东	东	女	东国	鬼	1月3日
+	车尔尼	Czerny	char_4047_pianst	4	5	90	重装	驭法铁卫	莱塔尼亚	莱塔尼亚	男	莱塔尼亚	埃拉菲亚	9月10日
+	陈	Ch'en	char_010_chen	5	6	95	近卫	剑豪	龙门	龙门近卫局	女	龙门	龙	7月7日
+	承曦格雷伊	Greyy the Lightningbearer	char_1027_greyy2	4	5	90	狙击	投掷手	罗德岛	罗德岛	男	玻利瓦尔	佩洛	6月6日
+	澄闪	Goldenglow	char_377_gdglow	5	6	95	术师	驭械术师	维多利亚	维多利亚	女	维多利亚	菲林	1月7日
+	骋风	Windscoot	char_445_wscoot	3	4	85	近卫	解放者	炎	炎	男	炎	菲林	11月5日
+	斥罪	Penance	char_4065_judge	5	6	95	重装	不屈者	叙拉古	叙拉古	女	叙拉古	鲁珀	7月9日
+	赤冬	Akafuyu	char_475_akafyu	4	5	90	近卫	武者	东	东	女	东国	阿戈尔	3月27日
+	赤刃明霄陈	Ch'en the Dawnstreak	char_1050_chen3	5	6	95	近卫	术战者	炎	炎	女	龙门	龙	7月7日
+	仇白	Qiubai	char_4082_qiubai	5	6	95	近卫	领主	炎	炎	女	炎	埃拉菲亚	5月14日
+	初雪	Pramanix	char_174_slbell	4	5	90	辅助	削弱者	谢拉格	谢拉格	女	谢拉格	菲林	2月13日
+	纯烬艾雅法拉	Eyjafjalla the Hvít Aska	char_1016_agoat2	5	6	95	医疗	行医	莱塔尼亚	莱塔尼亚	女	莱塔尼亚	卡普里尼	10月18日
+	伺夜	Vigil	char_427_vigil	5	6	95	先锋	战术家	叙拉古	叙拉古	男	叙拉古	鲁珀	1月15日
+	刺玫	Vendela	char_494_vendla	4	5	90	医疗	咒愈师	维多利亚	维多利亚	女	维多利亚	菲林	5月14日
+	淬羽赫默	Silence the Paradigmatic	char_1031_slent2	5	6	95	辅助	护佑者	哥伦比亚	莱茵生命	女	哥伦比亚	黎博利	5月18日
+	嵯峨	Saga	char_362_saga	5	6	95	先锋	尖兵	东	东	女	东国	佩洛	12月31日
+	达格达	Dagda	char_157_dagda	4	5	90	近卫	斗士	维多利亚	格拉斯哥帮	女	维多利亚	菲林	7月9日
+	戴菲恩	Delphine	char_4110_delphn	4	5	90	术师	秘术师	维多利亚	维多利亚	女	维多利亚	菲林	11月2日
+	但书	Proviso	char_4032_provs	4	5	90	辅助	凝滞师	卡西米尔	卡西米尔	女	卡西米尔	库兰塔	10月30日
+	导火索	Fuze	char_4126_fuze	4	5	90	近卫	强攻手		彩虹小队	男	未知	未知	10月12日
+	德克萨斯	Texas	char_102_texas	4	5	90	先锋	尖兵	龙门	企鹅物流	女	哥伦比亚	鲁珀	6月1日
+	地灵	Earthspirit	char_183_skgoat	3	4	85	辅助	凝滞师	莱塔尼亚	莱塔尼亚	女	莱塔尼亚	卡普里尼	4月5日
+	涤火杰西卡	Jessica the Liberated	char_1034_jesca2	5	6	95	重装	哨戒铁卫	哥伦比亚	黑钢国际	女	维多利亚	菲林	3月3日
+	蒂比	Tippi	char_4191_tippi	4	5	90	特种	巡空者	哥伦比亚	哥伦比亚	女	哥伦比亚	黎博利	3月17日
+	电弧	Raidian	char_4195_radian	5	6	95	辅助	召唤师	罗德岛	罗德岛-精英干员	女	乌萨斯	黎博利	2月21日
+	调香师	Perfumer	char_181_flower	3	4	85	医疗	群愈师	罗德岛	罗德岛	女	米诺斯	沃尔珀	1月30日
+	冬时	Снегyрочка	char_4208_wintim	3	4	85	先锋	情报官	乌萨斯	乌萨斯	女	乌萨斯	黎博利	12月1日
+	豆苗	Beanstalk	char_452_bstalk	3	4	85	先锋	战术家	哥伦比亚	哥伦比亚	女	哥伦比亚	瑞柏巴	3月10日
+	杜宾	Dobermann	char_130_doberm	3	4	85	近卫	教官	罗德岛	罗德岛	女	玻利瓦尔	佩洛	5月27日
+	杜林	Durin	char_501_durin	1	2	70	术师	中坚术师	罗德岛	行动组A4	女	未公开	杜林	12月15日
+	渡桥	Mitm	char_4147_mitm	4	5	90	先锋	战术家	罗德岛	罗德岛	男	卡兹戴尔	萨卡兹	9月19日
+	断崖	Ayerscarpe	char_294_ayer	4	5	90	近卫	领主	雷姆必拓	雷姆必拓	男	雷姆必拓	卡特斯	10月25日
+	断罪者	Conviction	char_159_peacok	3	4	85	近卫	无畏者	米诺斯	米诺斯	断罪	米诺斯	未知（疑似黎博利）	未知
+	多萝西	Dorothy	char_4048_doroth	5	6	95	特种	陷阱师	哥伦比亚	莱茵生命	女	哥伦比亚	札拉克	5月8日
+	铎铃	Wind Chimes	char_4083_chimes	4	5	90	近卫	重剑手	炎	炎	女	炎	丰蹄	4月7日
+	芳汀	Arene	char_271_spikes	3	4	85	近卫	领主	拉特兰	拉特兰	男	拉特兰	萨科塔	9月7日
+	菲莱	Philae	char_4148_philae	4	5	90	重装	本源铁卫	萨尔贡	萨尔贡	女	萨尔贡	萨卡兹	5月29日
+	菲亚梅塔	Fiammetta	char_300_phenxi	5	6	95	狙击	炮手	拉特兰	拉特兰	女	拉特兰	黎博利	4月3日
+	芬	Fang	char_123_fang	2	3	80	先锋	尖兵	罗德岛	行动预备组A1	女	卡西米尔	库兰塔	12月2日
+	丰川祥子	Togawa Sakiko	char_4182_oblvns	5	6	95	近卫	领主		Ave Mujica	女	未知	未知	2月14日
+	风笛	Bagpipe	char_222_bpipe	5	6	95	先锋	冲锋手	维多利亚	维多利亚	女	维多利亚	瓦伊凡	7月17日
+	风丸	Kazemaru	char_4016_kazema	4	5	90	特种	傀儡师	东	东	女	东国	菲林	12月29日
+	风絮	Taraxacum	char_4222_taraxa	4	5	90	医疗	守望者	炎	炎	男	萨尔贡	库兰塔	8月7日
+	芙兰卡	Franka	char_106_franka	4	5	90	近卫	无畏者	哥伦比亚	黑钢国际	女	哥伦比亚	沃尔珀	10月30日
+	芙蓉	Hibiscus	char_120_hibisc	2	3	80	医疗	医师	罗德岛	行动预备组A1	女	维多利亚	萨卡兹	6月21日
+	复奏	Ripresa	char_4031_liesel	4	5	90	术师	扩散术师	叙拉古	叙拉古	女	莱塔尼亚	卡普里尼	4月7日
+	歌蕾蒂娅	Gladiia	char_474_glady	5	6	95	特种	钩索师	阿戈尔	深海猎人	女	阿戈尔	未公开	11月6日
+	格拉尼	Grani	char_220_grani	4	5	90	先锋	冲锋手	维多利亚	维多利亚	女	维多利亚	库兰塔	12月1日
+	格劳克斯	Glaucus	char_326_glacus	4	5	90	辅助	凝滞师	伊比利亚	伊比利亚	女	阿戈尔地区	未公开	7月27日
+	格雷伊	Greyy	char_253_greyy	3	4	85	术师	扩散术师	玻利瓦尔	玻利瓦尔	男	玻利瓦尔	佩洛	6月6日
+	古米	Гум	char_196_sunbr	3	4	85	重装	守护者	乌萨斯	乌萨斯学生自治团	女	乌萨斯	乌萨斯	10月2日
+	归溟幽灵鲨	Specter the Unchained	char_1023_ghost2	5	6	95	特种	傀儡师	阿戈尔	深海猎人	女	阿戈尔	阿戈尔	7月27日
+	瑰盐	Rose Salt	char_4163_rosesa	4	5	90	医疗	群愈师	伊比利亚	伊比利亚	女	伊比利亚	斐迪亚	3月30日
+	哈蒂娅	Hadiya	char_394_hadiya	4	5	90	近卫	佣兵	萨尔贡	萨尔贡	女	哥伦比亚	卡普里尼	7月22日
+	哈洛德	Harold	char_4114_harold	4	5	90	医疗	行医	维多利亚	维多利亚	男	维多利亚	菲林	9月21日
+	海蒂	Heidi	char_4045_heidi	4	5	90	辅助	吟游者	维多利亚	维多利亚	女	维多利亚	菲林	3月26日
+	海沫	Highmore	char_4066_highmo	4	5	90	近卫	收割者	伊比利亚	伊比利亚	女	伊比利亚	阿戈尔	8月23日
+	海霓	Lucilla	char_4079_haini	4	5	90	辅助	削弱者	阿戈尔	阿戈尔	女	阿戈尔	阿戈尔	11月3日
+	寒芒克洛丝	Kroos the Keen Glint	char_1021_kroos2	4	5	90	狙击	速射手	罗德岛	罗德岛	女	雷姆必拓	卡特斯	11月22日
+	寒檀	Santalla	char_341_sntlla	4	5	90	术师	扩散术师	萨米	萨米	女	萨米	菲林	3月19日
+	号角	Horn	char_4039_horn	5	6	95	重装	要塞	维多利亚	维多利亚	女	维多利亚	鲁珀	11月1日
+	和弦	Harmonie	char_297_hamoni	4	5	90	术师	秘术师	维多利亚	塔拉	女	维多利亚	菲林	5月13日
+	赫德雷	Hoederer	char_4088_hodrer	5	6	95	近卫	重剑手		巴别塔	男	卡兹戴尔	萨卡兹	4月22日
+	赫拉格	Hellagur	char_188_helage	5	6	95	近卫	武者	乌萨斯	乌萨斯	男	乌萨斯	黎博利	5月5日
+	赫默	Silence	char_108_silent	4	5	90	医疗	医师	哥伦比亚	莱茵生命	女	哥伦比亚	黎博利	5月18日
+	褐果	Chestnut	char_4041_chnut	3	4	85	医疗	行医	罗德岛	罗德岛	男	未公开	杜林	3月15日
+	黑	Schwarz	char_340_shwaz	5	6	95	狙击	重射手	哥伦比亚	汐斯塔	女	雷姆必拓	菲林	本人表示遗忘
+	黑键	Ebenholz	char_4046_ebnhlz	5	6	95	术师	秘术师	莱塔尼亚	莱塔尼亚	男	莱塔尼亚	卡普里尼	6月5日
+	黑角	Noir Corne	char_500_noirc	1	2	70	重装	铁卫	罗德岛	行动组A4	男	东国	鬼	8月30日
+	衡沙	Sand Reckoner	char_4140_lasher	4	5	90	辅助	召唤师	萨尔贡	萨尔贡	男	萨尔贡	黎博利	6月15日
+	吽	Hung	char_226_hmau	4	5	90	重装	守护者	龙门	鲤氏侦探事务所	男	龙门	佩洛	7月1日
+	红	Projekt Red	char_144_red	4	5	90	特种	处决者	罗德岛	S.W.E.E.P.	女	未公开	鲁珀	8月25日
+	红豆	Vigna	char_290_vigna	3	4	85	先锋	冲锋手	哥伦比亚	哥伦比亚	女	卡兹戴尔	萨卡兹	12月12日
+	红隼	Kestrel	char_4023_rfalcn	4	5	90	先锋	尖兵	萨尔贡	萨尔贡	女	萨尔贡	黎博利	本人表示遗忘
+	红云	Vermeil	char_190_clour	3	4	85	狙击	速射手	叙拉古	叙拉古	女	不明	沃尔珀	6月25日
+	鸿雪	Позёмка	char_4055_bgsnow	5	6	95	狙击	重射手	罗德岛	罗德岛	女	乌萨斯	鲁珀	3月15日
+	虎狼丸	Koromaru	char_4220_kormr	0	1	40	近卫	剑豪		S.E.E.S.	未录入	未录入	佩洛兽亲（据称）	未录入
+	华法琳	Warfarin	char_171_bldsk	4	5	90	医疗	医师	罗德岛	罗德岛	女	卡兹戴尔	萨卡兹	6月27日
+	槐琥	Waai Fu	char_243_waaifu	4	5	90	特种	处决者	龙门	鲤氏侦探事务所	女	炎	菲林	12月1日
+	荒芜拉普兰德	Lappland the Decadenza	char_1038_whitw2	5	6	95	术师	驭械术师	叙拉古	叙拉古	女	叙拉古	鲁珀	11月11日
+	煌	Blaze	char_017_huang	5	6	95	近卫	强攻手	罗德岛	罗德岛-精英干员	女	维多利亚	菲林	未公开
+	灰毫	Ashlock	char_431_ashlok	4	5	90	重装	要塞	卡西米尔	红松骑士团	女	卡西米尔	札拉克	3月20日
+	灰喉	GreyThroat	char_367_swllow	4	5	90	狙击	速射手	罗德岛	罗德岛	女	未公开	黎博利	11月14日
+	灰烬	Ash	char_456_ash	5	6	95	狙击	速射手		彩虹小队	女	未知	未知	12月24日
+	火龙S黑角	Rathalos S Noir Corne	char_1030_noirc2	4	5	90	近卫	武者	罗德岛	行动组A4	男	东国	鬼	8月30日
+	火哨	Firewhistle	char_493_firwhl	4	5	90	重装	要塞	雷姆必拓	雷姆必拓	女	雷姆必拓	黎博利	5月6日
+	火神	Vulcan	char_163_hpsts	4	5	90	重装	不屈者	米诺斯	米诺斯	女	米诺斯	丰蹄	4月30日
+	霍尔海雅	Ho'olheyak	char_4027_heyak	5	6	95	术师	中坚术师	哥伦比亚	哥伦比亚	女	哥伦比亚	未公开	7月12日
+	机械师	Mechanist	char_4230_mcnist	5	6	95	重装	哨戒铁卫	罗德岛	罗德岛-精英干员	男	哥伦比亚	埃拉菲亚	7月16日
+	吉星	Kichisei	char_4203_kichi	4	5	90	狙击	散射手	东	东	女	东国	佩洛	3月10日
+	极光	Aurora	char_422_aurora	4	5	90	重装	决战者	谢拉格	谢拉格	女	谢拉格	乌萨斯	12月20日
+	极境	Elysium	char_401_elysm	4	5	90	先锋	执旗手	罗德岛	罗德岛	男	伊比利亚	黎博利	5月8日
+	棘刺	Thorns	char_293_thorns	5	6	95	近卫	领主	伊比利亚	伊比利亚	男	伊比利亚	阿戈尔	3月17日
+	嘉维尔	Gavial	char_187_ccheal	3	4	85	医疗	医师	罗德岛	罗德岛	女	未公开	阿达克利斯	5月1日
+	嘉辛塔	Jacinta	char_4237_jcinta	4	5	90	先锋	执旗手	雷姆必拓	雷姆必拓	女	雷姆必拓	卡特斯	7月6日
+	贾维	Chiave	char_349_chiave	4	5	90	先锋	尖兵	叙拉古	贾维团伙	男	叙拉古	沃尔珀	9月9日
+	假日威龙陈	Ch'en the Holungday	char_1013_chen2	5	6	95	狙击	散射手	罗德岛	罗德岛	女	龙门	龙	7月7日
+	坚雷	Dur-nar	char_260_durnar	3	4	85	重装	驭法铁卫	罗德岛	罗德岛	女	哥伦比亚	沃尔珀	8月11日
+	缄默德克萨斯	Texas the Omertosa	char_1028_texas2	5	6	95	特种	处决者	龙门	企鹅物流	女	哥伦比亚	鲁珀	6月1日
+	锏	Degenbrecher	char_4116_blkkgt	5	6	95	近卫	剑豪	谢拉格	喀兰贸易	女	莱塔尼亚	卡普里尼	6月6日
+	见行者	Enforcer	char_4036_forcer	4	5	90	特种	推击手	拉特兰	拉特兰	男	拉特兰	萨科塔	1月30日
+	角峰	Matterhorn	char_199_yak	3	4	85	重装	铁卫	谢拉格	喀兰贸易	男	谢拉格	丰蹄	5月19日
+	孑	Jaye	char_272_strong	3	4	85	特种	行商	龙门	龙门	男	龙门	乌萨斯	9月17日
+	杰克	Jackie	char_347_jaksel	3	4	85	近卫	斗士	哥伦比亚	哥伦比亚	女	哥伦比亚	佩洛	9月15日
+	杰西卡	Jessica	char_235_jesica	3	4	85	狙击	速射手	哥伦比亚	黑钢国际	女	维多利亚	菲林	3月3日
+	结城理	Makoto Yuki	char_4217_makoto	5	6	95	特种	傀儡师		S.E.E.S.	男	未录入	未录入	未录入
+	截云	Jieyun	char_4078_bdhkgt	4	5	90	狙击	炮手	炎	炎	女	炎	阿纳萨	7月6日
+	惊蛰	Leizi	char_306_leizi	4	5	90	术师	链术师	炎	炎	女	炎	麒麟	3月5日
+	九色鹿	Nine-Colored Deer	char_4019_ncdeer	4	5	90	辅助	护佑者	炎	炎	女	炎	埃拉菲亚	12月8日
+	酒神	Tragodia	char_1042_phatm2	5	6	95	辅助	巫役	维多利亚	维多利亚	男	维多利亚	菲林	1月19日
+	矩	Ju	char_4221_ju	4	5	90	狙击	攻城手	炎	炎	男	炎	未公开	本人表示遗忘
+	卡达	Click	char_328_cammou	3	4	85	术师	驭械术师	罗德岛	罗德岛	女	未公开	札拉克	5月9日
+	卡夫卡	Kafka	char_214_kafka	4	5	90	特种	处决者	哥伦比亚	哥伦比亚	女	哥伦比亚	黎博利	12月1日
+	卡涅利安	Carnelian	char_426_billro	5	6	95	术师	阵法术师	莱塔尼亚	莱塔尼亚	女	萨尔贡	卡普里尼	1月17日
+	卡缇	Cardigan	char_209_ardign	2	3	80	重装	铁卫	罗德岛	行动预备组A4	女	莱塔尼亚	佩洛	8月2日
+	凯尔希	Kal'tsit	char_003_kalts	5	6	95	医疗	医师	罗德岛	罗德岛	女	罗德岛	菲林	未公开
+	凯尔希·思衡托	Kal'tsit·Esperanta	char_1052_kalts2	5	6	95	医疗	守望者	罗德岛	罗德岛	女	罗德岛	菲林	1月23日
+	凯瑟琳	Catherine	char_4162_cathy	4	5	90	辅助	工匠	维多利亚	维多利亚	女	维多利亚	菲林	8月28日
+	可露希尔	Closure	char_4228_closur	5	6	95	先锋	战术家	罗德岛	罗德岛	女	卡兹戴尔	萨卡兹	12月10日
+	可颂	Croissant	char_201_moeshd	4	5	90	重装	铁卫	龙门	企鹅物流	女	米诺斯	丰蹄	9月29日
+	克洛丝	Kroos	char_124_kroos	2	3	80	狙击	速射手	罗德岛	行动预备组A1	女	雷姆必拓	卡特斯	11月22日
+	刻刀	Cutter	char_301_cutter	3	4	85	近卫	剑豪	哥伦比亚	哥伦比亚	女	哥伦比亚	沃尔珀	5月2日
+	刻俄柏	Ceobe	char_2013_cerber	5	6	95	术师	中坚术师	罗德岛	罗德岛	女	玻利瓦尔	佩洛	3月3日
+	空	Sora	char_101_sora	4	5	90	辅助	吟游者	龙门	企鹅物流	女	因经纪公司要求不公开	因经纪公司要求不公开	9月12日
+	空爆	Catapult	char_282_catap	2	3	80	狙击	炮手	罗德岛	行动预备组A6	女	卡西米尔	库兰塔	8月8日
+	空构	Spuria	char_4015_spuria	4	5	90	特种	怪杰	拉特兰	拉特兰	女	拉特兰	萨科塔	8月20日
+	空弦	Archetto	char_332_archet	5	6	95	狙击	速射手	拉特兰	拉特兰	女	拉特兰	黎博利	11月16日
+	苦艾	Absinthe	char_405_absin	4	5	90	术师	中坚术师	乌萨斯	乌萨斯学生自治团	女	乌萨斯	乌萨斯	11月10日
+	傀影	Phantom	char_250_phatom	5	6	95	特种	处决者	维多利亚	维多利亚	男	维多利亚	菲林	1月19日
+	拉普兰德	Lappland	char_140_whitew	4	5	90	近卫	领主	叙拉古	叙拉古	女	叙拉古	鲁珀	11月11日
+	莱恩哈特	Leonhardt	char_373_lionhd	4	5	90	术师	扩散术师	雷姆必拓	雷姆必拓	男	雷姆必拓	卡特斯	8月13日
+	莱欧斯	Laios	char_4142_laios	4	5	90	近卫	无畏者		莱欧斯小队	男	北方大陆（自称）	长身人（自称）	11月26日
+	莱伊	Ray	char_4117_ray	5	6	95	狙击	猎手	雷姆必拓	雷姆必拓	女	雷姆必拓	卡特斯	7月14日
+	蓝毒	Blue Poison	char_129_bluep	4	5	90	狙击	速射手	伊比利亚	伊比利亚	女	未公开	安努拉	1月18日
+	老鲤	Lee	char_322_lmlee	5	6	95	特种	行商	龙门	鲤氏侦探事务所	男	炎	龙	10月25日
+	雷狼龙S空爆	Zinogre S Catapult	char_1049_catap2	4	5	90	近卫	佣兵	罗德岛	行动预备组A6	女	卡西米尔	库兰塔	8月8日
+	雷蛇	Liskarm	char_107_liskam	4	5	90	重装	哨戒铁卫	哥伦比亚	黑钢国际	女	瓦伊凡	瓦伊凡	5月18日
+	蕾缪安	Lemuen	char_4193_lemuen	5	6	95	狙击	神射手	拉特兰	拉特兰	女	拉特兰	萨科塔	5月21日
+	历阵锐枪芬	Fang the Fire-sharpened	char_1036_fang2	4	5	90	先锋	冲锋手	罗德岛	罗德岛	女	卡西米尔	库兰塔	12月2日
+	砾	Gravel	char_237_gravel	3	4	85	特种	处决者	卡西米尔	卡西米尔	女	卡西米尔	札拉克	1月20日
+	烈夏	Лето	char_194_leto	4	5	90	近卫	领主	乌萨斯	乌萨斯学生自治团	女	乌萨斯	乌萨斯	3月30日
+	猎蜂	Beehunter	char_137_brownb	3	4	85	近卫	斗士	乌萨斯	乌萨斯	女	乌萨斯	乌萨斯	10月2日
+	裂响	Crackborne	char_4225_tanya	4	5	90	重装	本源铁卫	乌萨斯	乌萨斯	女	乌萨斯	乌萨斯	4月18日
+	林	Lin	char_4080_lin	5	6	95	术师	阵法术师	龙门	龙门	女	龙门	札拉克	11月9日
+	临光	Nearl	char_148_nearl	4	5	90	重装	守护者		使徒	女	卡西米尔	库兰塔	4月23日
+	琳琅诗怀雅	Swire the Elegant Wit	char_1033_swire2	5	6	95	特种	行商	龙门	龙门	女	龙门	菲林	7月1日
+	凛冬	Зима	char_115_headbr	4	5	90	先锋	尖兵	乌萨斯	乌萨斯学生自治团	女	乌萨斯	乌萨斯	7月29日
+	凛视	Valarqvin	char_4102_threye	4	5	90	辅助	巫役	萨米	萨米	女	萨米	萨卡兹	本人表示无确切日期
+	凛御银灰	SilverAsh the Reignfrost	char_1045_svash2	5	6	95	先锋	策士	谢拉格	谢拉格	男	谢拉格	菲林	2月15日
+	灵知	Gnosis	char_206_gnosis	5	6	95	辅助	削弱者	谢拉格	喀兰贸易	男	谢拉格	黎博利	12月11日
+	铃兰	Suzuran	char_358_lisa	5	6	95	辅助	凝滞师	叙拉古	叙拉古	女	东国	沃尔珀	10月9日
+	聆音	Gracebearer	char_4187_graceb	4	5	90	近卫	本源近卫	玻利瓦尔	玻利瓦尔	女	玻利瓦尔	未公开	2月18日
+	翎羽	Plume	char_192_falco	2	3	80	先锋	冲锋手	拉特兰	拉特兰	女	拉特兰	黎博利	10月28日
+	令	Ling	char_2023_ling	5	6	95	辅助	召唤师	炎	炎-岁	女	炎	未公开	3月3日
+	流明	Lumen	char_4042_lumen	5	6	95	医疗	疗养师	伊比利亚	伊比利亚	男	伊比利亚	阿戈尔	6月12日
+	流星	Meteor	char_126_shotst	3	4	85	狙击	速射手	卡西米尔	卡西米尔	女	卡西米尔	库兰塔	5月1日
+	龙舌兰	Tequila	char_486_takila	4	5	90	近卫	解放者	玻利瓦尔	玻利瓦尔	男	玻利瓦尔	佩洛	5月15日
+	录武官	Record Keeper	char_4196_reckpr	4	5	90	医疗	医师	炎	炎	男	炎	佩洛	3月23日
+	露托	Lutonada	char_4130_luton	3	4	85	重装	不屈者	玻利瓦尔	玻利瓦尔	女	玻利瓦尔	札拉克	本人表示遗忘
+	罗比菈塔	Roberta	char_484_robrta	3	4	85	辅助	工匠	哥伦比亚	哥伦比亚	女	哥伦比亚	阿纳缇	5月10日
+	罗宾	Robin	char_451_robin	4	5	90	特种	陷阱师	哥伦比亚	哥伦比亚	女	哥伦比亚	阿纳缇	5月18日
+	罗德岛隐秘队	Rhodes Island Recon	char_4215_buddy	0	1	40	先锋	战术家	罗德岛	罗德岛	未知	未知	未公开	未知
+	罗小黑	Luo Xiaohei	char_4067_lolxh	3	4	85	近卫	领主	炎	炎	男	未知	菲林	11月1日
+	逻各斯	Logos	char_4133_logos	5	6	95	术师	中坚术师	罗德岛	罗德岛-精英干员	男	卡兹戴尔	萨卡兹	9月5日
+	洛洛	Rockrock	char_4040_rockr	4	5	90	术师	驭械术师	维多利亚	维多利亚	女	维多利亚	菲林	6月7日
+	掠风	Windflit	char_433_windft	4	5	90	辅助	工匠	哥伦比亚	哥伦比亚	男	哥伦比亚	佩洛	2月2日
+	玛恩纳	Młynar	char_4064_mlynar	5	6	95	近卫	解放者	卡西米尔	卡西米尔	男	卡西米尔	库兰塔	12月3日
+	玛露西尔	Marcille	char_4141_marcil	5	6	95	术师	扩散术师		莱欧斯小队	女	北方大陆（自称）	精灵	4月19日
+	麦哲伦	Magallan	char_248_mgllan	5	6	95	辅助	召唤师	哥伦比亚	莱茵生命	女	哥伦比亚	黎博利	10月17日
+	玫拉	Melanite	char_4006_melnte	4	5	90	狙击	重射手	哥伦比亚	哥伦比亚	女	哥伦比亚	斐迪亚	3月15日
+	玫兰莎	Melantha	char_208_melan	2	3	80	近卫	无畏者	罗德岛	行动预备组A4	女	维多利亚	菲林	3月19日
+	梅	May	char_133_mm	3	4	85	狙击	速射手	维多利亚	维多利亚	女	维多利亚	黎博利	5月1日
+	梅尔	Mayer	char_242_otter	4	5	90	辅助	召唤师	哥伦比亚	莱茵生命	女	哥伦比亚	阿纳缇	11月20日
+	迷迭香	Rosmontis	char_391_rosmon	5	6	95	狙击	投掷手	罗德岛	罗德岛-精英干员	女	哥伦比亚	菲林	7月6日
+	谜图	Puzzle	char_4017_puzzle	4	5	90	先锋	情报官	维多利亚	维多利亚	男	维多利亚	瓦伊凡	12月5日
+	米格鲁	Beagle	char_122_beagle	2	3	80	重装	铁卫	罗德岛	行动预备组A1	女	玻利瓦尔	佩洛	3月2日
+	蜜蜡	Beeswax	char_344_beewax	4	5	90	术师	阵法术师	萨尔贡	萨尔贡	女	萨尔贡	卡普里尼	9月15日
+	蜜莓	Honeyberry	char_449_glider	4	5	90	医疗	行医	雷姆必拓	雷姆必拓	女	雷姆必拓	札拉克	3月20日
+	明椒	Paprika	char_4071_peper	4	5	90	医疗	链愈师	罗德岛	罗德岛	女	哥伦比亚	萨卡兹	3月13日
+	谬因	Aphrissa	char_4229_aphris	5	6	95	术师	轰击术师	哥伦比亚	哥伦比亚	女	哥伦比亚	菲林	4月22日
+	摩根	Morgan	char_154_morgan	4	5	90	近卫	无畏者	维多利亚	格拉斯哥帮	女	维多利亚	菲林	5月14日
+	魔王	Civilight Eterna	char_4134_cetsyr	5	6	95	辅助	吟游者	罗德岛	罗德岛	女	卡兹戴尔	未公开	7月11日
+	末药	Myrrh	char_117_myrrh	3	4	85	医疗	医师	罗德岛	罗德岛	女	未公开	沃尔珀	5月5日
+	莫斯提马	Mostima	char_213_mostma	5	6	95	术师	扩散术师	拉特兰	拉特兰	女	拉特兰	未公开	12月12日
+	缪尔赛思	Muelsyse	char_249_mlyss	5	6	95	先锋	战术家	哥伦比亚	莱茵生命	女	未公开	精灵	11月3日
+	钼铅	Wulfenite	char_4171_wulfen	4	5	90	特种	陷阱师	萨尔贡	萨尔贡	女	萨尔贡	斐迪亚	12月1日
+	慕斯	Mousse	char_185_frncat	3	4	85	近卫	术战者	维多利亚	维多利亚	女	维多利亚	菲林	8月19日
+	暮落	Shalem	char_512_aprot	4	5	90	重装	驭法铁卫	维多利亚	维多利亚	男	维多利亚	斐迪亚	12月9日
+	娜仁图亚	Narantuya	char_4138_narant	5	6	95	狙击	回环射手	萨尔贡	萨尔贡	女	萨尔贡	库兰塔	5月26日
+	娜斯提	Nasti	char_4212_nasti	5	6	95	辅助	工匠	哥伦比亚	莱茵生命	女	卡兹戴尔	萨卡兹	4月9日
+	能天使	Exusiai	char_103_angel	5	6	95	狙击	速射手	龙门	企鹅物流	女	拉特兰	萨科塔	12月24日
+	妮芙	Nymph	char_4146_nymph	5	6	95	术师	本源术师	罗德岛	罗德岛	女	卡兹戴尔	萨卡兹	8月31日
+	泥岩	Mudrock	char_311_mudrok	5	6	95	重装	不屈者	罗德岛	罗德岛	女	卡兹戴尔	萨卡兹	9月21日
+	年	Nian	char_2014_nian	5	6	95	重装	铁卫	炎	炎-岁	女	炎	未公开	9月9日
+	怒潮凛冬	Zima the Raging Tide	char_1051_headb2	5	6	95	近卫	撼地者	乌萨斯	乌萨斯学生自治团	女	乌萨斯	乌萨斯	7月29日
+	诺威尔	Nowell	char_4173_nowell	4	5	90	医疗	疗养师	维多利亚	维多利亚	男	维多利亚	沃尔珀	12月25日
+	帕拉斯	Pallas	char_485_pallas	5	6	95	近卫	教官	米诺斯	米诺斯	女	米诺斯	丰蹄	2月8日
+	泡泡	Bubble	char_381_bubble	3	4	85	重装	铁卫	萨尔贡	萨尔贡	女	萨尔贡	塞拉托	3月19日
+	泡普卡	Popukar	char_281_popka	2	3	80	近卫	强攻手	罗德岛	行动预备组A6	女	雷姆必拓	卡特斯	7月2日
+	佩德洛	Pedro	char_4234_pedro	4	5	90	辅助	游击手	玻利瓦尔	玻利瓦尔	男	玻利瓦尔	佩洛	10月12日
+	佩佩	Pepe	char_4058_pepe	5	6	95	近卫	撼地者	萨尔贡	萨尔贡	女	萨尔贡	菲林	6月12日
+	普罗旺斯	Provence	char_145_prove	4	5	90	狙击	重射手	叙拉古	叙拉古	女	叙拉古	鲁珀	11月30日
+	齐尔查克	Chilchuck	char_4144_chilc	4	5	90	先锋	情报官		莱欧斯小队	男	东方大陆（自称）	半身人（自称）	5月18日
+	麒麟R夜刀	Kirin R Yato	char_1029_yato2	5	6	95	特种	处决者	罗德岛	行动组A4	女	东国	鬼	5月14日
+	绮良	Kirara	char_478_kirara	4	5	90	特种	伏击客	东	东	女	东国	阿戈尔	11月29日
+	铅踝	Totter	char_4062_totter	3	4	85	狙击	攻城手	萨尔贡	萨尔贡	男	萨尔贡	黎博利	6月21日
+	琴柳	Saileach	char_479_sleach	5	6	95	先锋	执旗手	维多利亚	维多利亚	女	维多利亚	瓦伊凡	5月31日
+	青枳	Poncirus	char_488_buildr	4	5	90	先锋	尖兵	哥伦比亚	汐斯塔	女	汐斯塔	黎博利	11月21日
+	清道夫	Scavenger	char_149_scave	3	4	85	先锋	尖兵	罗德岛	S.W.E.E.P.	女	未公开	札拉克	8月22日
+	清流	Purestream	char_385_finlpp	3	4	85	医疗	疗养师	炎	炎	女	炎	阿戈尔	10月24日
+	忍冬	Vulpisfoglia	char_4026_vulpis	5	6	95	先锋	尖兵	叙拉古	叙拉古	女	叙拉古	沃尔珀	9月8日
+	熔泉	Toddifons	char_363_toddi	4	5	90	狙击	攻城手	维多利亚	维多利亚	女	维多利亚	瓦伊凡	7月31日
+	若叶睦	Wakaba Mutsumi	char_4183_mortis	4	5	90	特种	傀儡师		Ave Mujica	女	未知	未知	1月14日
+	塞雷娅	Saria	char_202_demkni	5	6	95	重装	守护者	哥伦比亚	莱茵生命	女	哥伦比亚	瓦伊凡	4月23日
+	三角初华	Misumi Uika	char_4184_dolris	4	5	90	辅助	吟游者		Ave Mujica	女	未知	未知	6月26日
+	桑葚	Mulberry	char_473_mberry	4	5	90	医疗	行医	炎	炎	女	炎	黎博利	6月26日
+	森蚺	Eunectes	char_416_zumama	5	6	95	重装	决战者	萨尔贡	萨尔贡	女	萨尔贡	斐迪亚	10月30日
+	森西	Senshi	char_4143_sensi	4	5	90	重装	守护者		莱欧斯小队	男	伊兹甘达（自称）	矮人（自称）	10月2日
+	莎草	Papyrus	char_4139_papyrs	4	5	90	医疗	链愈师	萨尔贡	萨尔贡	女	萨尔贡	菲林	7月12日
+	山	Mountain	char_264_f12yin	5	6	95	近卫	斗士	哥伦比亚	哥伦比亚	男	哥伦比亚	菲林	7月16日
+	珊比	Thumpy	char_4235_thumpy	5	6	95	重装	本源铁卫	雷姆必拓	雷姆必拓	女	雷姆必拓	卡特斯	8月24日
+	闪击	Blitz	char_457_blitz	4	5	90	重装	哨戒铁卫		彩虹小队	男	未知	未知	4月2日
+	闪灵	Shining	char_147_shining	5	6	95	医疗	医师		使徒	女	卡兹戴尔	萨卡兹	10月7日
+	蛇屠箱	Cuora	char_150_snakek	3	4	85	重装	铁卫	哥伦比亚	哥伦比亚	女	未公开	匹特拉姆	未公开
+	慑砂	Sesa	char_379_sesa	4	5	90	狙击	炮手	萨尔贡	萨尔贡	男	萨尔贡	瓦伊凡	4月22日
+	深靛	Indigo	char_469_indigo	3	4	85	术师	秘术师	伊比利亚	伊比利亚	女	伊比利亚	斐迪亚	9月30日
+	深海色	Deepcolor	char_110_deepcl	3	4	85	辅助	召唤师	阿戈尔	阿戈尔	女	未公开	未公开	6月12日
+	深律	Bassline	char_4109_baslin	4	5	90	重装	守护者	莱塔尼亚	莱塔尼亚	男	莱塔尼亚	鲁珀	7月16日
+	深巡	Underflow	char_4137_udflow	4	5	90	重装	哨戒铁卫	阿戈尔	阿戈尔	女	阿戈尔	阿戈尔	8月1日
+	圣聆初雪	Pramanix the Prerita	char_1046_sbell2	5	6	95	术师	阵法术师	谢拉格	谢拉格	女	谢拉格	菲林	2月13日
+	圣约送葬人	Executor the Ex Foedere	char_1032_excu2	5	6	95	近卫	收割者	拉特兰	拉特兰	男	拉特兰	萨科塔	7月7日
+	诗怀雅	Swire	char_308_swire	4	5	90	近卫	教官	龙门	龙门近卫局	女	龙门	菲林	7月1日
+	狮蝎	Manticore	char_215_mantic	4	5	90	特种	伏击客	萨尔贡	萨尔贡	女	萨尔贡	曼提柯	未公开
+	石棉	Asbestos	char_378_asbest	4	5	90	重装	驭法铁卫	雷姆必拓	雷姆必拓	女	雷姆必拓	萨弗拉	7月30日
+	石英	Quartz	char_4063_quartz	3	4	85	近卫	重剑手	哥伦比亚	哥伦比亚	女	哥伦比亚	鲁珀	8月13日
+	时隙	Timeslot	char_4236_tmslot	4	5	90	术师	驭械术师	雷姆必拓	雷姆必拓	女	雷姆必拓	阿纳缇	6月17日
+	食铁兽	FEater	char_241_panda	4	5	90	特种	推击手	龙门	龙门	女	炎	乌萨斯	8月10日
+	蚀清	Corroserum	char_489_serum	4	5	90	术师	轰击术师	哥伦比亚	哥伦比亚	男	哥伦比亚	斐迪亚	4月7日
+	史都华德	Steward	char_210_stward	2	3	80	术师	中坚术师	罗德岛	行动预备组A4	男	谢拉格	沃尔珀	12月24日
+	史尔特尔	Surtr	char_350_surtr	5	6	95	近卫	术战者	罗德岛	罗德岛	女	不明	萨卡兹	1月22日
+	弑君者	Crownslayer	char_1502_crosly	5	6	95	特种	处决者	罗德岛	罗德岛	女	乌萨斯	瑞柏巴	7月22日
+	守林人	Firewatch	char_158_milu	4	5	90	狙击	神射手	罗德岛	罗德岛	女	未公开	埃拉菲亚	未公开
+	黍	Shu	char_2025_shu	5	6	95	重装	守护者	炎	炎-岁	女	炎	未公开	6月6日
+	双月	Iana	char_4124_iana	4	5	90	特种	傀儡师		彩虹小队	女	未知	未知	8月27日
+	霜华	Frost	char_458_rfrost	4	5	90	特种	陷阱师		彩虹小队	女	未知	未知	5月4日
+	霜叶	Frostleaf	char_193_frostl	3	4	85	近卫	领主	罗德岛	罗德岛	女	哥伦比亚	沃尔珀	5月1日
+	水灯心	Brigid	char_4177_brigid	4	5	90	狙击	回环射手	维多利亚	塔拉	女	维多利亚	佩洛	2月1日
+	水月	Mizuki	char_437_mizuki	5	6	95	特种	伏击客	东	东	男	东国	阿戈尔	3月22日
+	司霆惊蛰	Leizi the Thunderbringer	char_1043_leizi2	5	6	95	近卫	解放者	炎	炎	女	炎	麒麟	3月5日
+	斯卡蒂	Skadi	char_263_skadi	5	6	95	近卫	无畏者	阿戈尔	深海猎人	女	阿戈尔	未公开	3月7日
+	死芒	Necrass	char_450_necras	5	6	95	术师	塑灵术师	维多利亚	塔拉	女	维多利亚	德拉克	10月16日
+	四月	April	char_365_aprl	4	5	90	狙击	速射手	雷姆必拓	雷姆必拓	女	雷姆必拓	卡特斯	1月27日
+	松果	Pinecone	char_440_pinecn	3	4	85	狙击	散射手	哥伦比亚	哥伦比亚	女	哥伦比亚	黎博利	3月12日
+	松桐	Matsukiri	char_4199_makiri	4	5	90	先锋	策士	东	东	男	东国	鲁珀	6月16日
+	送葬人	Executor	char_279_excu	4	5	90	狙击	散射手	拉特兰	拉特兰	男	拉特兰	萨科塔	7月7日
+	苏苏洛	Sussurro	char_298_susuro	3	4	85	医疗	医师	罗德岛	罗德岛	女	叙拉古	沃尔珀	9月4日
+	塑心	Virtuosa	char_245_cello	5	6	95	辅助	巫役	拉特兰	拉特兰	女	拉特兰	萨科塔	9月23日
+	溯光星源	Astgenne the Lightchaser	char_1047_halo2	5	6	95	辅助	凝滞师	哥伦比亚	莱茵生命	女	哥伦比亚	黎博利	7月10日
+	酸糖	Aciddrop	char_366_acdrop	3	4	85	狙击	重射手	哥伦比亚	哥伦比亚	女	哥伦比亚	黎博利	8月13日
+	燧石	Flint	char_415_flint	4	5	90	近卫	斗士	萨尔贡	萨尔贡	女	萨尔贡	黎博利	9月17日
+	泰拉大陆调查团	Terra Research Commission	char_4077_palico	0	1	40	狙击	投掷手	罗德岛	罗德岛	未知	未知	未公开	未知
+	桃金娘	Myrtle	char_151_myrtle	3	4	85	先锋	执旗手	罗德岛	罗德岛	女	未公开	杜林	12月13日
+	特克诺	Tecno	char_4164_tecno	4	5	90	术师	塑灵术师	玻利瓦尔	玻利瓦尔	女	玻利瓦尔	杜林	8月30日
+	特米米	Tomimi	char_411_tomimi	4	5	90	术师	中坚术师	萨尔贡	萨尔贡	女	萨尔贡	阿达克利斯	2月2日
+	提丰	Typhon	char_2012_typhon	5	6	95	狙击	攻城手	萨米	萨米	女	萨米	萨卡兹	2月1日
+	缇缇	Titi	char_4056_titi	5	6	95	医疗	咒愈师	萨尔贡	萨尔贡	女	萨尔贡	菲林	6月19日
+	天火	Skyfire	char_166_skfire	4	5	90	术师	扩散术师	维多利亚	维多利亚	女	维多利亚	菲林	6月1日
+	天空盒	Skybox	char_4213_skybx	4	5	90	狙击	裂空炮手	哥伦比亚	哥伦比亚	男	哥伦比亚	萨弗拉	7月4日
+	图耶	Tuye	char_402_tuye	4	5	90	医疗	医师	萨尔贡	萨尔贡	女	萨尔贡	丰蹄	4月15日
+	推进之王	Siege	char_112_siege	5	6	95	先锋	尖兵	维多利亚	格拉斯哥帮	女	维多利亚	阿斯兰	7月10日
+	万顷	Wanqing	char_4119_wanqin	4	5	90	先锋	执旗手	炎	炎	男	炎	丰蹄	5月6日
+	望	Wang	char_2027_wang	5	6	95	特种	陷阱师	炎	炎-岁	男	炎	未公开	2月2日
+	微风	Breeze	char_275_breeze	4	5	90	医疗	群愈师	维多利亚	维多利亚	女	维多利亚	沃尔珀	6月24日
+	薇薇安娜	Viviana	char_4098_vvana	5	6	95	近卫	术战者	莱塔尼亚	莱塔尼亚	女	莱塔尼亚	埃拉菲亚	7月21日
+	维荻	Verdant	char_4107_vrdant	3	4	85	特种	傀儡师	维多利亚	维多利亚	男	维多利亚	斐迪亚	4月12日
+	维娜·维多利亚	Vina Victoria	char_1019_siege2	5	6	95	近卫	术战者	维多利亚	维多利亚	女	维多利亚	阿斯兰	7月10日
+	维什戴尔	Wiš'adel	char_1035_wisdel	5	6	95	狙击	投掷手		巴别塔	女	卡兹戴尔	萨卡兹	本人表示遗忘
+	维伊	Вий	char_4226_veen	5	6	95	术师	秘术师	乌萨斯	乌萨斯	男	乌萨斯	库兰塔	6月21日
+	苇草	Reed	char_261_sddrag	4	5	90	先锋	冲锋手	维多利亚	维多利亚	女	维多利亚	德拉克	10月16日
+	温蒂	Weedy	char_400_weedy	5	6	95	特种	推击手	罗德岛	罗德岛	女	伊比利亚	阿戈尔	1月23日
+	温米	Warmy	char_4081_warmy	4	5	90	术师	本源术师	雷姆必拓	雷姆必拓	女	雷姆必拓	卡特斯	12月17日
+	乌尔比安	Ulpianus	char_4145_ulpia	5	6	95	近卫	重剑手	阿戈尔	深海猎人	男	阿戈尔	阿戈尔	4月13日
+	乌啾	Укусик	char_4224_turdus	4	5	90	医疗	链愈师	乌萨斯	乌萨斯	女	乌萨斯	黎博利	6月1日
+	乌有	Mr.Nothing	char_455_nothin	4	5	90	特种	行商	炎	炎	男	炎	黎博利	1月13日
+	巫恋	Shamare	char_254_vodfox	4	5	90	辅助	削弱者	叙拉古	叙拉古	女	叙拉古	沃尔珀	10月29日
+	夕	Dusk	char_2015_dusk	5	6	95	术师	扩散术师	炎	炎-岁	女	炎	未公开	11月11日
+	稀音	Scene	char_336_folivo	4	5	90	辅助	召唤师	萨尔贡	萨尔贡	女	萨尔贡	皮洛萨	12月31日
+	锡兰	Ceylon	char_348_ceylon	4	5	90	医疗	疗养师	哥伦比亚	汐斯塔	女	汐斯塔（独立城邦）	黎博利	9月25日
+	锡人	Tin Man	char_4151_tinman	4	5	90	特种	炼金师	哥伦比亚	哥伦比亚	男	未公开	未公开	未公开
+	瑕光	Blemishine	char_423_blemsh	5	6	95	重装	守护者	卡西米尔	卡西米尔	女	卡西米尔	库兰塔	7月15日
+	夏栎	Quercus	char_492_quercu	4	5	90	辅助	护佑者	罗德岛	罗德岛	女	维多利亚	菲林	12月22日
+	香草	Vanilla	char_240_wyvern	2	3	80	先锋	尖兵	哥伦比亚	黑钢国际	女	瓦伊凡	瓦伊凡	2月16日
+	响石	Cairn	char_4214_cairn	4	5	90	重装	本源铁卫	哥伦比亚	哥伦比亚	女	哥伦比亚	菲林	7月24日
+	小满	Grain Buds	char_4122_grabds	4	5	90	辅助	凝滞师	炎	炎	女	炎	黎博利	5月21日
+	晓歌	Cantabile	char_497_ctable	4	5	90	先锋	情报官	罗德岛	罗德岛	女	玻利瓦尔	黎博利	4月7日
+	协律	Akkord	char_4051_akkord	3	4	85	术师	轰击术师	莱塔尼亚	莱塔尼亚	女	莱塔尼亚	卡普里尼	8月11日
+	撷英调香师	Perfumer the Distilled	char_1022_flwr2	4	5	90	辅助	护佑者	罗德岛	罗德岛	女	米诺斯	沃尔珀	1月30日
+	新约能天使	Exusiai the New Covenant	char_1041_angel2	5	6	95	特种	怪杰	龙门	企鹅物流	女	拉特兰	萨科塔	12月24日
+	信仰搅拌机	Sankta Miksaparato	char_4194_rmixer	5	6	95	重装	哨戒铁卫	拉特兰	拉特兰	男	拉特兰	萨科塔	12月26日
+	星极	Astesia	char_274_astesi	4	5	90	近卫	术战者	哥伦比亚	哥伦比亚	女	哥伦比亚	黎博利	7月10日
+	星熊	Hoshiguma	char_136_hsguma	5	6	95	重装	铁卫	龙门	龙门近卫局	女	东国	鬼	1月20日
+	星源	Astgenne	char_135_halo	4	5	90	术师	链术师	哥伦比亚	莱茵生命	女	哥伦比亚	黎博利	7月10日
+	行箸	Xingzhu	char_4172_xingzh	4	5	90	辅助	护佑者	炎	炎	女	炎	菲林	3月24日
+	杏仁	Almond	char_4105_almond	4	5	90	特种	钩索师	哥伦比亚	黑钢国际	女	哥伦比亚	佩洛	2月27日
+	休谟斯	Humus	char_491_humus	3	4	85	近卫	收割者	罗德岛	罗德岛	男	哥伦比亚	丰蹄	2月20日
+	絮雨	Whisperain	char_436_whispr	4	5	90	医疗	疗养师	伊比利亚	伊比利亚	女	伊比利亚	阿戈尔	3月6日
+	雪猎	Snow Hunter	char_4211_snhunt	4	5	90	狙击	猎手	谢拉格	谢拉格	女	谢拉格	乌萨斯	9月12日
+	雪绒	Qanipalaat	char_466_qanik	4	5	90	术师	中坚术师	萨米	萨米	男	萨米	沃尔珀	12月12日
+	雪雉	Snowsant	char_383_snsant	4	5	90	特种	钩索师	龙门	龙门	女	龙门	黎博利	10月17日
+	寻澜	Surfer	char_4052_surfer	4	5	90	先锋	情报官	哥伦比亚	黑钢国际	女	哥伦比亚	札拉克	5月3日
+	巡林者	Rangers	char_503_rang	1	2	70	狙击	速射手	罗德岛	行动组A4	男	未公开	萨弗拉	7月22日
+	讯使	Courier	char_198_blackd	3	4	85	先锋	尖兵	谢拉格	喀兰贸易	男	谢拉格	依特拉	3月5日
+	崖心	Cliffheart	char_173_slchan	4	5	90	特种	钩索师	谢拉格	谢拉格	女	谢拉格	菲林	11月28日
+	亚叶	Folinic	char_345_folnic	4	5	90	医疗	医师	罗德岛	罗德岛	女	乌萨斯	菲林	8月18日
+	炎客	Flamebringer	char_131_flameb	4	5	90	近卫	无畏者	罗德岛	罗德岛	男	卡兹戴尔	萨卡兹	12月25日
+	炎熔	Lava	char_121_lava	2	3	80	术师	扩散术师	罗德岛	行动预备组A1	女	维多利亚	萨卡兹	6月22日
+	炎狱炎熔	Lava the Purgatory	char_1011_lava2	4	5	90	术师	扩散术师	罗德岛	罗德岛	女	维多利亚	萨卡兹	6月22日
+	宴	Utage	char_337_utage	3	4	85	近卫	武者	东	东	女	东国	不明	4月4日
+	焰狐龙梓兰	Violet Mizutsune Orchid	char_1048_orchd2	5	6	95	狙击	重射手	罗德岛	行动预备组A6	女	哥伦比亚	黎博利	1月15日
+	焰尾	Flametail	char_420_flamtl	5	6	95	先锋	尖兵	卡西米尔	红松骑士团	女	卡西米尔	札拉克	10月8日
+	焰影苇草	Reed The Flame Shadow	char_1020_reed2	5	6	95	医疗	咒愈师	维多利亚	塔拉	女	维多利亚	德拉克	10月16日
+	洋灰	Cement	char_464_cement	4	5	90	重装	决战者	雷姆必拓	雷姆必拓	女	雷姆必拓	札拉克	10月25日
+	遥	Haruka	char_4202_haruka	5	6	95	辅助	护佑者	东	东	女	东国	阿戈尔	10月10日
+	耀骑士临光	Nearl the Radiant Knight	char_1014_nearl2	5	6	95	近卫	无畏者	卡西米尔	卡西米尔	女	卡西米尔	库兰塔	4月23日
+	耶拉	Kjera	char_4013_kjera	4	5	90	术师	驭械术师	谢拉格	谢拉格	女	谢拉格	未公开	12月5日
+	野鬃	Wild Mane	char_496_wildmn	4	5	90	先锋	冲锋手	卡西米尔	红松骑士团	女	卡西米尔	库兰塔	8月3日
+	夜半	Blacknight	char_476_blkngt	4	5	90	先锋	战术家	雷姆必拓	雷姆必拓	女	雷姆必拓	萨弗拉	11月2日
+	夜刀	Yato	char_502_nblade	1	2	70	先锋	尖兵	罗德岛	行动组A4	女	东国	鬼	5月14日
+	夜魔	Nightmare	char_164_nightm	4	5	90	术师	中坚术师	维多利亚	维多利亚	女	维多利亚	菲林	6月1日
+	夜烟	Haze	char_141_nights	3	4	85	术师	中坚术师	维多利亚	维多利亚	女	维多利亚	菲林	1月2日
+	夜莺	Nightingale	char_179_cgbird	5	6	95	医疗	群愈师		使徒	女	卡兹戴尔	萨卡兹	5月4日
+	伊芙利特	Ifrit	char_134_ifrit	5	6	95	术师	轰击术师	哥伦比亚	莱茵生命	女	未公开	萨卡兹	7月22日
+	伊内丝	Ines	char_4087_ines	5	6	95	先锋	情报官		巴别塔	女	卡兹戴尔	未公开	2月19日
+	伊桑	Ethan	char_355_ethan	3	4	85	特种	伏击客	罗德岛	罗德岛	男	未公开	萨弗拉	1月29日
+	医生	Doc	char_4125_rdoc	4	5	90	近卫	教官		彩虹小队	男	未知	未知	9月16日
+	异客	Passenger	char_472_pasngr	5	6	95	术师	链术师	萨尔贡	萨尔贡	男	哥伦比亚	黎博利	9月1日
+	因陀罗	Indra	char_155_tiger	4	5	90	近卫	斗士	维多利亚	格拉斯哥帮	女	不明	菲林	4月15日
+	银灰	SilverAsh	char_172_svrash	5	6	95	近卫	领主	谢拉格	喀兰贸易	男	谢拉格	菲林	2月15日
+	引星棘刺	Thorns the Lodestar	char_1039_thorn2	5	6	95	特种	炼金师	伊比利亚	伊比利亚	男	伊比利亚	阿戈尔	3月17日
+	隐德来希	Entelechia	char_4010_etlchi	5	6	95	近卫	收割者	罗德岛	罗德岛	女	卡兹戴尔	萨卡兹	12月31日
+	隐现	Insider	char_498_inside	4	5	90	狙击	速射手	拉特兰	拉特兰	男	拉特兰	萨科塔	11月14日
+	幽灵鲨	Specter	char_143_ghost	4	5	90	近卫	强攻手	阿戈尔	深海猎人	女	阿戈尔	未公开	7月27日
+	祐天寺若麦	Yūtenji Nyamu	char_4185_amoris	4	5	90	近卫	撼地者		Ave Mujica	女	未知	未知	6月1日
+	余	Yu	char_2026_yu	5	6	95	重装	本源铁卫	炎	炎-岁	男	炎	未公开	12月12日
+	予愿安洁莉娜	Angelina the Mellow Wish	char_1015_aglna2	5	6	95	特种	巡空者	罗德岛	罗德岛	女	叙拉古	沃尔珀	5月14日
+	羽毛笔	La Pluma	char_421_crow	4	5	90	近卫	收割者	玻利瓦尔	玻利瓦尔	女	玻利瓦尔	黎博利	8月29日
+	郁金香	Tulip	char_513_apionr	4	5	90	先锋	尖兵	罗德岛	罗德岛	女	伊比利亚	斐迪亚	11月8日
+	远山	Gitano	char_109_fmout	3	4	85	术师	扩散术师	萨米	萨米	女	萨米	埃拉菲亚	1月15日
+	远牙	Fartooth	char_430_fartth	5	6	95	狙击	神射手	卡西米尔	红松骑士团	女	卡西米尔	黎博利	10月10日
+	月禾	Tsukinogi	char_343_tknogi	4	5	90	辅助	护佑者	东	东	女	东国	埃拉菲亚	5月3日
+	月见夜	Midnight	char_283_midn	2	3	80	近卫	领主	罗德岛	行动预备组A6	男	东国	萨卡兹	5月20日
+	岳羽由加莉	Yukari Takeba	char_4219_yukari	4	5	90	辅助	游击手		S.E.E.S.	女	未录入	未录入	10月19日
+	跃跃	Caper	char_4100_caper	3	4	85	狙击	回环射手	玻利瓦尔	玻利瓦尔	女	玻利瓦尔	卡特斯	1月20日
+	云迹	Contrail	char_4165_ctrail	3	4	85	特种	巡空者	哥伦比亚	哥伦比亚	女	哥伦比亚	札拉克	3月16日
+	陨星	Meteorite	char_219_meteo	4	5	90	狙击	炮手	罗德岛	罗德岛	女	卡兹戴尔	萨卡兹	8月30日
+	早露	Роса	char_197_poca	5	6	95	狙击	攻城手	乌萨斯	乌萨斯学生自治团	女	乌萨斯	乌萨斯	10月31日
+	斩业星熊	Hoshiguma the Breacher	char_1044_hsgma2	5	6	95	重装	驭法铁卫	龙门	龙门近卫局	女	东国	鬼	1月20日
+	战车	Tachanka	char_459_tachak	4	5	90	近卫	剑豪		彩虹小队	男	未知	未知	11月3日
+	折光	Diamante	char_499_kaitou	4	5	90	术师	本源术师	莱塔尼亚	莱塔尼亚	男	莱塔尼亚	卡普里尼	1月7日
+	折桠	Веточки	char_4207_branch	4	5	90	重装	不屈者	乌萨斯	乌萨斯	女	乌萨斯	乌萨斯	3月4日
+	真理	Истина	char_195_glassb	4	5	90	辅助	凝滞师	乌萨斯	乌萨斯学生自治团	女	乌萨斯	乌萨斯	9月22日
+	真言	Mantra	char_4204_mantra	5	6	95	术师	本源术师	罗德岛	罗德岛-精英干员	女	萨尔贡	斐迪亚	4月7日
+	正义骑士号	"Justice Knight"	char_4000_jnight	0	1	40	狙击	速射手	卡西米尔	红松骑士团	女			
+	止颂	Lessing	char_4011_lessng	5	6	95	近卫	无畏者	莱塔尼亚	莱塔尼亚	男	莱塔尼亚	卡普里尼	7月17日
+	至简	Minimalist	char_4054_malist	4	5	90	术师	驭械术师	萨尔贡	萨尔贡	男	杜林	杜林	4月20日
+	重岳	Chongyue	char_2024_chyue	5	6	95	近卫	斗士	炎	炎-岁	男	炎	未公开	1月1日
+	烛煌	Blaze the Igniting Spark	char_1040_blaze2	5	6	95	术师	本源术师	罗德岛	罗德岛-精英干员	女	炎	菲林	3月24日
+	铸铁	Sideroca	char_333_sidero	4	5	90	近卫	术战者	米诺斯	米诺斯	女	米诺斯	丰蹄	3月17日
+	浊心斯卡蒂	Skadi the Corrupting Heart	char_1012_skadi2	5	6	95	辅助	吟游者	阿戈尔	阿戈尔	女	阿戈尔	未公开	3月7日
+	濯尘芙蓉	Hibiscus the Purifier	char_1024_hbisc2	4	5	90	医疗	咒愈师	罗德岛	罗德岛	女	维多利亚	萨卡兹	6月21日
+	子月	Lunacub	char_4014_lunacu	4	5	90	狙击	神射手	叙拉古	叙拉古	女	叙拉古	鲁珀	10月3日
+	梓兰	Orchid	char_278_orchid	2	3	80	辅助	凝滞师	罗德岛	行动预备组A6	女	哥伦比亚	黎博利	1月15日
+	左乐	Zuo Le	char_4121_zuole	5	6	95	近卫	武者	炎	炎	男	炎	斐迪亚	4月30日

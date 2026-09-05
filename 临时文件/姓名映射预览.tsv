@@ -1,0 +1,460 @@
+idx	cn	en	星	职业	belong(国家)	姓氏(组织/团队)	性别	出身地
+	12F	12F	2	术师	罗德岛	(无组织)	男	不明
+	Castle-3	Castle-3	1	近卫	罗德岛	(无组织)	男	
+	CONFESS-47	CONFESS-47	1	先锋	拉特兰	(无组织)	未知	
+	Friston-3	Friston-3	1	重装	罗德岛	(无组织)	男	
+	GALLUS²	GALLUS²	1	术师	罗德岛	(无组织)		
+	Lancet-2	Lancet-2	1	医疗	罗德岛	(无组织)	女	
+	Mechanist(卫戍协议)	Mechanist	6	重装	(无国家)	(无组织)		
+	Misery(卫戍协议)	Misery	6	特种	(无国家)	(无组织)		
+	Miss.Christine	Miss.Christine	5	术师	维多利亚	(无组织)	女士	未知
+	Mon3tr	Mon3tr	6	医疗	罗德岛	(无组织)	女	罗德岛
+	PhonoR-0	PhonoR-0	1	辅助	罗德岛	(无组织)	女	
+	Pith	Pith	5	术师	罗德岛	罗德岛-精英干员	女	维多利亚
+	Pith(卫戍协议)	Pith	6	术师	(无国家)	(无组织)		
+	Raidian(卫戍协议)	Raidian	6	辅助	(无国家)	(无组织)		
+	Sharp	Sharp	5	近卫	罗德岛	罗德岛-精英干员	男	哥伦比亚
+	Sharp(卫戍协议)	Sharp	6	近卫	(无国家)	(无组织)		
+	Stormeye	Stormeye	5	狙击	罗德岛	罗德岛-精英干员	男	卡兹戴尔
+	Stormeye(卫戍协议)	Stormeye	6	狙击	(无国家)	(无组织)		
+	THRM-EX	Thermal-EX	1	特种	罗德岛	(无组织)	男	
+	Touch	Touch	5	医疗	罗德岛	罗德岛-精英干员	女	莱塔尼亚
+	Touch(卫戍协议)	Touch	6	医疗	(无国家)	(无组织)		
+	U-Official	U-Official	1	辅助	罗德岛	(无组织)	女	未公开
+	W	W	6	狙击	(无国家)	巴别塔	女	卡兹戴尔
+	阿	Aak	6	特种	炎-龙门	鲤氏侦探事务所	男	龙门
+	阿兰娜	Alanna	5	辅助	雷姆必拓	(无组织)	女	雷姆必拓
+	阿罗玛	Aroma	5	术师	叙拉古	(无组织)	女	叙拉古
+	阿米娅	Amiya	5	术师	罗德岛	(无组织)	女	雷姆必拓
+	阿米娅(近卫)	Amiya	5	近卫	罗德岛	(无组织)	女	雷姆必拓
+	阿米娅(医疗)	Amiya	5	医疗	罗德岛	(无组织)	女	雷姆必拓
+	阿斯卡纶	Ascalon	6	特种	罗德岛	S.W.E.E.P.	女	卡兹戴尔
+	阿消	Shaw	4	特种	炎-龙门	(无组织)	女	龙门
+	埃癸斯	Aegis	5	狙击	(无国家)	S.E.E.S.	女	未录入
+	埃拉托	Erato	5	狙击	米诺斯	(无组织)	女	米诺斯
+	艾拉	Ela	6	特种	(无国家)	彩虹小队	女	未知
+	艾丽妮	Irene	6	近卫	伊比利亚	(无组织)	女	伊比利亚
+	艾丝黛尔	Estelle	4	近卫	萨尔贡	(无组织)	女	未公开
+	艾雅法拉	Eyjafjalla	6	术师	莱塔尼亚	(无组织)	女	莱塔尼亚
+	爱丽丝	Iris	5	术师	维多利亚	(无组织)	女	维多利亚
+	安比尔	Ambriel	4	狙击	拉特兰	(无组织)	女	拉特兰
+	安德切尔	Adnachiel	3	狙击	罗德岛	行动预备组A4	男	拉特兰
+	安洁莉娜	Angelina	6	辅助	叙拉古	(无组织)	女	叙拉古
+	安赛尔	Ansel	3	医疗	罗德岛	行动预备组A4	男	雷姆必拓
+	安哲拉	Andreana	5	狙击	阿戈尔	深海猎人	女	伊比利亚
+	暗索	Rope	4	特种	炎-龙门	(无组织)	女	雷姆必拓
+	奥达	Odda	5	近卫	罗德岛	(无组织)	男	卡兹戴尔
+	奥斯塔	Aosta	5	狙击	叙拉古	贾维团伙	男	叙拉古
+	八幡海铃	Yahata Umiri	5	特种	(无国家)	Ave Mujica	女	未知
+	白金	Platinum	5	狙击	卡西米尔	(无组织)	女	卡西米尔
+	白面鸮	Ptilopsis	5	医疗	哥伦比亚	莱茵生命	女	哥伦比亚
+	白铁	Stainless	6	辅助	维多利亚	(无组织)	男	维多利亚
+	白雪	ShiraYuki	4	狙击	东	(无组织)	女	东国
+	百炼嘉维尔	Gavial the Invincible	6	近卫	罗德岛	(无组织)	女	萨尔贡
+	柏喙	Bibeak	5	近卫	萨米	(无组织)	女	萨米
+	摆渡人	Varkáris	5	近卫	米诺斯	(无组织)	男	米诺斯
+	拜松	Bison	5	重装	炎-龙门	(无组织)	男	龙门
+	斑点	Spot	3	重装	罗德岛	行动预备组A6	男	萨尔贡
+	薄绿	Mint	5	术师	维多利亚	(无组织)	女	维多利亚
+	暴行	Savage	5	近卫	雷姆必拓	(无组织)	女	雷姆必拓
+	暴雨	Heavyrain	5	重装	罗德岛	(无组织)	女	萨尔贡
+	贝洛内	Bellone	6	近卫	叙拉古	(无组织)	男	叙拉古
+	贝娜	Bena	5	特种	维多利亚	(无组织)	女	维多利亚
+	鞭刃	Whislash	5	近卫	卡西米尔	(无组织)	女	卡西米尔
+	冰酿	Coldshot	5	狙击	哥伦比亚	(无组织)	女	哥伦比亚
+	波卜	Bobbing	5	辅助	哥伦比亚	(无组织)	男	哥伦比亚
+	波登可	Podenco	4	辅助	罗德岛	(无组织)	女	玻利瓦尔
+	伯塔尼	Ботани	5	辅助	乌萨斯	(无组织)	女	乌萨斯
+	布丁	Pudding	4	术师	哥伦比亚	(无组织)	女	哥伦比亚
+	布洛卡	Broca	5	近卫	叙拉古	贾维团伙	男	叙拉古
+	裁度	Figurino	5	特种	叙拉古	(无组织)	男	叙拉古
+	苍苔	Bryophyta	5	近卫	哥伦比亚	汐斯塔	男	汐斯塔
+	缠丸	Matoimaru	4	近卫	东	(无组织)	女	东国
+	车尔尼	Czerny	5	重装	莱塔尼亚	(无组织)	男	莱塔尼亚
+	陈	Ch'en	6	近卫	炎-龙门	龙门近卫局	女	龙门
+	承曦格雷伊	Greyy the Lightningbearer	5	狙击	罗德岛	(无组织)	男	玻利瓦尔
+	澄闪	Goldenglow	6	术师	维多利亚	(无组织)	女	维多利亚
+	骋风	Windscoot	4	近卫	炎	(无组织)	男	炎
+	斥罪	Penance	6	重装	叙拉古	(无组织)	女	叙拉古
+	赤冬	Akafuyu	5	近卫	东	(无组织)	女	东国
+	赤刃明霄陈	Ch'en the Dawnstreak	6	近卫	炎	(无组织)	女	龙门
+	仇白	Qiubai	6	近卫	炎	(无组织)	女	炎
+	初雪	Pramanix	5	辅助	谢拉格	(无组织)	女	谢拉格
+	纯烬艾雅法拉	Eyjafjalla the Hvít Aska	6	医疗	莱塔尼亚	(无组织)	女	莱塔尼亚
+	伺夜	Vigil	6	先锋	叙拉古	(无组织)	男	叙拉古
+	刺玫	Vendela	5	医疗	维多利亚	(无组织)	女	维多利亚
+	淬羽赫默	Silence the Paradigmatic	6	辅助	哥伦比亚	莱茵生命	女	哥伦比亚
+	嵯峨	Saga	6	先锋	东	(无组织)	女	东国
+	达格达	Dagda	5	近卫	维多利亚	格拉斯哥帮	女	维多利亚
+	戴菲恩	Delphine	5	术师	维多利亚	(无组织)	女	维多利亚
+	但书	Proviso	5	辅助	卡西米尔	(无组织)	女	卡西米尔
+	导火索	Fuze	5	近卫	(无国家)	彩虹小队	男	未知
+	德克萨斯	Texas	5	先锋	炎-龙门	企鹅物流	女	哥伦比亚
+	地灵	Earthspirit	4	辅助	莱塔尼亚	(无组织)	女	莱塔尼亚
+	涤火杰西卡	Jessica the Liberated	6	重装	哥伦比亚	黑钢国际	女	维多利亚
+	蒂比	Tippi	5	特种	哥伦比亚	(无组织)	女	哥伦比亚
+	电弧	Raidian	6	辅助	罗德岛	罗德岛-精英干员	女	乌萨斯
+	调香师	Perfumer	4	医疗	罗德岛	(无组织)	女	米诺斯
+	冬时	Снегyрочка	4	先锋	乌萨斯	(无组织)	女	乌萨斯
+	豆苗	Beanstalk	4	先锋	哥伦比亚	(无组织)	女	哥伦比亚
+	杜宾	Dobermann	4	近卫	罗德岛	(无组织)	女	玻利瓦尔
+	杜林	Durin	2	术师	罗德岛	行动组A4	女	未公开
+	渡桥	Mitm	5	先锋	罗德岛	(无组织)	男	卡兹戴尔
+	断崖	Ayerscarpe	5	近卫	雷姆必拓	(无组织)	男	雷姆必拓
+	断罪者	Conviction	4	近卫	米诺斯	(无组织)	断罪	米诺斯
+	多萝西	Dorothy	6	特种	哥伦比亚	莱茵生命	女	哥伦比亚
+	铎铃	Wind Chimes	5	近卫	炎	(无组织)	女	炎
+	芳汀	Arene	4	近卫	拉特兰	(无组织)	男	拉特兰
+	菲莱	Philae	5	重装	萨尔贡	(无组织)	女	萨尔贡
+	菲亚梅塔	Fiammetta	6	狙击	拉特兰	(无组织)	女	拉特兰
+	芬	Fang	3	先锋	罗德岛	行动预备组A1	女	卡西米尔
+	丰川祥子	Togawa Sakiko	6	近卫	(无国家)	Ave Mujica	女	未知
+	风笛	Bagpipe	6	先锋	维多利亚	(无组织)	女	维多利亚
+	风丸	Kazemaru	5	特种	东	(无组织)	女	东国
+	风絮	Taraxacum	5	医疗	炎	(无组织)	男	萨尔贡
+	芙兰卡	Franka	5	近卫	哥伦比亚	黑钢国际	女	哥伦比亚
+	芙蓉	Hibiscus	3	医疗	罗德岛	行动预备组A1	女	维多利亚
+	复奏	Ripresa	5	术师	叙拉古	(无组织)	女	莱塔尼亚
+	歌蕾蒂娅	Gladiia	6	特种	阿戈尔	深海猎人	女	阿戈尔
+	格拉尼	Grani	5	先锋	维多利亚	(无组织)	女	维多利亚
+	格劳克斯	Glaucus	5	辅助	伊比利亚	(无组织)	女	阿戈尔地区
+	格雷伊	Greyy	4	术师	玻利瓦尔	(无组织)	男	玻利瓦尔
+	古米	Гум	4	重装	乌萨斯	乌萨斯学生自治团	女	乌萨斯
+	归溟幽灵鲨	Specter the Unchained	6	特种	阿戈尔	深海猎人	女	阿戈尔
+	瑰盐	Rose Salt	5	医疗	伊比利亚	(无组织)	女	伊比利亚
+	哈蒂娅	Hadiya	5	近卫	萨尔贡	(无组织)	女	哥伦比亚
+	哈洛德	Harold	5	医疗	维多利亚	(无组织)	男	维多利亚
+	海蒂	Heidi	5	辅助	维多利亚	(无组织)	女	维多利亚
+	海沫	Highmore	5	近卫	伊比利亚	(无组织)	女	伊比利亚
+	海霓	Lucilla	5	辅助	阿戈尔	(无组织)	女	阿戈尔
+	寒芒克洛丝	Kroos the Keen Glint	5	狙击	罗德岛	(无组织)	女	雷姆必拓
+	寒檀	Santalla	5	术师	萨米	(无组织)	女	萨米
+	号角	Horn	6	重装	维多利亚	(无组织)	女	维多利亚
+	和弦	Harmonie	5	术师	维多利亚	塔拉	女	维多利亚
+	赫德雷	Hoederer	6	近卫	(无国家)	巴别塔	男	卡兹戴尔
+	赫拉格	Hellagur	6	近卫	乌萨斯	(无组织)	男	乌萨斯
+	赫默	Silence	5	医疗	哥伦比亚	莱茵生命	女	哥伦比亚
+	褐果	Chestnut	4	医疗	罗德岛	(无组织)	男	未公开
+	黑	Schwarz	6	狙击	哥伦比亚	汐斯塔	女	雷姆必拓
+	黑键	Ebenholz	6	术师	莱塔尼亚	(无组织)	男	莱塔尼亚
+	黑角	Noir Corne	2	重装	罗德岛	行动组A4	男	东国
+	衡沙	Sand Reckoner	5	辅助	萨尔贡	(无组织)	男	萨尔贡
+	吽	Hung	5	重装	炎-龙门	鲤氏侦探事务所	男	龙门
+	红	Projekt Red	5	特种	罗德岛	S.W.E.E.P.	女	未公开
+	红豆	Vigna	4	先锋	哥伦比亚	(无组织)	女	卡兹戴尔
+	红隼	Kestrel	5	先锋	萨尔贡	(无组织)	女	萨尔贡
+	红云	Vermeil	4	狙击	叙拉古	(无组织)	女	不明
+	鸿雪	Позёмка	6	狙击	罗德岛	(无组织)	女	乌萨斯
+	虎狼丸	Koromaru	1	近卫	(无国家)	S.E.E.S.	未录入	未录入
+	华法琳	Warfarin	5	医疗	罗德岛	(无组织)	女	卡兹戴尔
+	槐琥	Waai Fu	5	特种	炎-龙门	鲤氏侦探事务所	女	炎
+	荒芜拉普兰德	Lappland the Decadenza	6	术师	叙拉古	(无组织)	女	叙拉古
+	煌	Blaze	6	近卫	罗德岛	罗德岛-精英干员	女	维多利亚
+	灰毫	Ashlock	5	重装	卡西米尔	红松骑士团	女	卡西米尔
+	灰喉	GreyThroat	5	狙击	罗德岛	(无组织)	女	未公开
+	灰烬	Ash	6	狙击	(无国家)	彩虹小队	女	未知
+	火龙S黑角	Rathalos S Noir Corne	5	近卫	罗德岛	行动组A4	男	东国
+	火哨	Firewhistle	5	重装	雷姆必拓	(无组织)	女	雷姆必拓
+	火神	Vulcan	5	重装	米诺斯	(无组织)	女	米诺斯
+	霍尔海雅	Ho'olheyak	6	术师	哥伦比亚	(无组织)	女	哥伦比亚
+	机械师	Mechanist	6	重装	罗德岛	罗德岛-精英干员	男	哥伦比亚
+	吉星	Kichisei	5	狙击	东	(无组织)	女	东国
+	极光	Aurora	5	重装	谢拉格	(无组织)	女	谢拉格
+	极境	Elysium	5	先锋	罗德岛	(无组织)	男	伊比利亚
+	棘刺	Thorns	6	近卫	伊比利亚	(无组织)	男	伊比利亚
+	嘉维尔	Gavial	4	医疗	罗德岛	(无组织)	女	未公开
+	嘉辛塔	Jacinta	5	先锋	雷姆必拓	(无组织)	女	雷姆必拓
+	贾维	Chiave	5	先锋	叙拉古	贾维团伙	男	叙拉古
+	假日威龙陈	Ch'en the Holungday	6	狙击	罗德岛	(无组织)	女	龙门
+	坚雷	Dur-nar	4	重装	罗德岛	(无组织)	女	哥伦比亚
+	缄默德克萨斯	Texas the Omertosa	6	特种	炎-龙门	企鹅物流	女	哥伦比亚
+	锏	Degenbrecher	6	近卫	谢拉格	喀兰贸易	女	莱塔尼亚
+	见行者	Enforcer	5	特种	拉特兰	(无组织)	男	拉特兰
+	角峰	Matterhorn	4	重装	谢拉格	喀兰贸易	男	谢拉格
+	孑	Jaye	4	特种	炎-龙门	(无组织)	男	龙门
+	杰克	Jackie	4	近卫	哥伦比亚	(无组织)	女	哥伦比亚
+	杰西卡	Jessica	4	狙击	哥伦比亚	黑钢国际	女	维多利亚
+	结城理	Makoto Yuki	6	特种	(无国家)	S.E.E.S.	男	未录入
+	截云	Jieyun	5	狙击	炎	(无组织)	女	炎
+	惊蛰	Leizi	5	术师	炎	(无组织)	女	炎
+	九色鹿	Nine-Colored Deer	5	辅助	炎	(无组织)	女	炎
+	酒神	Tragodia	6	辅助	维多利亚	(无组织)	男	维多利亚
+	矩	Ju	5	狙击	炎	(无组织)	男	炎
+	卡达	Click	4	术师	罗德岛	(无组织)	女	未公开
+	卡夫卡	Kafka	5	特种	哥伦比亚	(无组织)	女	哥伦比亚
+	卡涅利安	Carnelian	6	术师	莱塔尼亚	(无组织)	女	萨尔贡
+	卡缇	Cardigan	3	重装	罗德岛	行动预备组A4	女	莱塔尼亚
+	凯尔希	Kal'tsit	6	医疗	罗德岛	(无组织)	女	罗德岛
+	凯尔希·思衡托	Kal'tsit·Esperanta	6	医疗	罗德岛	(无组织)	女	罗德岛
+	凯瑟琳	Catherine	5	辅助	维多利亚	(无组织)	女	维多利亚
+	可露希尔	Closure	6	先锋	罗德岛	(无组织)	女	卡兹戴尔
+	可颂	Croissant	5	重装	炎-龙门	企鹅物流	女	米诺斯
+	克洛丝	Kroos	3	狙击	罗德岛	行动预备组A1	女	雷姆必拓
+	刻刀	Cutter	4	近卫	哥伦比亚	(无组织)	女	哥伦比亚
+	刻俄柏	Ceobe	6	术师	罗德岛	(无组织)	女	玻利瓦尔
+	空	Sora	5	辅助	炎-龙门	企鹅物流	女	因经纪公司要求不公开
+	空爆	Catapult	3	狙击	罗德岛	行动预备组A6	女	卡西米尔
+	空构	Spuria	5	特种	拉特兰	(无组织)	女	拉特兰
+	空弦	Archetto	6	狙击	拉特兰	(无组织)	女	拉特兰
+	苦艾	Absinthe	5	术师	乌萨斯	乌萨斯学生自治团	女	乌萨斯
+	傀影	Phantom	6	特种	维多利亚	(无组织)	男	维多利亚
+	拉普兰德	Lappland	5	近卫	叙拉古	(无组织)	女	叙拉古
+	莱恩哈特	Leonhardt	5	术师	雷姆必拓	(无组织)	男	雷姆必拓
+	莱欧斯	Laios	5	近卫	(无国家)	莱欧斯小队	男	北方大陆（自称）
+	莱伊	Ray	6	狙击	雷姆必拓	(无组织)	女	雷姆必拓
+	蓝毒	Blue Poison	5	狙击	伊比利亚	(无组织)	女	未公开
+	老鲤	Lee	6	特种	炎-龙门	鲤氏侦探事务所	男	炎
+	雷狼龙S空爆	Zinogre S Catapult	5	近卫	罗德岛	行动预备组A6	女	卡西米尔
+	雷蛇	Liskarm	5	重装	哥伦比亚	黑钢国际	女	瓦伊凡
+	蕾缪安	Lemuen	6	狙击	拉特兰	(无组织)	女	拉特兰
+	历阵锐枪芬	Fang the Fire-sharpened	5	先锋	罗德岛	(无组织)	女	卡西米尔
+	砾	Gravel	4	特种	卡西米尔	(无组织)	女	卡西米尔
+	烈夏	Лето	5	近卫	乌萨斯	乌萨斯学生自治团	女	乌萨斯
+	猎蜂	Beehunter	4	近卫	乌萨斯	(无组织)	女	乌萨斯
+	裂响	Crackborne	5	重装	乌萨斯	(无组织)	女	乌萨斯
+	林	Lin	6	术师	炎-龙门	(无组织)	女	龙门
+	临光	Nearl	5	重装	(无国家)	使徒	女	卡西米尔
+	琳琅诗怀雅	Swire the Elegant Wit	6	特种	炎-龙门	(无组织)	女	龙门
+	凛冬	Зима	5	先锋	乌萨斯	乌萨斯学生自治团	女	乌萨斯
+	凛视	Valarqvin	5	辅助	萨米	(无组织)	女	萨米
+	凛御银灰	SilverAsh the Reignfrost	6	先锋	谢拉格	(无组织)	男	谢拉格
+	灵知	Gnosis	6	辅助	谢拉格	喀兰贸易	男	谢拉格
+	铃兰	Suzuran	6	辅助	叙拉古	(无组织)	女	东国
+	聆音	Gracebearer	5	近卫	玻利瓦尔	(无组织)	女	玻利瓦尔
+	翎羽	Plume	3	先锋	拉特兰	(无组织)	女	拉特兰
+	领主·Sharp	Lord/Sharp	6	近卫	(无国家)	(无组织)		
+	令	Ling	6	辅助	炎	炎-岁	女	炎
+	流明	Lumen	6	医疗	伊比利亚	(无组织)	男	伊比利亚
+	流星	Meteor	4	狙击	卡西米尔	(无组织)	女	卡西米尔
+	龙舌兰	Tequila	5	近卫	玻利瓦尔	(无组织)	男	玻利瓦尔
+	录武官	Record Keeper	5	医疗	炎	(无组织)	男	炎
+	露托	Lutonada	4	重装	玻利瓦尔	(无组织)	女	玻利瓦尔
+	罗比菈塔	Roberta	4	辅助	哥伦比亚	(无组织)	女	哥伦比亚
+	罗宾	Robin	5	特种	哥伦比亚	(无组织)	女	哥伦比亚
+	罗德岛隐秘队	Rhodes Island Recon	1	先锋	罗德岛	(无组织)	未知	未知
+	罗小黑	Luo Xiaohei	4	近卫	炎	(无组织)	男	未知
+	逻各斯	Logos	6	术师	罗德岛	罗德岛-精英干员	男	卡兹戴尔
+	洛洛	Rockrock	5	术师	维多利亚	(无组织)	女	维多利亚
+	掠风	Windflit	5	辅助	哥伦比亚	(无组织)	男	哥伦比亚
+	玛恩纳	Młynar	6	近卫	卡西米尔	(无组织)	男	卡西米尔
+	玛露西尔	Marcille	6	术师	(无国家)	莱欧斯小队	女	北方大陆（自称）
+	麦哲伦	Magallan	6	辅助	哥伦比亚	莱茵生命	女	哥伦比亚
+	玫拉	Melanite	5	狙击	哥伦比亚	(无组织)	女	哥伦比亚
+	玫兰莎	Melantha	3	近卫	罗德岛	行动预备组A4	女	维多利亚
+	梅	May	4	狙击	维多利亚	(无组织)	女	维多利亚
+	梅尔	Mayer	5	辅助	哥伦比亚	莱茵生命	女	哥伦比亚
+	盟约·辅助干员	Alliance/Supportive Opertator	4	辅助	(无国家)	(无组织)		
+	迷迭香	Rosmontis	6	狙击	罗德岛	罗德岛-精英干员	女	哥伦比亚
+	谜图	Puzzle	5	先锋	维多利亚	(无组织)	男	维多利亚
+	米格鲁	Beagle	3	重装	罗德岛	行动预备组A1	女	玻利瓦尔
+	蜜蜡	Beeswax	5	术师	萨尔贡	(无组织)	女	萨尔贡
+	蜜莓	Honeyberry	5	医疗	雷姆必拓	(无组织)	女	雷姆必拓
+	明椒	Paprika	5	医疗	罗德岛	(无组织)	女	哥伦比亚
+	谬因	Aphrissa	6	术师	哥伦比亚	(无组织)	女	哥伦比亚
+	摩根	Morgan	5	近卫	维多利亚	格拉斯哥帮	女	维多利亚
+	魔王	Civilight Eterna	6	辅助	罗德岛	(无组织)	女	卡兹戴尔
+	末药	Myrrh	4	医疗	罗德岛	(无组织)	女	未公开
+	莫斯提马	Mostima	6	术师	拉特兰	(无组织)	女	拉特兰
+	缪尔赛思	Muelsyse	6	先锋	哥伦比亚	莱茵生命	女	未公开
+	钼铅	Wulfenite	5	特种	萨尔贡	(无组织)	女	萨尔贡
+	慕斯	Mousse	4	近卫	维多利亚	(无组织)	女	维多利亚
+	暮落	Shalem	5	重装	维多利亚	(无组织)	男	维多利亚
+	娜仁图亚	Narantuya	6	狙击	萨尔贡	(无组织)	女	萨尔贡
+	娜斯提	Nasti	6	辅助	哥伦比亚	莱茵生命	女	卡兹戴尔
+	能天使	Exusiai	6	狙击	炎-龙门	企鹅物流	女	拉特兰
+	妮芙	Nymph	6	术师	罗德岛	(无组织)	女	卡兹戴尔
+	泥岩	Mudrock	6	重装	罗德岛	(无组织)	女	卡兹戴尔
+	年	Nian	6	重装	炎	炎-岁	女	炎
+	怒潮凛冬	Zima the Raging Tide	6	近卫	乌萨斯	乌萨斯学生自治团	女	乌萨斯
+	诺威尔	Nowell	5	医疗	维多利亚	(无组织)	男	维多利亚
+	帕拉斯	Pallas	6	近卫	米诺斯	(无组织)	女	米诺斯
+	泡泡	Bubble	4	重装	萨尔贡	(无组织)	女	萨尔贡
+	泡普卡	Popukar	3	近卫	罗德岛	行动预备组A6	女	雷姆必拓
+	佩德洛	Pedro	5	辅助	玻利瓦尔	(无组织)	男	玻利瓦尔
+	佩佩	Pepe	6	近卫	萨尔贡	(无组织)	女	萨尔贡
+	普罗旺斯	Provence	5	狙击	叙拉古	(无组织)	女	叙拉古
+	齐尔查克	Chilchuck	5	先锋	(无国家)	莱欧斯小队	男	东方大陆（自称）
+	麒麟R夜刀	Kirin R Yato	6	特种	罗德岛	行动组A4	女	东国
+	绮良	Kirara	5	特种	东	(无组织)	女	东国
+	铅踝	Totter	4	狙击	萨尔贡	(无组织)	男	萨尔贡
+	琴柳	Saileach	6	先锋	维多利亚	(无组织)	女	维多利亚
+	青枳	Poncirus	5	先锋	哥伦比亚	汐斯塔	女	汐斯塔
+	清道夫	Scavenger	4	先锋	罗德岛	S.W.E.E.P.	女	未公开
+	清流	Purestream	4	医疗	炎	(无组织)	女	炎
+	忍冬	Vulpisfoglia	6	先锋	叙拉古	(无组织)	女	叙拉古
+	熔泉	Toddifons	5	狙击	维多利亚	(无组织)	女	维多利亚
+	若叶睦	Wakaba Mutsumi	5	特种	(无国家)	Ave Mujica	女	未知
+	塞雷娅	Saria	6	重装	哥伦比亚	莱茵生命	女	哥伦比亚
+	三角初华	Misumi Uika	5	辅助	(无国家)	Ave Mujica	女	未知
+	桑葚	Mulberry	5	医疗	炎	(无组织)	女	炎
+	森蚺	Eunectes	6	重装	萨尔贡	(无组织)	女	萨尔贡
+	森西	Senshi	5	重装	(无国家)	莱欧斯小队	男	伊兹甘达（自称）
+	莎草	Papyrus	5	医疗	萨尔贡	(无组织)	女	萨尔贡
+	山	Mountain	6	近卫	哥伦比亚	(无组织)	男	哥伦比亚
+	珊比	Thumpy	6	重装	雷姆必拓	(无组织)	女	雷姆必拓
+	闪击	Blitz	5	重装	(无国家)	彩虹小队	男	未知
+	闪灵	Shining	6	医疗	(无国家)	使徒	女	卡兹戴尔
+	蛇屠箱	Cuora	4	重装	哥伦比亚	(无组织)	女	未公开
+	慑砂	Sesa	5	狙击	萨尔贡	(无组织)	男	萨尔贡
+	深靛	Indigo	4	术师	伊比利亚	(无组织)	女	伊比利亚
+	深海色	Deepcolor	4	辅助	阿戈尔	(无组织)	女	未公开
+	深律	Bassline	5	重装	莱塔尼亚	(无组织)	男	莱塔尼亚
+	深巡	Underflow	5	重装	阿戈尔	(无组织)	女	阿戈尔
+	圣聆初雪	Pramanix the Prerita	6	术师	谢拉格	(无组织)	女	谢拉格
+	圣约送葬人	Executor the Ex Foedere	6	近卫	拉特兰	(无组织)	男	拉特兰
+	诗怀雅	Swire	5	近卫	炎-龙门	龙门近卫局	女	龙门
+	狮蝎	Manticore	5	特种	萨尔贡	(无组织)	女	萨尔贡
+	石棉	Asbestos	5	重装	雷姆必拓	(无组织)	女	雷姆必拓
+	石英	Quartz	4	近卫	哥伦比亚	(无组织)	女	哥伦比亚
+	时隙	Timeslot	5	术师	雷姆必拓	(无组织)	女	雷姆必拓
+	食铁兽	FEater	5	特种	炎-龙门	(无组织)	女	炎
+	蚀清	Corroserum	5	术师	哥伦比亚	(无组织)	男	哥伦比亚
+	史都华德	Steward	3	术师	罗德岛	行动预备组A4	男	谢拉格
+	史尔特尔	Surtr	6	近卫	罗德岛	(无组织)	女	不明
+	弑君者	Crownslayer	6	特种	罗德岛	(无组织)	女	乌萨斯
+	守林人	Firewatch	5	狙击	罗德岛	(无组织)	女	未公开
+	黍	Shu	6	重装	炎	炎-岁	女	炎
+	双月	Iana	5	特种	(无国家)	彩虹小队	女	未知
+	霜华	Frost	5	特种	(无国家)	彩虹小队	女	未知
+	霜叶	Frostleaf	4	近卫	罗德岛	(无组织)	女	哥伦比亚
+	水灯心	Brigid	5	狙击	维多利亚	塔拉	女	维多利亚
+	水月	Mizuki	6	特种	东	(无组织)	男	东国
+	司霆惊蛰	Leizi the Thunderbringer	6	近卫	炎	(无组织)	女	炎
+	斯卡蒂	Skadi	6	近卫	阿戈尔	深海猎人	女	阿戈尔
+	死芒	Necrass	6	术师	维多利亚	塔拉	女	维多利亚
+	四月	April	5	狙击	雷姆必拓	(无组织)	女	雷姆必拓
+	松果	Pinecone	4	狙击	哥伦比亚	(无组织)	女	哥伦比亚
+	松桐	Matsukiri	5	先锋	东	(无组织)	男	东国
+	送葬人	Executor	5	狙击	拉特兰	(无组织)	男	拉特兰
+	苏苏洛	Sussurro	4	医疗	罗德岛	(无组织)	女	叙拉古
+	塑心	Virtuosa	6	辅助	拉特兰	(无组织)	女	拉特兰
+	溯光星源	Astgenne the Lightchaser	6	辅助	哥伦比亚	莱茵生命	女	哥伦比亚
+	酸糖	Aciddrop	4	狙击	哥伦比亚	(无组织)	女	哥伦比亚
+	燧石	Flint	5	近卫	萨尔贡	(无组织)	女	萨尔贡
+	泰拉大陆调查团	Terra Research Commission	1	狙击	罗德岛	(无组织)	未知	未知
+	桃金娘	Myrtle	4	先锋	罗德岛	(无组织)	女	未公开
+	特克诺	Tecno	5	术师	玻利瓦尔	(无组织)	女	玻利瓦尔
+	特米米	Tomimi	5	术师	萨尔贡	(无组织)	女	萨尔贡
+	提丰	Typhon	6	狙击	萨米	(无组织)	女	萨米
+	缇缇	Titi	6	医疗	萨尔贡	(无组织)	女	萨尔贡
+	天火	Skyfire	5	术师	维多利亚	(无组织)	女	维多利亚
+	天空盒	Skybox	5	狙击	哥伦比亚	(无组织)	男	哥伦比亚
+	图耶	Tuye	5	医疗	萨尔贡	(无组织)	女	萨尔贡
+	推进之王	Siege	6	先锋	维多利亚	格拉斯哥帮	女	维多利亚
+	万顷	Wanqing	5	先锋	炎	(无组织)	男	炎
+	望	Wang	6	特种	炎	炎-岁	男	炎
+	微风	Breeze	5	医疗	维多利亚	(无组织)	女	维多利亚
+	薇薇安娜	Viviana	6	近卫	莱塔尼亚	(无组织)	女	莱塔尼亚
+	维荻	Verdant	4	特种	维多利亚	(无组织)	男	维多利亚
+	维娜·维多利亚	Vina Victoria	6	近卫	维多利亚	(无组织)	女	维多利亚
+	维什戴尔	Wiš'adel	6	狙击	(无国家)	巴别塔	女	卡兹戴尔
+	维伊	Вий	6	术师	乌萨斯	(无组织)	男	乌萨斯
+	苇草	Reed	5	先锋	维多利亚	(无组织)	女	维多利亚
+	温蒂	Weedy	6	特种	罗德岛	(无组织)	女	伊比利亚
+	温米	Warmy	5	术师	雷姆必拓	(无组织)	女	雷姆必拓
+	乌尔比安	Ulpianus	6	近卫	阿戈尔	深海猎人	男	阿戈尔
+	乌啾	Укусик	5	医疗	乌萨斯	(无组织)	女	乌萨斯
+	乌有	Mr.Nothing	5	特种	炎	(无组织)	男	炎
+	巫恋	Shamare	5	辅助	叙拉古	(无组织)	女	叙拉古
+	夕	Dusk	6	术师	炎	炎-岁	女	炎
+	稀音	Scene	5	辅助	萨尔贡	(无组织)	女	萨尔贡
+	锡兰	Ceylon	5	医疗	哥伦比亚	汐斯塔	女	汐斯塔（独立城邦）
+	锡人	Tin Man	5	特种	哥伦比亚	(无组织)	男	未公开
+	瑕光	Blemishine	6	重装	卡西米尔	(无组织)	女	卡西米尔
+	夏栎	Quercus	5	辅助	罗德岛	(无组织)	女	维多利亚
+	香草	Vanilla	3	先锋	哥伦比亚	黑钢国际	女	瓦伊凡
+	响石	Cairn	5	重装	哥伦比亚	(无组织)	女	哥伦比亚
+	小满	Grain Buds	5	辅助	炎	(无组织)	女	炎
+	晓歌	Cantabile	5	先锋	罗德岛	(无组织)	女	玻利瓦尔
+	协律	Akkord	4	术师	莱塔尼亚	(无组织)	女	莱塔尼亚
+	撷英调香师	Perfumer the Distilled	5	辅助	罗德岛	(无组织)	女	米诺斯
+	新约能天使	Exusiai the New Covenant	6	特种	炎-龙门	企鹅物流	女	拉特兰
+	信仰搅拌机	Sankta Miksaparato	6	重装	拉特兰	(无组织)	男	拉特兰
+	星极	Astesia	5	近卫	哥伦比亚	(无组织)	女	哥伦比亚
+	星熊	Hoshiguma	6	重装	炎-龙门	龙门近卫局	女	东国
+	星源	Astgenne	5	术师	哥伦比亚	莱茵生命	女	哥伦比亚
+	行箸	Xingzhu	5	辅助	炎	(无组织)	女	炎
+	杏仁	Almond	5	特种	哥伦比亚	黑钢国际	女	哥伦比亚
+	休谟斯	Humus	4	近卫	罗德岛	(无组织)	男	哥伦比亚
+	絮雨	Whisperain	5	医疗	伊比利亚	(无组织)	女	伊比利亚
+	雪猎	Snow Hunter	5	狙击	谢拉格	(无组织)	女	谢拉格
+	雪绒	Qanipalaat	5	术师	萨米	(无组织)	男	萨米
+	雪雉	Snowsant	5	特种	炎-龙门	(无组织)	女	龙门
+	寻澜	Surfer	5	先锋	哥伦比亚	黑钢国际	女	哥伦比亚
+	巡林者	Rangers	2	狙击	罗德岛	行动组A4	男	未公开
+	讯使	Courier	4	先锋	谢拉格	喀兰贸易	男	谢拉格
+	崖心	Cliffheart	5	特种	谢拉格	(无组织)	女	谢拉格
+	亚叶	Folinic	5	医疗	罗德岛	(无组织)	女	乌萨斯
+	炎客	Flamebringer	5	近卫	罗德岛	(无组织)	男	卡兹戴尔
+	炎熔	Lava	3	术师	罗德岛	行动预备组A1	女	维多利亚
+	炎狱炎熔	Lava the Purgatory	5	术师	罗德岛	(无组织)	女	维多利亚
+	宴	Utage	4	近卫	东	(无组织)	女	东国
+	焰狐龙梓兰	Violet Mizutsune Orchid	6	狙击	罗德岛	行动预备组A6	女	哥伦比亚
+	焰尾	Flametail	6	先锋	卡西米尔	红松骑士团	女	卡西米尔
+	焰影苇草	Reed The Flame Shadow	6	医疗	维多利亚	塔拉	女	维多利亚
+	洋灰	Cement	5	重装	雷姆必拓	(无组织)	女	雷姆必拓
+	遥	Haruka	6	辅助	东	(无组织)	女	东国
+	耀骑士临光	Nearl the Radiant Knight	6	近卫	卡西米尔	(无组织)	女	卡西米尔
+	耶拉	Kjera	5	术师	谢拉格	(无组织)	女	谢拉格
+	野鬃	Wild Mane	5	先锋	卡西米尔	红松骑士团	女	卡西米尔
+	夜半	Blacknight	5	先锋	雷姆必拓	(无组织)	女	雷姆必拓
+	夜刀	Yato	2	先锋	罗德岛	行动组A4	女	东国
+	夜魔	Nightmare	5	术师	维多利亚	(无组织)	女	维多利亚
+	夜烟	Haze	4	术师	维多利亚	(无组织)	女	维多利亚
+	夜莺	Nightingale	6	医疗	(无国家)	使徒	女	卡兹戴尔
+	伊芙利特	Ifrit	6	术师	哥伦比亚	莱茵生命	女	未公开
+	伊内丝	Ines	6	先锋	(无国家)	巴别塔	女	卡兹戴尔
+	伊桑	Ethan	4	特种	罗德岛	(无组织)	男	未公开
+	医生	Doc	5	近卫	(无国家)	彩虹小队	男	未知
+	异客	Passenger	6	术师	萨尔贡	(无组织)	男	哥伦比亚
+	因陀罗	Indra	5	近卫	维多利亚	格拉斯哥帮	女	不明
+	银灰	SilverAsh	6	近卫	谢拉格	喀兰贸易	男	谢拉格
+	引星棘刺	Thorns the Lodestar	6	特种	伊比利亚	(无组织)	男	伊比利亚
+	隐德来希	Entelechia	6	近卫	罗德岛	(无组织)	女	卡兹戴尔
+	隐现	Insider	5	狙击	拉特兰	(无组织)	男	拉特兰
+	幽灵鲨	Specter	5	近卫	阿戈尔	深海猎人	女	阿戈尔
+	祐天寺若麦	Yūtenji Nyamu	5	近卫	(无国家)	Ave Mujica	女	未知
+	余	Yu	6	重装	炎	炎-岁	男	炎
+	予愿安洁莉娜	Angelina the Mellow Wish	6	特种	罗德岛	(无组织)	女	叙拉古
+	羽毛笔	La Pluma	5	近卫	玻利瓦尔	(无组织)	女	玻利瓦尔
+	郁金香	Tulip	5	先锋	罗德岛	(无组织)	女	伊比利亚
+	郁金香(卫戍协议)	Tulip	6	先锋	(无国家)	(无组织)		
+	预备干员-辅助(卫戍协议)	Reserve Operator - Supporter	4	辅助	(无国家)	(无组织)		
+	预备干员-后勤	Reserve (Logistic)	3	医疗	(无国家)	(无组织)		
+	预备干员-近卫(卫戍协议)	Reserve Operator - Guard	4	近卫	(无国家)	(无组织)		
+	预备干员-近战	Reserve (Melee)	3	先锋	(无国家)	(无组织)		
+	预备干员-狙击	Reserve (Sniper)	3	狙击	(无国家)	(无组织)		
+	预备干员-狙击(卫戍协议)	Reserve Operator - Sniper	4	狙击	(无国家)	(无组织)		
+	预备干员-术师	Reserve (Caster)	3	术师	(无国家)	(无组织)		
+	预备干员-术师(卫戍协议)	Reserve Operator - Caster	4	术师	(无国家)	(无组织)		
+	预备干员-特种(卫戍协议)	Reserve Operator - Specialist	4	特种	(无国家)	(无组织)		
+	预备干员-先锋(卫戍协议)	Reserve Operator - Vanguard	4	先锋	(无国家)	(无组织)		
+	预备干员-医疗(卫戍协议)	Reserve Operator - Medic	4	医疗	(无国家)	(无组织)		
+	预备干员-重装	Reserve (Defender)	3	重装	(无国家)	(无组织)		
+	预备干员-重装(卫戍协议)	Reserve Operator - Defender	4	重装	(无国家)	(无组织)		
+	远山	Gitano	4	术师	萨米	(无组织)	女	萨米
+	远牙	Fartooth	6	狙击	卡西米尔	红松骑士团	女	卡西米尔
+	月禾	Tsukinogi	5	辅助	东	(无组织)	女	东国
+	月见夜	Midnight	3	近卫	罗德岛	行动预备组A6	男	东国
+	岳羽由加莉	Yukari Takeba	5	辅助	(无国家)	S.E.E.S.	女	未录入
+	跃跃	Caper	4	狙击	玻利瓦尔	(无组织)	女	玻利瓦尔
+	云迹	Contrail	4	特种	哥伦比亚	(无组织)	女	哥伦比亚
+	陨星	Meteorite	5	狙击	罗德岛	(无组织)	女	卡兹戴尔
+	早露	Роса	6	狙击	乌萨斯	乌萨斯学生自治团	女	乌萨斯
+	斩业星熊	Hoshiguma the Breacher	6	重装	炎-龙门	龙门近卫局	女	东国
+	战车	Tachanka	5	近卫	(无国家)	彩虹小队	男	未知
+	折光	Diamante	5	术师	莱塔尼亚	(无组织)	男	莱塔尼亚
+	折桠	Веточки	5	重装	乌萨斯	(无组织)	女	乌萨斯
+	真理	Истина	5	辅助	乌萨斯	乌萨斯学生自治团	女	乌萨斯
+	真言	Mantra	6	术师	罗德岛	罗德岛-精英干员	女	萨尔贡
+	正义骑士号	"Justice Knight"	1	狙击	卡西米尔	红松骑士团	女	
+	止颂	Lessing	6	近卫	莱塔尼亚	(无组织)	男	莱塔尼亚
+	至简	Minimalist	5	术师	萨尔贡	(无组织)	男	杜林
+	重岳	Chongyue	6	近卫	炎	炎-岁	男	炎
+	烛煌	Blaze the Igniting Spark	6	术师	罗德岛	罗德岛-精英干员	女	炎
+	铸铁	Sideroca	5	近卫	米诺斯	(无组织)	女	米诺斯
+	浊心斯卡蒂	Skadi the Corrupting Heart	6	辅助	阿戈尔	(无组织)	女	阿戈尔
+	濯尘芙蓉	Hibiscus the Purifier	5	医疗	罗德岛	(无组织)	女	维多利亚
+	子月	Lunacub	5	狙击	叙拉古	(无组织)	女	叙拉古
+	梓兰	Orchid	3	辅助	罗德岛	行动预备组A6	女	哥伦比亚
+	左乐	Zuo Le	6	近卫	炎	(无组织)	男	炎
