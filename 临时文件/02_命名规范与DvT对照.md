@@ -116,3 +116,29 @@
 - **yml（本地化）必须 UTF-8 BOM**；无 BOM → 本地化整包失效（已踩坑）。
 - **txt（脚本）禁止 BOM**；带 BOM → 首 token（如 `RI_rhodes_IO`）解析失败（已踩坑：建筑不入 IO）。
 - GUI `.gui` 无 BOM；`metadata.json` 无 BOM。
+
+## 11. 文件名对齐 DvT（2026-09 整理）
+
+> 改名不破坏游戏：EU5 按目录读取全部 .txt，文件名不影响加载；.gui 需与 IO key 同名（RI_rhodes_IO.gui ✓）。
+
+### A. 已对齐（含主体词）
+| 目录 | 文件名 | 说明 |
+|---|---|---|
+| in_game/common/building_types | RI_building_type.txt | 内容 key RI_rhodes_building（DvT: DvT_building_type.txt）|
+| in_game/common/international_organizations | RI_rhodes_IO.txt | 内容 key RI_rhodes_IO（DvT: DvT_adventurer_guild_IO.txt）|
+| in_game/common/estate_privileges | RI_estate_privileges.txt | 阶层 key ri_estate（DvT: DvT_vision_estate_privileges.txt）|
+| main_menu/common/modifier_type_definitions | RI_estate_modifier_types.txt | 对应 ri_estate 系列 modifier type（DvT: DvT_vision_estate_modifier_types.txt）|
+
+### B. 与 DvT 同名同构（无需改）
+- character_interactions/RI_CI.txt · culture_groups/RI_culture_groups.txt · goods_demand/RI_demand.txt · on_action/RI_on_action.txt · pop_types/RI_pop_type.txt · named_colors/RI_named_colors.txt · script_values/RI_script_values.txt · static_modifiers/RI_character_modifier.txt + RI_modifier.txt · events/RI_events.txt + RI_character_events.txt · main_menu/setup/start/RI_IO.txt · gui/panels/organization/RI_rhodes_IO.gui
+- estates/RI_estate.txt（DvT 词干=阶层名；我们 ri_estate → RI_estate.txt 已含主体）· cultures/terra.txt（单文化决策）
+
+### C. 拆分文件（431 体量，DvT 角色少可单文件；命名仍 RI_ 前缀+下划线语义）
+- scripted_effects: RI_create_character.txt(通用 builder) + RI_operators.txt(431 builder) + RI_effects.txt(通用效果) ↔ DvT: DvT_create_character.txt + DvT_scripted_effects.txt
+- scripted_triggers: RI_triggers.txt + RI_exist_operators.txt(431 exist) ↔ DvT: DvT_scripted_triggers.txt
+- traits: RI_trait.txt(8职业) + RI_operator_traits.txt(431 cabinet) + RI_operator_traits_leader.txt(431 general) + RI_belong_traits.txt(19 国) ↔ DvT: DvT_trait.txt + DvT_trait_leader.txt
+- generic_actions: RI_actions.txt(5 IO 动作) ↔ DvT: DvT_adventurer_guild_action.txt + DvT_create_province_subject.txt
+
+### D. DvT 有、本 mod 无（被砍内容对应文件一并删除，正常）
+cabinet_actions · country_interactions · genes · prices · religion_groups · religions · situation · subject_types · DvT_2DFoil.py(M4 再建 RI_2DFoil.py) · main_menu/gui/shared/DvT_icons.gui
+
