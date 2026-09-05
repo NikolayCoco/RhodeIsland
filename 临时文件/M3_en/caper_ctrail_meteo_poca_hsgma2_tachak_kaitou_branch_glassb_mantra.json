@@ -1,0 +1,121 @@
+{
+ "Tachanka": {
+  "page": "Tachanka",
+  "name": "Tachanka",
+  "class": "Guard",
+  "branch": "Swordmaster",
+  "faction": "Team Rainbow",
+  "rarity": "5",
+  "position": "Melee",
+  "trait": "Normal attacks deal damage {{Color|twice|kw}}{{Note|Although not acknowledged in-game, Tachanka can attack aerial enemies despite being a melee [[Operator]], similar to [[Hookmaster Specialist]]s.}}",
+  "desc": "Tachanka, a member of [[Team Rainbow]], is ready to lay down suppressive fire.",
+  "quote": "If the machine gun still isn't enough firepower, just launch some grenades into the mix.",
+  "tags": "Nuker, DPS",
+  "talent1": "Heavy Firepower"
+ },
+ "Meteorite": {
+  "page": "Meteorite",
+  "name": "Meteorite",
+  "class": "Sniper",
+  "branch": "Artilleryman",
+  "faction": "Rhodes Island",
+  "rarity": "5",
+  "position": "Ranged",
+  "trait": "Deals {{Color|AOE Physical damage|kw}}",
+  "headhunting": "kernel",
+  "recruitment": "en",
+  "desc": "Meteorite, [[Sniper]] [[Operator]] of [[Rhodes Island]], is ready to pound enemies with her barrage.",
+  "quote": "She will fulfill her duties as long as she still has a weapon in her hands.",
+  "tags": "AoE, Debuff",
+  "talent1": "Blast Attachment Refit"
+ },
+ "Mantra": {
+  "page": "Mantra",
+  "name": "Mantra",
+  "class": "Caster",
+  "branch": "Primal",
+  "faction": "Elite Op",
+  "subfaction": "Babel, Sargon",
+  "rarity": "6",
+  "position": "Ranged",
+  "trait": "Attacks deal [[Arts damage]], and can inflict [[Elemental damage]].",
+  "headhunting": "standard",
+  "desc": "The silent [[Elite Op|elite operator]] Mantra is always \"by your side\" when you need her.",
+  "quote": "The unspoken, the eternal listener.}}",
+  "tags": "Elemental, DPS, Crowd-Control",
+  "talent1": "Quiet Zone"
+ },
+ "Diamante": {
+  "page": "Diamante",
+  "name": "Diamante",
+  "class": "Caster",
+  "branch": "Primal",
+  "faction": "Leithanien",
+  "rarity": "5",
+  "position": "Ranged",
+  "trait": "Attacks deal {{Color|Arts damage|kw}}, and can inflict {{Color|Elemental damage|kw}}",
+  "desc": "Diamante the appraiser, uninterested in most things before him.",
+  "quote": "If he likes something, he will tell you, including when he likes you.",
+  "tags": "Elemental, DPS",
+  "talent1": "Advanced Notice"
+ },
+ "Caper": {
+  "page": "Caper",
+  "name": "Caper",
+  "class": "Sniper",
+  "branch": "Loopshooter",
+  "faction": "Bolívar",
+  "rarity": "4",
+  "position": "Ranged",
+  "trait": "Can only attack while holding a {{Color|boomerang projectile|kw}} (projectile takes time to return)",
+  "desc": "[[Sniper]] operator Caper, always a bounce in her step.",
+  "quote": "She is inviting you to play her game. Accept the offer; it will not disappoint.",
+  "tags": "DPS",
+  "talent1": "Larking About"
+ },
+ "Contrail": {
+  "page": "Contrail",
+  "name": "Contrail",
+  "class": "Specialist",
+  "branch": "Skyranger",
+  "faction": "Columbia",
+  "rarity": "4",
+  "position": "Melee",
+  "trait": "After {{G|Take Off|Taking Off}}, can block 2 [[Enemy#Aerial|flying enemies]]",
+  "desc": "Flying adventurer Contrail, who dreams of soaring across the lands of [[Terra]] alongside flocks of fowlbeasts.",
+  "quote": "She keeps her head raised, no longer afraid of the storm.",
+  "tags": "Soar, Crowd-Control",
+  "talent1": "Low-Altitude Turbulence"
+ },
+ "Истина": {
+  "page": "Истина",
+  "tags": null,
+  "talent1": null
+ },
+ "Роса": {
+  "page": "Роса",
+  "tags": null,
+  "talent1": null
+ },
+ "Hoshiguma the Breacher": {
+  "page": "Hoshiguma the Breacher",
+  "name": "Hoshiguma the Breacher",
+  "class": "Defender",
+  "branch": "Arts Protector",
+  "faction": "Lungmen Guard Department",
+  "subfaction": "Higashi",
+  "rarity": "6",
+  "position": "Melee",
+  "trait": "Normal attacks deal Arts Damage while the [[skill]] is active",
+  "headhunting": "carnival",
+  "desc": "[[L.G.D.]] Special Inspection Unit Chief Hoshiguma, awaiting your most difficult missions.",
+  "quote": "When you're scared, you best throw down your weapons, turn around and run—I don't mean you, of course.",
+  "tags": "DPS, Survival",
+  "talent1": "Gouka"
+ },
+ "Веточки": {
+  "page": "Веточки",
+  "tags": null,
+  "talent1": null
+ }
+}

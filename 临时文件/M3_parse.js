@@ -65,10 +65,10 @@ function parseMain(content) {
 
 // ---------- voice parse ----------
 // balanced extraction: find {{VoiceData/word|中...| then scan braces to balanced close
-function extractFirstZhWord(block) {
-  const start = block.indexOf('{{VoiceData/word|中');
+function extractWord(block, langPrefix) {
+  const start = block.indexOf('{{VoiceData/word|' + langPrefix);
   if (start < 0) return null;
-  const afterLabel = block.indexOf('|', start + '{{VoiceData/word|中'.length);
+  const afterLabel = block.indexOf('|', start + ('{{VoiceData/word|' + langPrefix).length);
   if (afterLabel < 0) return null;
   let depth = 1, i = afterLabel + 1; // the outer {{VoiceData/word already open
   for (; i < block.length; i++) {
@@ -81,6 +81,7 @@ function extractFirstZhWord(block) {
 function parseVoice(content) {
   // VoiceTable params per index: 标题N / 台词N ({{VoiceData/word|中文|...}})
   const r = { assistant: null, report: null, leader: null }; // 任命助理 / 干员报到 / 任命队长
+  const rEn = { assistant_en: null, report_en: null, leader_en: null };
   const labels = { 1: 'assistant', 11: 'report', 18: 'leader' };
   for (const [n, key] of Object.entries(labels)) {
     const t = content.match(new RegExp('\\|标题' + n + '=([^\\n|]+)'));
@@ -90,12 +91,15 @@ function parseVoice(content) {
       const seg = content.slice(s.index);
       const end = seg.search(/\n\|/);
       const block = seg.slice(0, end < 0 ? seg.length : end);
-      const zh = extractFirstZhWord(block);
+      const zh = extractWord(block, '中'); // Chinese first, label may be damaged (含U+FFFD)
       if (zh) r[key] = zh;
+      // English official line (label 英文)
+      const en = extractWord(block, '英文');
+      if (en) rEn[key + '_en'] = en;
     }
     if (t) r[key + '_label'] = t[1].trim();
   }
-  return r;
+  return Object.assign(r, rEn);
 }
 
 const pages = walk();
@@ -112,7 +116,8 @@ for (const p of mains) {
 for (const p of voices) {
   const r = parseVoice(p.content);
   const zh = v => (v || '').replace(/\n/g, ' ');
-  lines.push(['VOICE', p.title.replace(/\/语音记录$/, ''), zh(r.assistant), zh(r.report), zh(r.leader)].join('\t'));
+  const en = v => (v || '').replace(/\n/g, ' ');
+  lines.push(['VOICE', p.title.replace(/\/语音记录$/, ''), zh(r.assistant), zh(r.report), zh(r.leader), en(r.assistant_en), en(r.report_en), en(r.leader_en)].join('\t'));
 }
 fs.writeFileSync(path.join('临时文件', 'M3_parsed.tsv'), lines.join('\n'), 'utf8');
 console.log('written 临时文件/M3_parsed.tsv lines', lines.length);
