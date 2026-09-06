@@ -51,6 +51,9 @@ RI_create_operator = {
             culture = culture:terra_culture
         }
     }
+    scope:actor.ruler = {
+        save_scope_as = target_second_character
+    }
     trigger_event_non_silently = { id = RI_character_events.1 }
     add_to_global_variable_list = {
         name = RI_operators_created_list

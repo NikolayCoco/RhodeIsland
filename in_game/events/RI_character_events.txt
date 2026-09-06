@@ -40,9 +40,6 @@ RI_character_events.1 = {
 
 	immediate = {
 		event_illustration_poptype_effect = { foreground = pop_type:ri_pop background = pop_type:ri_pop }
-		scope:root.ruler = {
-			save_scope_as = target_second_character
-		}
 	}
 
 	illustration_tags = {
