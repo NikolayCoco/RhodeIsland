@@ -1,4 +1,4 @@
-terra_savra = {
+terra_savra_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -7,7 +7,7 @@ terra_savra = {
 	}
 }
 
-terra_zalak = {
+terra_zalak_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -16,7 +16,7 @@ terra_zalak = {
 	}
 }
 
-terra_sarkaz = {
+terra_sarkaz_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -25,7 +25,7 @@ terra_sarkaz = {
 	}
 }
 
-terra_feline = {
+terra_feline_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -34,7 +34,7 @@ terra_feline = {
 	}
 }
 
-terra_lupo = {
+terra_lupo_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -43,7 +43,7 @@ terra_lupo = {
 	}
 }
 
-terra_liberi = {
+terra_liberi_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -52,7 +52,7 @@ terra_liberi = {
 	}
 }
 
-terra_archosauria = {
+terra_archosauria_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -61,7 +61,7 @@ terra_archosauria = {
 	}
 }
 
-terra_caprinae = {
+terra_caprinae_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -70,7 +70,7 @@ terra_caprinae = {
 	}
 }
 
-terra_sankta = {
+terra_sankta_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -79,7 +79,7 @@ terra_sankta = {
 	}
 }
 
-terra_vulpo = {
+terra_vulpo_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -88,7 +88,7 @@ terra_vulpo = {
 	}
 }
 
-terra_cautus = {
+terra_cautus_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -97,7 +97,7 @@ terra_cautus = {
 	}
 }
 
-terra_aegir = {
+terra_aegir_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -106,7 +106,7 @@ terra_aegir = {
 	}
 }
 
-terra_kuranta = {
+terra_kuranta_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -115,7 +115,7 @@ terra_kuranta = {
 	}
 }
 
-terra_anaty = {
+terra_anaty_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -124,7 +124,7 @@ terra_anaty = {
 	}
 }
 
-terra_fortuna = {
+terra_fortuna_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -133,7 +133,7 @@ terra_fortuna = {
 	}
 }
 
-terra_rebbah = {
+terra_rebbah_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -142,7 +142,7 @@ terra_rebbah = {
 	}
 }
 
-terra_elafia = {
+terra_elafia_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -151,7 +151,7 @@ terra_elafia = {
 	}
 }
 
-terra_perro = {
+terra_perro_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -160,7 +160,7 @@ terra_perro = {
 	}
 }
 
-terra_oni = {
+terra_oni_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -169,7 +169,7 @@ terra_oni = {
 	}
 }
 
-terra_dragon = {
+terra_dragon_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -178,7 +178,7 @@ terra_dragon = {
 	}
 }
 
-terra_dulin = {
+terra_dulin_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -187,7 +187,7 @@ terra_dulin = {
 	}
 }
 
-terra_vouivre = {
+terra_vouivre_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -196,7 +196,7 @@ terra_vouivre = {
 	}
 }
 
-terra_ursus = {
+terra_ursus_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -205,7 +205,7 @@ terra_ursus = {
 	}
 }
 
-terra_fedia = {
+terra_fedia_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -214,7 +214,7 @@ terra_fedia = {
 	}
 }
 
-terra_anasa = {
+terra_anasa_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -223,7 +223,7 @@ terra_anasa = {
 	}
 }
 
-terra_qilin = {
+terra_qilin_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -232,7 +232,7 @@ terra_qilin = {
 	}
 }
 
-terra_anura = {
+terra_anura_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -241,7 +241,7 @@ terra_anura = {
 	}
 }
 
-terra_elf = {
+terra_elf_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -250,7 +250,7 @@ terra_elf = {
 	}
 }
 
-terra_cerato = {
+terra_cerato_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -259,7 +259,7 @@ terra_cerato = {
 	}
 }
 
-terra_petram = {
+terra_petram_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -268,7 +268,7 @@ terra_petram = {
 	}
 }
 
-terra_manticore = {
+terra_manticore_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -277,7 +277,7 @@ terra_manticore = {
 	}
 }
 
-terra_draco = {
+terra_draco_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -286,7 +286,7 @@ terra_draco = {
 	}
 }
 
-terra_aslan = {
+terra_aslan_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -295,7 +295,7 @@ terra_aslan = {
 	}
 }
 
-terra_pilosa = {
+terra_pilosa_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
@@ -304,7 +304,7 @@ terra_pilosa = {
 	}
 }
 
-terra_itra = {
+terra_itra_culture = {
 	language = common_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
