@@ -14,12 +14,8 @@ import os
 MOD_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # 本文件位于 in_game\ 下
 GFXMODPATH = os.path.join(MOD_ROOT, "in_game")
 MODPREFIX = "RI"
-
-# 与 DvT(原神) 撞 code 的干员：立绘/实体键改为唯一短名，但 trait 仍绑定 RI_<原code>_01_trait
-# 防止同 playset 下与 DvT 产生重复 accessory/entity/modifier 键。
-TRAIT_OVERRIDE = {
-    "rikirara_01": "RI_kirara_01_trait",
-}
+# 立绘/实体/模板键统一加前缀，确保与 DvT(原神，键无前缀) 同 playset 时不产生任何同名 accessory/entity/modifier 键。
+KEY_PREFIX = MODPREFIX + "_"   # RI_
 
 # ---- 源立绘（不提交，见 艺术资源_干员立绘_清单.tsv）：<国家>/<code>_01.png ----
 SRC_DIR = os.path.join(MOD_ROOT, "艺术资源_干员立绘")
@@ -73,7 +69,7 @@ def convert_all(rebuild=False):
             if not fn.endswith(".png"):
                 continue
             code_01 = fn[:-4]  # <code>_01
-            out = os.path.join(PROPS_DIR, code_01 + "_diffuse.dds")
+            out = os.path.join(PROPS_DIR, KEY_PREFIX + code_01 + "_diffuse.dds")
             src = os.path.join(root, fn)
             try:
                 st = convert_one(src, out, rebuild)
@@ -131,7 +127,8 @@ def bind_all():
         except ValueError:
             num_tail = 0
         if num_tail <= 50:
-            trait = TRAIT_OVERRIDE.get(shortname, MODPREFIX + "_" + shortname + "_trait")
+            core = shortname[len(KEY_PREFIX):] if shortname.startswith(KEY_PREFIX) else shortname
+            trait = MODPREFIX + "_" + core + "_trait"
             out_gfxmodifier.write('''
 \t''' + shortname + ''' = {
 \t\tdna_modifiers = {

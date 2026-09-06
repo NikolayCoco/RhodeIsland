@@ -2,12 +2,12 @@ RI_portrait = {
 	usage = game
 	priority = 100
 
-	absin_01 = {
+	RI_absin_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = absin_01
+				template = RI_absin_01
 				value = 0.5
 			}
 		}
@@ -20,12 +20,12 @@ RI_portrait = {
 			}
 		}
 	}
-	acdrop_01 = {
+	RI_acdrop_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = acdrop_01
+				template = RI_acdrop_01
 				value = 0.5
 			}
 		}
@@ -38,12 +38,12 @@ RI_portrait = {
 			}
 		}
 	}
-	adnach_01 = {
+	RI_adnach_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = adnach_01
+				template = RI_adnach_01
 				value = 0.5
 			}
 		}
@@ -56,12 +56,12 @@ RI_portrait = {
 			}
 		}
 	}
-	aglina_01 = {
+	RI_aglina_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = aglina_01
+				template = RI_aglina_01
 				value = 0.5
 			}
 		}
@@ -74,12 +74,12 @@ RI_portrait = {
 			}
 		}
 	}
-	aglna2_01 = {
+	RI_aglna2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = aglna2_01
+				template = RI_aglna2_01
 				value = 0.5
 			}
 		}
@@ -92,12 +92,12 @@ RI_portrait = {
 			}
 		}
 	}
-	agoat2_01 = {
+	RI_agoat2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = agoat2_01
+				template = RI_agoat2_01
 				value = 0.5
 			}
 		}
@@ -110,12 +110,12 @@ RI_portrait = {
 			}
 		}
 	}
-	aigis_01 = {
+	RI_aigis_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = aigis_01
+				template = RI_aigis_01
 				value = 0.5
 			}
 		}
@@ -128,12 +128,12 @@ RI_portrait = {
 			}
 		}
 	}
-	akafyu_01 = {
+	RI_akafyu_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = akafyu_01
+				template = RI_akafyu_01
 				value = 0.5
 			}
 		}
@@ -146,12 +146,12 @@ RI_portrait = {
 			}
 		}
 	}
-	akkord_01 = {
+	RI_akkord_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = akkord_01
+				template = RI_akkord_01
 				value = 0.5
 			}
 		}
@@ -164,12 +164,12 @@ RI_portrait = {
 			}
 		}
 	}
-	alanna_01 = {
+	RI_alanna_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = alanna_01
+				template = RI_alanna_01
 				value = 0.5
 			}
 		}
@@ -182,12 +182,12 @@ RI_portrait = {
 			}
 		}
 	}
-	almond_01 = {
+	RI_almond_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = almond_01
+				template = RI_almond_01
 				value = 0.5
 			}
 		}
@@ -200,12 +200,12 @@ RI_portrait = {
 			}
 		}
 	}
-	amgoat_01 = {
+	RI_amgoat_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = amgoat_01
+				template = RI_amgoat_01
 				value = 0.5
 			}
 		}
@@ -218,12 +218,12 @@ RI_portrait = {
 			}
 		}
 	}
-	amiya2_01 = {
+	RI_amiya2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = amiya2_01
+				template = RI_amiya2_01
 				value = 0.5
 			}
 		}
@@ -236,12 +236,12 @@ RI_portrait = {
 			}
 		}
 	}
-	amiya3_01 = {
+	RI_amiya3_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = amiya3_01
+				template = RI_amiya3_01
 				value = 0.5
 			}
 		}
@@ -254,12 +254,12 @@ RI_portrait = {
 			}
 		}
 	}
-	amiya_01 = {
+	RI_amiya_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = amiya_01
+				template = RI_amiya_01
 				value = 0.5
 			}
 		}
@@ -272,12 +272,12 @@ RI_portrait = {
 			}
 		}
 	}
-	amoris_01 = {
+	RI_amoris_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = amoris_01
+				template = RI_amoris_01
 				value = 0.5
 			}
 		}
@@ -290,12 +290,12 @@ RI_portrait = {
 			}
 		}
 	}
-	angel2_01 = {
+	RI_angel2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = angel2_01
+				template = RI_angel2_01
 				value = 0.5
 			}
 		}
@@ -308,12 +308,12 @@ RI_portrait = {
 			}
 		}
 	}
-	angel_01 = {
+	RI_angel_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = angel_01
+				template = RI_angel_01
 				value = 0.5
 			}
 		}
@@ -326,12 +326,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ansel_01 = {
+	RI_ansel_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ansel_01
+				template = RI_ansel_01
 				value = 0.5
 			}
 		}
@@ -344,12 +344,12 @@ RI_portrait = {
 			}
 		}
 	}
-	aosta_01 = {
+	RI_aosta_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = aosta_01
+				template = RI_aosta_01
 				value = 0.5
 			}
 		}
@@ -362,12 +362,12 @@ RI_portrait = {
 			}
 		}
 	}
-	aphris_01 = {
+	RI_aphris_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = aphris_01
+				template = RI_aphris_01
 				value = 0.5
 			}
 		}
@@ -380,12 +380,12 @@ RI_portrait = {
 			}
 		}
 	}
-	aprl_01 = {
+	RI_aprl_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = aprl_01
+				template = RI_aprl_01
 				value = 0.5
 			}
 		}
@@ -398,12 +398,12 @@ RI_portrait = {
 			}
 		}
 	}
-	aprot_01 = {
+	RI_aprot_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = aprot_01
+				template = RI_aprot_01
 				value = 0.5
 			}
 		}
@@ -416,12 +416,12 @@ RI_portrait = {
 			}
 		}
 	}
-	archet_01 = {
+	RI_archet_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = archet_01
+				template = RI_archet_01
 				value = 0.5
 			}
 		}
@@ -434,12 +434,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ardign_01 = {
+	RI_ardign_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ardign_01
+				template = RI_ardign_01
 				value = 0.5
 			}
 		}
@@ -452,12 +452,12 @@ RI_portrait = {
 			}
 		}
 	}
-	aroma_01 = {
+	RI_aroma_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = aroma_01
+				template = RI_aroma_01
 				value = 0.5
 			}
 		}
@@ -470,12 +470,12 @@ RI_portrait = {
 			}
 		}
 	}
-	asbest_01 = {
+	RI_asbest_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = asbest_01
+				template = RI_asbest_01
 				value = 0.5
 			}
 		}
@@ -488,12 +488,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ascln_01 = {
+	RI_ascln_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ascln_01
+				template = RI_ascln_01
 				value = 0.5
 			}
 		}
@@ -506,12 +506,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ash_01 = {
+	RI_ash_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ash_01
+				template = RI_ash_01
 				value = 0.5
 			}
 		}
@@ -524,12 +524,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ashlok_01 = {
+	RI_ashlok_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ashlok_01
+				template = RI_ashlok_01
 				value = 0.5
 			}
 		}
@@ -542,12 +542,12 @@ RI_portrait = {
 			}
 		}
 	}
-	astesi_01 = {
+	RI_astesi_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = astesi_01
+				template = RI_astesi_01
 				value = 0.5
 			}
 		}
@@ -560,12 +560,12 @@ RI_portrait = {
 			}
 		}
 	}
-	aurora_01 = {
+	RI_aurora_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = aurora_01
+				template = RI_aurora_01
 				value = 0.5
 			}
 		}
@@ -578,12 +578,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ayer_01 = {
+	RI_ayer_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ayer_01
+				template = RI_ayer_01
 				value = 0.5
 			}
 		}
@@ -596,12 +596,12 @@ RI_portrait = {
 			}
 		}
 	}
-	baslin_01 = {
+	RI_baslin_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = baslin_01
+				template = RI_baslin_01
 				value = 0.5
 			}
 		}
@@ -614,12 +614,12 @@ RI_portrait = {
 			}
 		}
 	}
-	bdhkgt_01 = {
+	RI_bdhkgt_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = bdhkgt_01
+				template = RI_bdhkgt_01
 				value = 0.5
 			}
 		}
@@ -632,12 +632,12 @@ RI_portrait = {
 			}
 		}
 	}
-	beagle_01 = {
+	RI_beagle_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = beagle_01
+				template = RI_beagle_01
 				value = 0.5
 			}
 		}
@@ -650,12 +650,12 @@ RI_portrait = {
 			}
 		}
 	}
-	beewax_01 = {
+	RI_beewax_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = beewax_01
+				template = RI_beewax_01
 				value = 0.5
 			}
 		}
@@ -668,12 +668,12 @@ RI_portrait = {
 			}
 		}
 	}
-	bena_01 = {
+	RI_bena_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = bena_01
+				template = RI_bena_01
 				value = 0.5
 			}
 		}
@@ -686,12 +686,12 @@ RI_portrait = {
 			}
 		}
 	}
-	bgsnow_01 = {
+	RI_bgsnow_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = bgsnow_01
+				template = RI_bgsnow_01
 				value = 0.5
 			}
 		}
@@ -704,12 +704,12 @@ RI_portrait = {
 			}
 		}
 	}
-	bibeak_01 = {
+	RI_bibeak_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = bibeak_01
+				template = RI_bibeak_01
 				value = 0.5
 			}
 		}
@@ -722,12 +722,12 @@ RI_portrait = {
 			}
 		}
 	}
-	billro_01 = {
+	RI_billro_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = billro_01
+				template = RI_billro_01
 				value = 0.5
 			}
 		}
@@ -740,12 +740,12 @@ RI_portrait = {
 			}
 		}
 	}
-	bison_01 = {
+	RI_bison_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = bison_01
+				template = RI_bison_01
 				value = 0.5
 			}
 		}
@@ -758,12 +758,12 @@ RI_portrait = {
 			}
 		}
 	}
-	blackd_01 = {
+	RI_blackd_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = blackd_01
+				template = RI_blackd_01
 				value = 0.5
 			}
 		}
@@ -776,12 +776,12 @@ RI_portrait = {
 			}
 		}
 	}
-	blaze2_01 = {
+	RI_blaze2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = blaze2_01
+				template = RI_blaze2_01
 				value = 0.5
 			}
 		}
@@ -794,12 +794,12 @@ RI_portrait = {
 			}
 		}
 	}
-	bldsk_01 = {
+	RI_bldsk_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = bldsk_01
+				template = RI_bldsk_01
 				value = 0.5
 			}
 		}
@@ -812,12 +812,12 @@ RI_portrait = {
 			}
 		}
 	}
-	blemsh_01 = {
+	RI_blemsh_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = blemsh_01
+				template = RI_blemsh_01
 				value = 0.5
 			}
 		}
@@ -830,12 +830,12 @@ RI_portrait = {
 			}
 		}
 	}
-	blitz_01 = {
+	RI_blitz_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = blitz_01
+				template = RI_blitz_01
 				value = 0.5
 			}
 		}
@@ -848,12 +848,12 @@ RI_portrait = {
 			}
 		}
 	}
-	blkkgt_01 = {
+	RI_blkkgt_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = blkkgt_01
+				template = RI_blkkgt_01
 				value = 0.5
 			}
 		}
@@ -866,12 +866,12 @@ RI_portrait = {
 			}
 		}
 	}
-	blkngt_01 = {
+	RI_blkngt_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = blkngt_01
+				template = RI_blkngt_01
 				value = 0.5
 			}
 		}
@@ -884,12 +884,12 @@ RI_portrait = {
 			}
 		}
 	}
-	bluep_01 = {
+	RI_bluep_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = bluep_01
+				template = RI_bluep_01
 				value = 0.5
 			}
 		}
@@ -902,12 +902,12 @@ RI_portrait = {
 			}
 		}
 	}
-	bobb_01 = {
+	RI_bobb_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = bobb_01
+				template = RI_bobb_01
 				value = 0.5
 			}
 		}
@@ -920,12 +920,12 @@ RI_portrait = {
 			}
 		}
 	}
-	botany_01 = {
+	RI_botany_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = botany_01
+				template = RI_botany_01
 				value = 0.5
 			}
 		}
@@ -938,12 +938,12 @@ RI_portrait = {
 			}
 		}
 	}
-	bpipe_01 = {
+	RI_bpipe_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = bpipe_01
+				template = RI_bpipe_01
 				value = 0.5
 			}
 		}
@@ -956,12 +956,12 @@ RI_portrait = {
 			}
 		}
 	}
-	branch_01 = {
+	RI_branch_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = branch_01
+				template = RI_branch_01
 				value = 0.5
 			}
 		}
@@ -974,12 +974,12 @@ RI_portrait = {
 			}
 		}
 	}
-	breeze_01 = {
+	RI_breeze_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = breeze_01
+				template = RI_breeze_01
 				value = 0.5
 			}
 		}
@@ -992,12 +992,12 @@ RI_portrait = {
 			}
 		}
 	}
-	brigid_01 = {
+	RI_brigid_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = brigid_01
+				template = RI_brigid_01
 				value = 0.5
 			}
 		}
@@ -1010,12 +1010,12 @@ RI_portrait = {
 			}
 		}
 	}
-	broca_01 = {
+	RI_broca_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = broca_01
+				template = RI_broca_01
 				value = 0.5
 			}
 		}
@@ -1028,12 +1028,12 @@ RI_portrait = {
 			}
 		}
 	}
-	brownb_01 = {
+	RI_brownb_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = brownb_01
+				template = RI_brownb_01
 				value = 0.5
 			}
 		}
@@ -1046,12 +1046,12 @@ RI_portrait = {
 			}
 		}
 	}
-	bryota_01 = {
+	RI_bryota_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = bryota_01
+				template = RI_bryota_01
 				value = 0.5
 			}
 		}
@@ -1064,12 +1064,12 @@ RI_portrait = {
 			}
 		}
 	}
-	bstalk_01 = {
+	RI_bstalk_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = bstalk_01
+				template = RI_bstalk_01
 				value = 0.5
 			}
 		}
@@ -1082,12 +1082,12 @@ RI_portrait = {
 			}
 		}
 	}
-	bubble_01 = {
+	RI_bubble_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = bubble_01
+				template = RI_bubble_01
 				value = 0.5
 			}
 		}
@@ -1100,12 +1100,12 @@ RI_portrait = {
 			}
 		}
 	}
-	buddy_01 = {
+	RI_buddy_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = buddy_01
+				template = RI_buddy_01
 				value = 0.5
 			}
 		}
@@ -1118,12 +1118,12 @@ RI_portrait = {
 			}
 		}
 	}
-	buildr_01 = {
+	RI_buildr_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = buildr_01
+				template = RI_buildr_01
 				value = 0.5
 			}
 		}
@@ -1136,12 +1136,12 @@ RI_portrait = {
 			}
 		}
 	}
-	c12fce_01 = {
+	RI_c12fce_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = c12fce_01
+				template = RI_c12fce_01
 				value = 0.5
 			}
 		}
@@ -1154,12 +1154,12 @@ RI_portrait = {
 			}
 		}
 	}
-	cairn_01 = {
+	RI_cairn_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = cairn_01
+				template = RI_cairn_01
 				value = 0.5
 			}
 		}
@@ -1172,12 +1172,12 @@ RI_portrait = {
 			}
 		}
 	}
-	cammou_01 = {
+	RI_cammou_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = cammou_01
+				template = RI_cammou_01
 				value = 0.5
 			}
 		}
@@ -1190,12 +1190,12 @@ RI_portrait = {
 			}
 		}
 	}
-	caper_01 = {
+	RI_caper_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = caper_01
+				template = RI_caper_01
 				value = 0.5
 			}
 		}
@@ -1208,12 +1208,12 @@ RI_portrait = {
 			}
 		}
 	}
-	cast3_01 = {
+	RI_cast3_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = cast3_01
+				template = RI_cast3_01
 				value = 0.5
 			}
 		}
@@ -1226,12 +1226,12 @@ RI_portrait = {
 			}
 		}
 	}
-	catap2_01 = {
+	RI_catap2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = catap2_01
+				template = RI_catap2_01
 				value = 0.5
 			}
 		}
@@ -1244,12 +1244,12 @@ RI_portrait = {
 			}
 		}
 	}
-	catap_01 = {
+	RI_catap_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = catap_01
+				template = RI_catap_01
 				value = 0.5
 			}
 		}
@@ -1262,12 +1262,12 @@ RI_portrait = {
 			}
 		}
 	}
-	cathy_01 = {
+	RI_cathy_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = cathy_01
+				template = RI_cathy_01
 				value = 0.5
 			}
 		}
@@ -1280,12 +1280,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ccheal_01 = {
+	RI_ccheal_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ccheal_01
+				template = RI_ccheal_01
 				value = 0.5
 			}
 		}
@@ -1298,12 +1298,12 @@ RI_portrait = {
 			}
 		}
 	}
-	cello_01 = {
+	RI_cello_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = cello_01
+				template = RI_cello_01
 				value = 0.5
 			}
 		}
@@ -1316,12 +1316,12 @@ RI_portrait = {
 			}
 		}
 	}
-	cement_01 = {
+	RI_cement_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = cement_01
+				template = RI_cement_01
 				value = 0.5
 			}
 		}
@@ -1334,12 +1334,12 @@ RI_portrait = {
 			}
 		}
 	}
-	cerber_01 = {
+	RI_cerber_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = cerber_01
+				template = RI_cerber_01
 				value = 0.5
 			}
 		}
@@ -1352,12 +1352,12 @@ RI_portrait = {
 			}
 		}
 	}
-	cetsyr_01 = {
+	RI_cetsyr_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = cetsyr_01
+				template = RI_cetsyr_01
 				value = 0.5
 			}
 		}
@@ -1370,12 +1370,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ceylon_01 = {
+	RI_ceylon_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ceylon_01
+				template = RI_ceylon_01
 				value = 0.5
 			}
 		}
@@ -1388,12 +1388,12 @@ RI_portrait = {
 			}
 		}
 	}
-	cgbird_01 = {
+	RI_cgbird_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = cgbird_01
+				template = RI_cgbird_01
 				value = 0.5
 			}
 		}
@@ -1406,12 +1406,12 @@ RI_portrait = {
 			}
 		}
 	}
-	chen2_01 = {
+	RI_chen2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = chen2_01
+				template = RI_chen2_01
 				value = 0.5
 			}
 		}
@@ -1424,12 +1424,12 @@ RI_portrait = {
 			}
 		}
 	}
-	chen3_01 = {
+	RI_chen3_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = chen3_01
+				template = RI_chen3_01
 				value = 0.5
 			}
 		}
@@ -1442,12 +1442,12 @@ RI_portrait = {
 			}
 		}
 	}
-	chen_01 = {
+	RI_chen_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = chen_01
+				template = RI_chen_01
 				value = 0.5
 			}
 		}
@@ -1460,12 +1460,12 @@ RI_portrait = {
 			}
 		}
 	}
-	chiave_01 = {
+	RI_chiave_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = chiave_01
+				template = RI_chiave_01
 				value = 0.5
 			}
 		}
@@ -1478,12 +1478,12 @@ RI_portrait = {
 			}
 		}
 	}
-	chilc_01 = {
+	RI_chilc_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = chilc_01
+				template = RI_chilc_01
 				value = 0.5
 			}
 		}
@@ -1496,12 +1496,12 @@ RI_portrait = {
 			}
 		}
 	}
-	chimes_01 = {
+	RI_chimes_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = chimes_01
+				template = RI_chimes_01
 				value = 0.5
 			}
 		}
@@ -1514,12 +1514,12 @@ RI_portrait = {
 			}
 		}
 	}
-	chnut_01 = {
+	RI_chnut_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = chnut_01
+				template = RI_chnut_01
 				value = 0.5
 			}
 		}
@@ -1532,12 +1532,12 @@ RI_portrait = {
 			}
 		}
 	}
-	christ_01 = {
+	RI_christ_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = christ_01
+				template = RI_christ_01
 				value = 0.5
 			}
 		}
@@ -1550,12 +1550,12 @@ RI_portrait = {
 			}
 		}
 	}
-	chyue_01 = {
+	RI_chyue_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = chyue_01
+				template = RI_chyue_01
 				value = 0.5
 			}
 		}
@@ -1568,12 +1568,12 @@ RI_portrait = {
 			}
 		}
 	}
-	closur_01 = {
+	RI_closur_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = closur_01
+				template = RI_closur_01
 				value = 0.5
 			}
 		}
@@ -1586,12 +1586,12 @@ RI_portrait = {
 			}
 		}
 	}
-	clour_01 = {
+	RI_clour_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = clour_01
+				template = RI_clour_01
 				value = 0.5
 			}
 		}
@@ -1604,12 +1604,12 @@ RI_portrait = {
 			}
 		}
 	}
-	coldst_01 = {
+	RI_coldst_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = coldst_01
+				template = RI_coldst_01
 				value = 0.5
 			}
 		}
@@ -1622,12 +1622,12 @@ RI_portrait = {
 			}
 		}
 	}
-	confes_01 = {
+	RI_confes_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = confes_01
+				template = RI_confes_01
 				value = 0.5
 			}
 		}
@@ -1640,12 +1640,12 @@ RI_portrait = {
 			}
 		}
 	}
-	cqbw_01 = {
+	RI_cqbw_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = cqbw_01
+				template = RI_cqbw_01
 				value = 0.5
 			}
 		}
@@ -1658,12 +1658,12 @@ RI_portrait = {
 			}
 		}
 	}
-	crosly_01 = {
+	RI_crosly_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = crosly_01
+				template = RI_crosly_01
 				value = 0.5
 			}
 		}
@@ -1676,12 +1676,12 @@ RI_portrait = {
 			}
 		}
 	}
-	crow_01 = {
+	RI_crow_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = crow_01
+				template = RI_crow_01
 				value = 0.5
 			}
 		}
@@ -1694,12 +1694,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ctable_01 = {
+	RI_ctable_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ctable_01
+				template = RI_ctable_01
 				value = 0.5
 			}
 		}
@@ -1712,12 +1712,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ctrail_01 = {
+	RI_ctrail_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ctrail_01
+				template = RI_ctrail_01
 				value = 0.5
 			}
 		}
@@ -1730,12 +1730,12 @@ RI_portrait = {
 			}
 		}
 	}
-	cutter_01 = {
+	RI_cutter_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = cutter_01
+				template = RI_cutter_01
 				value = 0.5
 			}
 		}
@@ -1748,12 +1748,12 @@ RI_portrait = {
 			}
 		}
 	}
-	cuttle_01 = {
+	RI_cuttle_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = cuttle_01
+				template = RI_cuttle_01
 				value = 0.5
 			}
 		}
@@ -1766,12 +1766,12 @@ RI_portrait = {
 			}
 		}
 	}
-	dagda_01 = {
+	RI_dagda_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = dagda_01
+				template = RI_dagda_01
 				value = 0.5
 			}
 		}
@@ -1784,12 +1784,12 @@ RI_portrait = {
 			}
 		}
 	}
-	deepcl_01 = {
+	RI_deepcl_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = deepcl_01
+				template = RI_deepcl_01
 				value = 0.5
 			}
 		}
@@ -1802,12 +1802,12 @@ RI_portrait = {
 			}
 		}
 	}
-	delphn_01 = {
+	RI_delphn_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = delphn_01
+				template = RI_delphn_01
 				value = 0.5
 			}
 		}
@@ -1820,12 +1820,12 @@ RI_portrait = {
 			}
 		}
 	}
-	demetr_01 = {
+	RI_demetr_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = demetr_01
+				template = RI_demetr_01
 				value = 0.5
 			}
 		}
@@ -1838,12 +1838,12 @@ RI_portrait = {
 			}
 		}
 	}
-	demkni_01 = {
+	RI_demkni_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = demkni_01
+				template = RI_demkni_01
 				value = 0.5
 			}
 		}
@@ -1856,12 +1856,12 @@ RI_portrait = {
 			}
 		}
 	}
-	doberm_01 = {
+	RI_doberm_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = doberm_01
+				template = RI_doberm_01
 				value = 0.5
 			}
 		}
@@ -1874,12 +1874,12 @@ RI_portrait = {
 			}
 		}
 	}
-	dolris_01 = {
+	RI_dolris_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = dolris_01
+				template = RI_dolris_01
 				value = 0.5
 			}
 		}
@@ -1892,12 +1892,12 @@ RI_portrait = {
 			}
 		}
 	}
-	doroth_01 = {
+	RI_doroth_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = doroth_01
+				template = RI_doroth_01
 				value = 0.5
 			}
 		}
@@ -1910,12 +1910,12 @@ RI_portrait = {
 			}
 		}
 	}
-	durin_01 = {
+	RI_durin_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = durin_01
+				template = RI_durin_01
 				value = 0.5
 			}
 		}
@@ -1928,12 +1928,12 @@ RI_portrait = {
 			}
 		}
 	}
-	durnar_01 = {
+	RI_durnar_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = durnar_01
+				template = RI_durnar_01
 				value = 0.5
 			}
 		}
@@ -1946,12 +1946,12 @@ RI_portrait = {
 			}
 		}
 	}
-	dusk_01 = {
+	RI_dusk_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = dusk_01
+				template = RI_dusk_01
 				value = 0.5
 			}
 		}
@@ -1964,12 +1964,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ebnhlz_01 = {
+	RI_ebnhlz_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ebnhlz_01
+				template = RI_ebnhlz_01
 				value = 0.5
 			}
 		}
@@ -1982,12 +1982,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ela_01 = {
+	RI_ela_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ela_01
+				template = RI_ela_01
 				value = 0.5
 			}
 		}
@@ -2000,12 +2000,12 @@ RI_portrait = {
 			}
 		}
 	}
-	elysm_01 = {
+	RI_elysm_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = elysm_01
+				template = RI_elysm_01
 				value = 0.5
 			}
 		}
@@ -2018,12 +2018,12 @@ RI_portrait = {
 			}
 		}
 	}
-	erato_01 = {
+	RI_erato_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = erato_01
+				template = RI_erato_01
 				value = 0.5
 			}
 		}
@@ -2036,12 +2036,12 @@ RI_portrait = {
 			}
 		}
 	}
-	estell_01 = {
+	RI_estell_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = estell_01
+				template = RI_estell_01
 				value = 0.5
 			}
 		}
@@ -2054,12 +2054,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ethan_01 = {
+	RI_ethan_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ethan_01
+				template = RI_ethan_01
 				value = 0.5
 			}
 		}
@@ -2072,12 +2072,12 @@ RI_portrait = {
 			}
 		}
 	}
-	etlchi_01 = {
+	RI_etlchi_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = etlchi_01
+				template = RI_etlchi_01
 				value = 0.5
 			}
 		}
@@ -2090,12 +2090,12 @@ RI_portrait = {
 			}
 		}
 	}
-	excu2_01 = {
+	RI_excu2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = excu2_01
+				template = RI_excu2_01
 				value = 0.5
 			}
 		}
@@ -2108,12 +2108,12 @@ RI_portrait = {
 			}
 		}
 	}
-	excu_01 = {
+	RI_excu_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = excu_01
+				template = RI_excu_01
 				value = 0.5
 			}
 		}
@@ -2126,12 +2126,12 @@ RI_portrait = {
 			}
 		}
 	}
-	f12yin_01 = {
+	RI_f12yin_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = f12yin_01
+				template = RI_f12yin_01
 				value = 0.5
 			}
 		}
@@ -2144,12 +2144,12 @@ RI_portrait = {
 			}
 		}
 	}
-	falco_01 = {
+	RI_falco_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = falco_01
+				template = RI_falco_01
 				value = 0.5
 			}
 		}
@@ -2162,12 +2162,12 @@ RI_portrait = {
 			}
 		}
 	}
-	fang2_01 = {
+	RI_fang2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = fang2_01
+				template = RI_fang2_01
 				value = 0.5
 			}
 		}
@@ -2180,12 +2180,12 @@ RI_portrait = {
 			}
 		}
 	}
-	fang_01 = {
+	RI_fang_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = fang_01
+				template = RI_fang_01
 				value = 0.5
 			}
 		}
@@ -2198,12 +2198,12 @@ RI_portrait = {
 			}
 		}
 	}
-	fartth_01 = {
+	RI_fartth_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = fartth_01
+				template = RI_fartth_01
 				value = 0.5
 			}
 		}
@@ -2216,12 +2216,12 @@ RI_portrait = {
 			}
 		}
 	}
-	finlpp_01 = {
+	RI_finlpp_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = finlpp_01
+				template = RI_finlpp_01
 				value = 0.5
 			}
 		}
@@ -2234,12 +2234,12 @@ RI_portrait = {
 			}
 		}
 	}
-	firwhl_01 = {
+	RI_firwhl_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = firwhl_01
+				template = RI_firwhl_01
 				value = 0.5
 			}
 		}
@@ -2252,12 +2252,12 @@ RI_portrait = {
 			}
 		}
 	}
-	flameb_01 = {
+	RI_flameb_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = flameb_01
+				template = RI_flameb_01
 				value = 0.5
 			}
 		}
@@ -2270,12 +2270,12 @@ RI_portrait = {
 			}
 		}
 	}
-	flamtl_01 = {
+	RI_flamtl_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = flamtl_01
+				template = RI_flamtl_01
 				value = 0.5
 			}
 		}
@@ -2288,12 +2288,12 @@ RI_portrait = {
 			}
 		}
 	}
-	flint_01 = {
+	RI_flint_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = flint_01
+				template = RI_flint_01
 				value = 0.5
 			}
 		}
@@ -2306,12 +2306,12 @@ RI_portrait = {
 			}
 		}
 	}
-	flower_01 = {
+	RI_flower_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = flower_01
+				template = RI_flower_01
 				value = 0.5
 			}
 		}
@@ -2324,12 +2324,12 @@ RI_portrait = {
 			}
 		}
 	}
-	flwr2_01 = {
+	RI_flwr2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = flwr2_01
+				template = RI_flwr2_01
 				value = 0.5
 			}
 		}
@@ -2342,12 +2342,12 @@ RI_portrait = {
 			}
 		}
 	}
-	fmout_01 = {
+	RI_fmout_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = fmout_01
+				template = RI_fmout_01
 				value = 0.5
 			}
 		}
@@ -2360,12 +2360,12 @@ RI_portrait = {
 			}
 		}
 	}
-	folivo_01 = {
+	RI_folivo_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = folivo_01
+				template = RI_folivo_01
 				value = 0.5
 			}
 		}
@@ -2378,12 +2378,12 @@ RI_portrait = {
 			}
 		}
 	}
-	folnic_01 = {
+	RI_folnic_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = folnic_01
+				template = RI_folnic_01
 				value = 0.5
 			}
 		}
@@ -2396,12 +2396,12 @@ RI_portrait = {
 			}
 		}
 	}
-	forcer_01 = {
+	RI_forcer_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = forcer_01
+				template = RI_forcer_01
 				value = 0.5
 			}
 		}
@@ -2414,12 +2414,12 @@ RI_portrait = {
 			}
 		}
 	}
-	franka_01 = {
+	RI_franka_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = franka_01
+				template = RI_franka_01
 				value = 0.5
 			}
 		}
@@ -2432,12 +2432,12 @@ RI_portrait = {
 			}
 		}
 	}
-	frncat_01 = {
+	RI_frncat_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = frncat_01
+				template = RI_frncat_01
 				value = 0.5
 			}
 		}
@@ -2450,12 +2450,12 @@ RI_portrait = {
 			}
 		}
 	}
-	frostl_01 = {
+	RI_frostl_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = frostl_01
+				template = RI_frostl_01
 				value = 0.5
 			}
 		}
@@ -2468,12 +2468,12 @@ RI_portrait = {
 			}
 		}
 	}
-	frston_01 = {
+	RI_frston_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = frston_01
+				template = RI_frston_01
 				value = 0.5
 			}
 		}
@@ -2486,12 +2486,12 @@ RI_portrait = {
 			}
 		}
 	}
-	fuze_01 = {
+	RI_fuze_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = fuze_01
+				template = RI_fuze_01
 				value = 0.5
 			}
 		}
@@ -2504,12 +2504,12 @@ RI_portrait = {
 			}
 		}
 	}
-	gallus_01 = {
+	RI_gallus_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = gallus_01
+				template = RI_gallus_01
 				value = 0.5
 			}
 		}
@@ -2522,12 +2522,12 @@ RI_portrait = {
 			}
 		}
 	}
-	gdglow_01 = {
+	RI_gdglow_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = gdglow_01
+				template = RI_gdglow_01
 				value = 0.5
 			}
 		}
@@ -2540,12 +2540,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ghost2_01 = {
+	RI_ghost2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ghost2_01
+				template = RI_ghost2_01
 				value = 0.5
 			}
 		}
@@ -2558,12 +2558,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ghost_01 = {
+	RI_ghost_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ghost_01
+				template = RI_ghost_01
 				value = 0.5
 			}
 		}
@@ -2576,12 +2576,12 @@ RI_portrait = {
 			}
 		}
 	}
-	glacus_01 = {
+	RI_glacus_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = glacus_01
+				template = RI_glacus_01
 				value = 0.5
 			}
 		}
@@ -2594,12 +2594,12 @@ RI_portrait = {
 			}
 		}
 	}
-	glady_01 = {
+	RI_glady_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = glady_01
+				template = RI_glady_01
 				value = 0.5
 			}
 		}
@@ -2612,12 +2612,12 @@ RI_portrait = {
 			}
 		}
 	}
-	glassb_01 = {
+	RI_glassb_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = glassb_01
+				template = RI_glassb_01
 				value = 0.5
 			}
 		}
@@ -2630,12 +2630,12 @@ RI_portrait = {
 			}
 		}
 	}
-	glaze_01 = {
+	RI_glaze_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = glaze_01
+				template = RI_glaze_01
 				value = 0.5
 			}
 		}
@@ -2648,12 +2648,12 @@ RI_portrait = {
 			}
 		}
 	}
-	glider_01 = {
+	RI_glider_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = glider_01
+				template = RI_glider_01
 				value = 0.5
 			}
 		}
@@ -2666,12 +2666,12 @@ RI_portrait = {
 			}
 		}
 	}
-	gnosis_01 = {
+	RI_gnosis_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = gnosis_01
+				template = RI_gnosis_01
 				value = 0.5
 			}
 		}
@@ -2684,12 +2684,12 @@ RI_portrait = {
 			}
 		}
 	}
-	grabds_01 = {
+	RI_grabds_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = grabds_01
+				template = RI_grabds_01
 				value = 0.5
 			}
 		}
@@ -2702,12 +2702,12 @@ RI_portrait = {
 			}
 		}
 	}
-	graceb_01 = {
+	RI_graceb_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = graceb_01
+				template = RI_graceb_01
 				value = 0.5
 			}
 		}
@@ -2720,12 +2720,12 @@ RI_portrait = {
 			}
 		}
 	}
-	grani_01 = {
+	RI_grani_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = grani_01
+				template = RI_grani_01
 				value = 0.5
 			}
 		}
@@ -2738,12 +2738,12 @@ RI_portrait = {
 			}
 		}
 	}
-	gravel_01 = {
+	RI_gravel_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = gravel_01
+				template = RI_gravel_01
 				value = 0.5
 			}
 		}
@@ -2756,12 +2756,12 @@ RI_portrait = {
 			}
 		}
 	}
-	greyy2_01 = {
+	RI_greyy2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = greyy2_01
+				template = RI_greyy2_01
 				value = 0.5
 			}
 		}
@@ -2774,12 +2774,12 @@ RI_portrait = {
 			}
 		}
 	}
-	greyy_01 = {
+	RI_greyy_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = greyy_01
+				template = RI_greyy_01
 				value = 0.5
 			}
 		}
@@ -2792,12 +2792,12 @@ RI_portrait = {
 			}
 		}
 	}
-	gvial2_01 = {
+	RI_gvial2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = gvial2_01
+				template = RI_gvial2_01
 				value = 0.5
 			}
 		}
@@ -2810,12 +2810,12 @@ RI_portrait = {
 			}
 		}
 	}
-	gyuki_01 = {
+	RI_gyuki_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = gyuki_01
+				template = RI_gyuki_01
 				value = 0.5
 			}
 		}
@@ -2828,12 +2828,12 @@ RI_portrait = {
 			}
 		}
 	}
-	haak_01 = {
+	RI_haak_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = haak_01
+				template = RI_haak_01
 				value = 0.5
 			}
 		}
@@ -2846,12 +2846,12 @@ RI_portrait = {
 			}
 		}
 	}
-	hadiya_01 = {
+	RI_hadiya_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = hadiya_01
+				template = RI_hadiya_01
 				value = 0.5
 			}
 		}
@@ -2864,12 +2864,12 @@ RI_portrait = {
 			}
 		}
 	}
-	haini_01 = {
+	RI_haini_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = haini_01
+				template = RI_haini_01
 				value = 0.5
 			}
 		}
@@ -2882,12 +2882,12 @@ RI_portrait = {
 			}
 		}
 	}
-	halo2_01 = {
+	RI_halo2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = halo2_01
+				template = RI_halo2_01
 				value = 0.5
 			}
 		}
@@ -2900,12 +2900,12 @@ RI_portrait = {
 			}
 		}
 	}
-	halo_01 = {
+	RI_halo_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = halo_01
+				template = RI_halo_01
 				value = 0.5
 			}
 		}
@@ -2918,12 +2918,12 @@ RI_portrait = {
 			}
 		}
 	}
-	hamoni_01 = {
+	RI_hamoni_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = hamoni_01
+				template = RI_hamoni_01
 				value = 0.5
 			}
 		}
@@ -2936,12 +2936,12 @@ RI_portrait = {
 			}
 		}
 	}
-	harold_01 = {
+	RI_harold_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = harold_01
+				template = RI_harold_01
 				value = 0.5
 			}
 		}
@@ -2954,12 +2954,12 @@ RI_portrait = {
 			}
 		}
 	}
-	haruka_01 = {
+	RI_haruka_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = haruka_01
+				template = RI_haruka_01
 				value = 0.5
 			}
 		}
@@ -2972,12 +2972,12 @@ RI_portrait = {
 			}
 		}
 	}
-	hbisc2_01 = {
+	RI_hbisc2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = hbisc2_01
+				template = RI_hbisc2_01
 				value = 0.5
 			}
 		}
@@ -2990,12 +2990,12 @@ RI_portrait = {
 			}
 		}
 	}
-	headb2_01 = {
+	RI_headb2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = headb2_01
+				template = RI_headb2_01
 				value = 0.5
 			}
 		}
@@ -3008,12 +3008,12 @@ RI_portrait = {
 			}
 		}
 	}
-	headbr_01 = {
+	RI_headbr_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = headbr_01
+				template = RI_headbr_01
 				value = 0.5
 			}
 		}
@@ -3026,12 +3026,12 @@ RI_portrait = {
 			}
 		}
 	}
-	heidi_01 = {
+	RI_heidi_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = heidi_01
+				template = RI_heidi_01
 				value = 0.5
 			}
 		}
@@ -3044,12 +3044,12 @@ RI_portrait = {
 			}
 		}
 	}
-	helage_01 = {
+	RI_helage_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = helage_01
+				template = RI_helage_01
 				value = 0.5
 			}
 		}
@@ -3062,12 +3062,12 @@ RI_portrait = {
 			}
 		}
 	}
-	heyak_01 = {
+	RI_heyak_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = heyak_01
+				template = RI_heyak_01
 				value = 0.5
 			}
 		}
@@ -3080,12 +3080,12 @@ RI_portrait = {
 			}
 		}
 	}
-	hibisc_01 = {
+	RI_hibisc_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = hibisc_01
+				template = RI_hibisc_01
 				value = 0.5
 			}
 		}
@@ -3098,12 +3098,12 @@ RI_portrait = {
 			}
 		}
 	}
-	highmo_01 = {
+	RI_highmo_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = highmo_01
+				template = RI_highmo_01
 				value = 0.5
 			}
 		}
@@ -3116,12 +3116,12 @@ RI_portrait = {
 			}
 		}
 	}
-	hmau_01 = {
+	RI_hmau_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = hmau_01
+				template = RI_hmau_01
 				value = 0.5
 			}
 		}
@@ -3134,12 +3134,12 @@ RI_portrait = {
 			}
 		}
 	}
-	hodrer_01 = {
+	RI_hodrer_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = hodrer_01
+				template = RI_hodrer_01
 				value = 0.5
 			}
 		}
@@ -3152,12 +3152,12 @@ RI_portrait = {
 			}
 		}
 	}
-	horn_01 = {
+	RI_horn_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = horn_01
+				template = RI_horn_01
 				value = 0.5
 			}
 		}
@@ -3170,12 +3170,12 @@ RI_portrait = {
 			}
 		}
 	}
-	hpsts_01 = {
+	RI_hpsts_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = hpsts_01
+				template = RI_hpsts_01
 				value = 0.5
 			}
 		}
@@ -3188,12 +3188,12 @@ RI_portrait = {
 			}
 		}
 	}
-	hsgma2_01 = {
+	RI_hsgma2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = hsgma2_01
+				template = RI_hsgma2_01
 				value = 0.5
 			}
 		}
@@ -3206,12 +3206,12 @@ RI_portrait = {
 			}
 		}
 	}
-	hsguma_01 = {
+	RI_hsguma_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = hsguma_01
+				template = RI_hsguma_01
 				value = 0.5
 			}
 		}
@@ -3224,12 +3224,12 @@ RI_portrait = {
 			}
 		}
 	}
-	huang_01 = {
+	RI_huang_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = huang_01
+				template = RI_huang_01
 				value = 0.5
 			}
 		}
@@ -3242,12 +3242,12 @@ RI_portrait = {
 			}
 		}
 	}
-	humus_01 = {
+	RI_humus_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = humus_01
+				template = RI_humus_01
 				value = 0.5
 			}
 		}
@@ -3260,12 +3260,12 @@ RI_portrait = {
 			}
 		}
 	}
-	iana_01 = {
+	RI_iana_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = iana_01
+				template = RI_iana_01
 				value = 0.5
 			}
 		}
@@ -3278,12 +3278,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ifrit_01 = {
+	RI_ifrit_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ifrit_01
+				template = RI_ifrit_01
 				value = 0.5
 			}
 		}
@@ -3296,12 +3296,12 @@ RI_portrait = {
 			}
 		}
 	}
-	indigo_01 = {
+	RI_indigo_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = indigo_01
+				template = RI_indigo_01
 				value = 0.5
 			}
 		}
@@ -3314,12 +3314,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ines_01 = {
+	RI_ines_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ines_01
+				template = RI_ines_01
 				value = 0.5
 			}
 		}
@@ -3332,12 +3332,12 @@ RI_portrait = {
 			}
 		}
 	}
-	inside_01 = {
+	RI_inside_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = inside_01
+				template = RI_inside_01
 				value = 0.5
 			}
 		}
@@ -3350,12 +3350,12 @@ RI_portrait = {
 			}
 		}
 	}
-	irene_01 = {
+	RI_irene_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = irene_01
+				template = RI_irene_01
 				value = 0.5
 			}
 		}
@@ -3368,12 +3368,12 @@ RI_portrait = {
 			}
 		}
 	}
-	iris_01 = {
+	RI_iris_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = iris_01
+				template = RI_iris_01
 				value = 0.5
 			}
 		}
@@ -3386,12 +3386,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ironmn_01 = {
+	RI_ironmn_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ironmn_01
+				template = RI_ironmn_01
 				value = 0.5
 			}
 		}
@@ -3404,12 +3404,12 @@ RI_portrait = {
 			}
 		}
 	}
-	jaksel_01 = {
+	RI_jaksel_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = jaksel_01
+				template = RI_jaksel_01
 				value = 0.5
 			}
 		}
@@ -3422,12 +3422,12 @@ RI_portrait = {
 			}
 		}
 	}
-	jcinta_01 = {
+	RI_jcinta_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = jcinta_01
+				template = RI_jcinta_01
 				value = 0.5
 			}
 		}
@@ -3440,12 +3440,12 @@ RI_portrait = {
 			}
 		}
 	}
-	jesca2_01 = {
+	RI_jesca2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = jesca2_01
+				template = RI_jesca2_01
 				value = 0.5
 			}
 		}
@@ -3458,12 +3458,12 @@ RI_portrait = {
 			}
 		}
 	}
-	jesica_01 = {
+	RI_jesica_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = jesica_01
+				template = RI_jesica_01
 				value = 0.5
 			}
 		}
@@ -3476,12 +3476,12 @@ RI_portrait = {
 			}
 		}
 	}
-	jnight_01 = {
+	RI_jnight_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = jnight_01
+				template = RI_jnight_01
 				value = 0.5
 			}
 		}
@@ -3494,12 +3494,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ju_01 = {
+	RI_ju_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = ju_01
+				template = RI_ju_01
 				value = 0.5
 			}
 		}
@@ -3512,12 +3512,12 @@ RI_portrait = {
 			}
 		}
 	}
-	judge_01 = {
+	RI_judge_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = judge_01
+				template = RI_judge_01
 				value = 0.5
 			}
 		}
@@ -3530,12 +3530,12 @@ RI_portrait = {
 			}
 		}
 	}
-	kafka_01 = {
+	RI_kafka_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = kafka_01
+				template = RI_kafka_01
 				value = 0.5
 			}
 		}
@@ -3548,12 +3548,12 @@ RI_portrait = {
 			}
 		}
 	}
-	kaitou_01 = {
+	RI_kaitou_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = kaitou_01
+				template = RI_kaitou_01
 				value = 0.5
 			}
 		}
@@ -3566,12 +3566,12 @@ RI_portrait = {
 			}
 		}
 	}
-	kalts2_01 = {
+	RI_kalts2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = kalts2_01
+				template = RI_kalts2_01
 				value = 0.5
 			}
 		}
@@ -3584,12 +3584,12 @@ RI_portrait = {
 			}
 		}
 	}
-	kalts_01 = {
+	RI_kalts_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = kalts_01
+				template = RI_kalts_01
 				value = 0.5
 			}
 		}
@@ -3602,12 +3602,12 @@ RI_portrait = {
 			}
 		}
 	}
-	kazema_01 = {
+	RI_kazema_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = kazema_01
+				template = RI_kazema_01
 				value = 0.5
 			}
 		}
@@ -3620,12 +3620,12 @@ RI_portrait = {
 			}
 		}
 	}
-	kichi_01 = {
+	RI_kichi_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = kichi_01
+				template = RI_kichi_01
 				value = 0.5
 			}
 		}
@@ -3638,2028 +3638,12 @@ RI_portrait = {
 			}
 		}
 	}
-	kjera_01 = {
+	RI_kirara_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_1
-				template = kjera_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_kjera_01_trait
-			}
-		}
-	}
-	kormr_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = kormr_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_kormr_01_trait
-			}
-		}
-	}
-	kroos2_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = kroos2_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_kroos2_01_trait
-			}
-		}
-	}
-	kroos_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = kroos_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_kroos_01_trait
-			}
-		}
-	}
-	laios_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = laios_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_laios_01_trait
-			}
-		}
-	}
-	lasher_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = lasher_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_lasher_01_trait
-			}
-		}
-	}
-	lava2_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = lava2_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_lava2_01_trait
-			}
-		}
-	}
-	lava_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = lava_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_lava_01_trait
-			}
-		}
-	}
-	leizi2_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = leizi2_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_leizi2_01_trait
-			}
-		}
-	}
-	leizi_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = leizi_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_leizi_01_trait
-			}
-		}
-	}
-	lemuen_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = lemuen_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_lemuen_01_trait
-			}
-		}
-	}
-	lessng_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = lessng_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_lessng_01_trait
-			}
-		}
-	}
-	leto_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = leto_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_leto_01_trait
-			}
-		}
-	}
-	liesel_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = liesel_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_liesel_01_trait
-			}
-		}
-	}
-	lin_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = lin_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_lin_01_trait
-			}
-		}
-	}
-	ling_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = ling_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_ling_01_trait
-			}
-		}
-	}
-	lionhd_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = lionhd_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_lionhd_01_trait
-			}
-		}
-	}
-	lisa_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = lisa_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_lisa_01_trait
-			}
-		}
-	}
-	liskam_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = liskam_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_liskam_01_trait
-			}
-		}
-	}
-	lmlee_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = lmlee_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_lmlee_01_trait
-			}
-		}
-	}
-	logos_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = logos_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_logos_01_trait
-			}
-		}
-	}
-	lolxh_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = lolxh_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_lolxh_01_trait
-			}
-		}
-	}
-	lumen_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = lumen_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_lumen_01_trait
-			}
-		}
-	}
-	lunacu_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = lunacu_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_lunacu_01_trait
-			}
-		}
-	}
-	luton_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = luton_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_luton_01_trait
-			}
-		}
-	}
-	makiri_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = makiri_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_makiri_01_trait
-			}
-		}
-	}
-	makoto_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = makoto_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_makoto_01_trait
-			}
-		}
-	}
-	malist_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = malist_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_malist_01_trait
-			}
-		}
-	}
-	mantic_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = mantic_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_mantic_01_trait
-			}
-		}
-	}
-	mantra_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = mantra_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_mantra_01_trait
-			}
-		}
-	}
-	marcil_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = marcil_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_marcil_01_trait
-			}
-		}
-	}
-	mberry_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = mberry_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_mberry_01_trait
-			}
-		}
-	}
-	mcnist_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = mcnist_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_mcnist_01_trait
-			}
-		}
-	}
-	medic2_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = medic2_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_medic2_01_trait
-			}
-		}
-	}
-	melan_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = melan_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_melan_01_trait
-			}
-		}
-	}
-	melnte_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = melnte_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_melnte_01_trait
-			}
-		}
-	}
-	meteo_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = meteo_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_meteo_01_trait
-			}
-		}
-	}
-	mgllan_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = mgllan_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_mgllan_01_trait
-			}
-		}
-	}
-	midn_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = midn_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_midn_01_trait
-			}
-		}
-	}
-	milu_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = milu_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_milu_01_trait
-			}
-		}
-	}
-	mint_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = mint_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_mint_01_trait
-			}
-		}
-	}
-	mitm_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = mitm_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_mitm_01_trait
-			}
-		}
-	}
-	mizuki_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = mizuki_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_mizuki_01_trait
-			}
-		}
-	}
-	mlynar_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = mlynar_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_mlynar_01_trait
-			}
-		}
-	}
-	mlyss_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = mlyss_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_mlyss_01_trait
-			}
-		}
-	}
-	mm_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = mm_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_mm_01_trait
-			}
-		}
-	}
-	moeshd_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = moeshd_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_moeshd_01_trait
-			}
-		}
-	}
-	monstr_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = monstr_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_monstr_01_trait
-			}
-		}
-	}
-	morgan_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = morgan_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_morgan_01_trait
-			}
-		}
-	}
-	mortis_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = mortis_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_mortis_01_trait
-			}
-		}
-	}
-	mostma_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = mostma_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_mostma_01_trait
-			}
-		}
-	}
-	mudrok_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = mudrok_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_mudrok_01_trait
-			}
-		}
-	}
-	myrrh_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = myrrh_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_myrrh_01_trait
-			}
-		}
-	}
-	myrtle_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = myrtle_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_myrtle_01_trait
-			}
-		}
-	}
-	narant_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = narant_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_narant_01_trait
-			}
-		}
-	}
-	nasti_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = nasti_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_nasti_01_trait
-			}
-		}
-	}
-	nblade_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = nblade_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_nblade_01_trait
-			}
-		}
-	}
-	ncdeer_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = ncdeer_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_ncdeer_01_trait
-			}
-		}
-	}
-	nearl2_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = nearl2_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_nearl2_01_trait
-			}
-		}
-	}
-	nearl_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = nearl_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_nearl_01_trait
-			}
-		}
-	}
-	necras_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = necras_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_necras_01_trait
-			}
-		}
-	}
-	nian_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = nian_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_nian_01_trait
-			}
-		}
-	}
-	nightm_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = nightm_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_nightm_01_trait
-			}
-		}
-	}
-	nights_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = nights_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_nights_01_trait
-			}
-		}
-	}
-	noirc2_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = noirc2_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_noirc2_01_trait
-			}
-		}
-	}
-	noirc_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = noirc_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_noirc_01_trait
-			}
-		}
-	}
-	nothin_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = nothin_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_nothin_01_trait
-			}
-		}
-	}
-	nowell_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = nowell_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_nowell_01_trait
-			}
-		}
-	}
-	nymph_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = nymph_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_nymph_01_trait
-			}
-		}
-	}
-	oblvns_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = oblvns_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_oblvns_01_trait
-			}
-		}
-	}
-	odda_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = odda_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_odda_01_trait
-			}
-		}
-	}
-	orchd2_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = orchd2_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_orchd2_01_trait
-			}
-		}
-	}
-	orchid_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = orchid_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_orchid_01_trait
-			}
-		}
-	}
-	otter_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = otter_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_otter_01_trait
-			}
-		}
-	}
-	palico_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = palico_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_palico_01_trait
-			}
-		}
-	}
-	pallas_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = pallas_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_pallas_01_trait
-			}
-		}
-	}
-	panda_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = panda_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_panda_01_trait
-			}
-		}
-	}
-	papyrs_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = papyrs_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_papyrs_01_trait
-			}
-		}
-	}
-	pasngr_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = pasngr_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_pasngr_01_trait
-			}
-		}
-	}
-	peacok_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = peacok_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_peacok_01_trait
-			}
-		}
-	}
-	pedro_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = pedro_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_pedro_01_trait
-			}
-		}
-	}
-	pepe_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = pepe_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_pepe_01_trait
-			}
-		}
-	}
-	peper_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = peper_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_peper_01_trait
-			}
-		}
-	}
-	phatm2_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = phatm2_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_phatm2_01_trait
-			}
-		}
-	}
-	phatom_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = phatom_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_phatom_01_trait
-			}
-		}
-	}
-	phenxi_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = phenxi_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_phenxi_01_trait
-			}
-		}
-	}
-	philae_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = philae_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_philae_01_trait
-			}
-		}
-	}
-	phonor_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = phonor_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_phonor_01_trait
-			}
-		}
-	}
-	pianst_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = pianst_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_pianst_01_trait
-			}
-		}
-	}
-	pinecn_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = pinecn_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_pinecn_01_trait
-			}
-		}
-	}
-	platnm_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = platnm_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_platnm_01_trait
-			}
-		}
-	}
-	plosis_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = plosis_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_plosis_01_trait
-			}
-		}
-	}
-	poca_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = poca_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_poca_01_trait
-			}
-		}
-	}
-	podego_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = podego_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_podego_01_trait
-			}
-		}
-	}
-	popka_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = popka_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_popka_01_trait
-			}
-		}
-	}
-	prove_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = prove_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_prove_01_trait
-			}
-		}
-	}
-	provs_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = provs_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_provs_01_trait
-			}
-		}
-	}
-	pudd_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = pudd_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_pudd_01_trait
-			}
-		}
-	}
-	puzzle_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = puzzle_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_puzzle_01_trait
-			}
-		}
-	}
-	qanik_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = qanik_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_qanik_01_trait
-			}
-		}
-	}
-	qiubai_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = qiubai_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_qiubai_01_trait
-			}
-		}
-	}
-	quartz_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = quartz_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_quartz_01_trait
-			}
-		}
-	}
-	quercu_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = quercu_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_quercu_01_trait
-			}
-		}
-	}
-	radian_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = radian_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_radian_01_trait
-			}
-		}
-	}
-	rang_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = rang_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_rang_01_trait
-			}
-		}
-	}
-	ray_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = ray_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_ray_01_trait
-			}
-		}
-	}
-	rdoc_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = rdoc_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_rdoc_01_trait
-			}
-		}
-	}
-	reckpr_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = reckpr_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_reckpr_01_trait
-			}
-		}
-	}
-	red_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = red_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_red_01_trait
-			}
-		}
-	}
-	reed2_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = reed2_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_reed2_01_trait
-			}
-		}
-	}
-	rfalcn_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = rfalcn_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_rfalcn_01_trait
-			}
-		}
-	}
-	rfrost_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = rfrost_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_rfrost_01_trait
-			}
-		}
-	}
-	rikirara_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_2
-				template = rikirara_01
+				template = RI_kirara_01
 				value = 0.5
 			}
 		}
@@ -5672,12 +3656,2028 @@ RI_portrait = {
 			}
 		}
 	}
-	rmixer_01 = {
+	RI_kjera_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_kjera_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_kjera_01_trait
+			}
+		}
+	}
+	RI_kormr_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_kormr_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_kormr_01_trait
+			}
+		}
+	}
+	RI_kroos2_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_kroos2_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_kroos2_01_trait
+			}
+		}
+	}
+	RI_kroos_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_kroos_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_kroos_01_trait
+			}
+		}
+	}
+	RI_laios_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_laios_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_laios_01_trait
+			}
+		}
+	}
+	RI_lasher_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_lasher_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_lasher_01_trait
+			}
+		}
+	}
+	RI_lava2_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_lava2_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_lava2_01_trait
+			}
+		}
+	}
+	RI_lava_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_lava_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_lava_01_trait
+			}
+		}
+	}
+	RI_leizi2_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_leizi2_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_leizi2_01_trait
+			}
+		}
+	}
+	RI_leizi_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_leizi_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_leizi_01_trait
+			}
+		}
+	}
+	RI_lemuen_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_lemuen_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_lemuen_01_trait
+			}
+		}
+	}
+	RI_lessng_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_lessng_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_lessng_01_trait
+			}
+		}
+	}
+	RI_leto_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_leto_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_leto_01_trait
+			}
+		}
+	}
+	RI_liesel_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_liesel_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_liesel_01_trait
+			}
+		}
+	}
+	RI_lin_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_lin_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_lin_01_trait
+			}
+		}
+	}
+	RI_ling_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_ling_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_ling_01_trait
+			}
+		}
+	}
+	RI_lionhd_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_lionhd_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_lionhd_01_trait
+			}
+		}
+	}
+	RI_lisa_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_lisa_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_lisa_01_trait
+			}
+		}
+	}
+	RI_liskam_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_liskam_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_liskam_01_trait
+			}
+		}
+	}
+	RI_lmlee_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_lmlee_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_lmlee_01_trait
+			}
+		}
+	}
+	RI_logos_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_logos_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_logos_01_trait
+			}
+		}
+	}
+	RI_lolxh_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_lolxh_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_lolxh_01_trait
+			}
+		}
+	}
+	RI_lumen_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_lumen_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_lumen_01_trait
+			}
+		}
+	}
+	RI_lunacu_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_lunacu_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_lunacu_01_trait
+			}
+		}
+	}
+	RI_luton_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_luton_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_luton_01_trait
+			}
+		}
+	}
+	RI_makiri_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_makiri_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_makiri_01_trait
+			}
+		}
+	}
+	RI_makoto_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_makoto_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_makoto_01_trait
+			}
+		}
+	}
+	RI_malist_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_malist_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_malist_01_trait
+			}
+		}
+	}
+	RI_mantic_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_mantic_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_mantic_01_trait
+			}
+		}
+	}
+	RI_mantra_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_mantra_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_mantra_01_trait
+			}
+		}
+	}
+	RI_marcil_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_marcil_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_marcil_01_trait
+			}
+		}
+	}
+	RI_mberry_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_mberry_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_mberry_01_trait
+			}
+		}
+	}
+	RI_mcnist_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_mcnist_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_mcnist_01_trait
+			}
+		}
+	}
+	RI_medic2_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_medic2_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_medic2_01_trait
+			}
+		}
+	}
+	RI_melan_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_melan_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_melan_01_trait
+			}
+		}
+	}
+	RI_melnte_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_melnte_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_melnte_01_trait
+			}
+		}
+	}
+	RI_meteo_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_meteo_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_meteo_01_trait
+			}
+		}
+	}
+	RI_mgllan_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_mgllan_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_mgllan_01_trait
+			}
+		}
+	}
+	RI_midn_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_midn_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_midn_01_trait
+			}
+		}
+	}
+	RI_milu_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_milu_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_milu_01_trait
+			}
+		}
+	}
+	RI_mint_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_mint_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_mint_01_trait
+			}
+		}
+	}
+	RI_mitm_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_mitm_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_mitm_01_trait
+			}
+		}
+	}
+	RI_mizuki_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_mizuki_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_mizuki_01_trait
+			}
+		}
+	}
+	RI_mlynar_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_mlynar_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_mlynar_01_trait
+			}
+		}
+	}
+	RI_mlyss_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_mlyss_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_mlyss_01_trait
+			}
+		}
+	}
+	RI_mm_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_mm_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_mm_01_trait
+			}
+		}
+	}
+	RI_moeshd_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_moeshd_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_moeshd_01_trait
+			}
+		}
+	}
+	RI_monstr_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_monstr_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_monstr_01_trait
+			}
+		}
+	}
+	RI_morgan_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_morgan_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_morgan_01_trait
+			}
+		}
+	}
+	RI_mortis_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_mortis_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_mortis_01_trait
+			}
+		}
+	}
+	RI_mostma_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_mostma_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_mostma_01_trait
+			}
+		}
+	}
+	RI_mudrok_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_1
+				template = RI_mudrok_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_mudrok_01_trait
+			}
+		}
+	}
+	RI_myrrh_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = rmixer_01
+				template = RI_myrrh_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_myrrh_01_trait
+			}
+		}
+	}
+	RI_myrtle_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_myrtle_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_myrtle_01_trait
+			}
+		}
+	}
+	RI_narant_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_narant_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_narant_01_trait
+			}
+		}
+	}
+	RI_nasti_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_nasti_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_nasti_01_trait
+			}
+		}
+	}
+	RI_nblade_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_nblade_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_nblade_01_trait
+			}
+		}
+	}
+	RI_ncdeer_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_ncdeer_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_ncdeer_01_trait
+			}
+		}
+	}
+	RI_nearl2_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_nearl2_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_nearl2_01_trait
+			}
+		}
+	}
+	RI_nearl_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_nearl_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_nearl_01_trait
+			}
+		}
+	}
+	RI_necras_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_necras_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_necras_01_trait
+			}
+		}
+	}
+	RI_nian_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_nian_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_nian_01_trait
+			}
+		}
+	}
+	RI_nightm_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_nightm_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_nightm_01_trait
+			}
+		}
+	}
+	RI_nights_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_nights_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_nights_01_trait
+			}
+		}
+	}
+	RI_noirc2_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_noirc2_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_noirc2_01_trait
+			}
+		}
+	}
+	RI_noirc_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_noirc_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_noirc_01_trait
+			}
+		}
+	}
+	RI_nothin_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_nothin_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_nothin_01_trait
+			}
+		}
+	}
+	RI_nowell_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_nowell_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_nowell_01_trait
+			}
+		}
+	}
+	RI_nymph_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_nymph_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_nymph_01_trait
+			}
+		}
+	}
+	RI_oblvns_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_oblvns_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_oblvns_01_trait
+			}
+		}
+	}
+	RI_odda_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_odda_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_odda_01_trait
+			}
+		}
+	}
+	RI_orchd2_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_orchd2_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_orchd2_01_trait
+			}
+		}
+	}
+	RI_orchid_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_orchid_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_orchid_01_trait
+			}
+		}
+	}
+	RI_otter_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_otter_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_otter_01_trait
+			}
+		}
+	}
+	RI_palico_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_palico_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_palico_01_trait
+			}
+		}
+	}
+	RI_pallas_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_pallas_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_pallas_01_trait
+			}
+		}
+	}
+	RI_panda_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_panda_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_panda_01_trait
+			}
+		}
+	}
+	RI_papyrs_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_papyrs_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_papyrs_01_trait
+			}
+		}
+	}
+	RI_pasngr_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_pasngr_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_pasngr_01_trait
+			}
+		}
+	}
+	RI_peacok_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_peacok_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_peacok_01_trait
+			}
+		}
+	}
+	RI_pedro_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_pedro_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_pedro_01_trait
+			}
+		}
+	}
+	RI_pepe_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_pepe_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_pepe_01_trait
+			}
+		}
+	}
+	RI_peper_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_peper_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_peper_01_trait
+			}
+		}
+	}
+	RI_phatm2_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_phatm2_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_phatm2_01_trait
+			}
+		}
+	}
+	RI_phatom_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_phatom_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_phatom_01_trait
+			}
+		}
+	}
+	RI_phenxi_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_phenxi_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_phenxi_01_trait
+			}
+		}
+	}
+	RI_philae_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_philae_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_philae_01_trait
+			}
+		}
+	}
+	RI_phonor_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_phonor_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_phonor_01_trait
+			}
+		}
+	}
+	RI_pianst_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_pianst_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_pianst_01_trait
+			}
+		}
+	}
+	RI_pinecn_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_pinecn_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_pinecn_01_trait
+			}
+		}
+	}
+	RI_platnm_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_platnm_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_platnm_01_trait
+			}
+		}
+	}
+	RI_plosis_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_plosis_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_plosis_01_trait
+			}
+		}
+	}
+	RI_poca_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_poca_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_poca_01_trait
+			}
+		}
+	}
+	RI_podego_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_podego_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_podego_01_trait
+			}
+		}
+	}
+	RI_popka_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_popka_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_popka_01_trait
+			}
+		}
+	}
+	RI_prove_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_prove_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_prove_01_trait
+			}
+		}
+	}
+	RI_provs_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_provs_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_provs_01_trait
+			}
+		}
+	}
+	RI_pudd_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_pudd_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_pudd_01_trait
+			}
+		}
+	}
+	RI_puzzle_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_puzzle_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_puzzle_01_trait
+			}
+		}
+	}
+	RI_qanik_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_qanik_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_qanik_01_trait
+			}
+		}
+	}
+	RI_qiubai_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_qiubai_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_qiubai_01_trait
+			}
+		}
+	}
+	RI_quartz_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_quartz_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_quartz_01_trait
+			}
+		}
+	}
+	RI_quercu_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_quercu_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_quercu_01_trait
+			}
+		}
+	}
+	RI_radian_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_radian_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_radian_01_trait
+			}
+		}
+	}
+	RI_rang_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_rang_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_rang_01_trait
+			}
+		}
+	}
+	RI_ray_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_ray_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_ray_01_trait
+			}
+		}
+	}
+	RI_rdoc_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_rdoc_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_rdoc_01_trait
+			}
+		}
+	}
+	RI_reckpr_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_reckpr_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_reckpr_01_trait
+			}
+		}
+	}
+	RI_red_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_red_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_red_01_trait
+			}
+		}
+	}
+	RI_reed2_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_reed2_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_reed2_01_trait
+			}
+		}
+	}
+	RI_rfalcn_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_rfalcn_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_rfalcn_01_trait
+			}
+		}
+	}
+	RI_rfrost_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_rfrost_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_rfrost_01_trait
+			}
+		}
+	}
+	RI_rmixer_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = RI_rmixer_01
 				value = 0.5
 			}
 		}
@@ -5690,12 +5690,12 @@ RI_portrait = {
 			}
 		}
 	}
-	robin_01 = {
+	RI_robin_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = robin_01
+				template = RI_robin_01
 				value = 0.5
 			}
 		}
@@ -5708,12 +5708,12 @@ RI_portrait = {
 			}
 		}
 	}
-	robrta_01 = {
+	RI_robrta_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = robrta_01
+				template = RI_robrta_01
 				value = 0.5
 			}
 		}
@@ -5726,12 +5726,12 @@ RI_portrait = {
 			}
 		}
 	}
-	rockr_01 = {
+	RI_rockr_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = rockr_01
+				template = RI_rockr_01
 				value = 0.5
 			}
 		}
@@ -5744,12 +5744,12 @@ RI_portrait = {
 			}
 		}
 	}
-	rope_01 = {
+	RI_rope_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = rope_01
+				template = RI_rope_01
 				value = 0.5
 			}
 		}
@@ -5762,12 +5762,12 @@ RI_portrait = {
 			}
 		}
 	}
-	rosesa_01 = {
+	RI_rosesa_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = rosesa_01
+				template = RI_rosesa_01
 				value = 0.5
 			}
 		}
@@ -5780,12 +5780,12 @@ RI_portrait = {
 			}
 		}
 	}
-	rosmon_01 = {
+	RI_rosmon_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = rosmon_01
+				template = RI_rosmon_01
 				value = 0.5
 			}
 		}
@@ -5798,12 +5798,12 @@ RI_portrait = {
 			}
 		}
 	}
-	saga_01 = {
+	RI_saga_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = saga_01
+				template = RI_saga_01
 				value = 0.5
 			}
 		}
@@ -5816,12 +5816,12 @@ RI_portrait = {
 			}
 		}
 	}
-	savage_01 = {
+	RI_savage_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = savage_01
+				template = RI_savage_01
 				value = 0.5
 			}
 		}
@@ -5834,12 +5834,12 @@ RI_portrait = {
 			}
 		}
 	}
-	sbell2_01 = {
+	RI_sbell2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = sbell2_01
+				template = RI_sbell2_01
 				value = 0.5
 			}
 		}
@@ -5852,12 +5852,12 @@ RI_portrait = {
 			}
 		}
 	}
-	scave_01 = {
+	RI_scave_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = scave_01
+				template = RI_scave_01
 				value = 0.5
 			}
 		}
@@ -5870,12 +5870,12 @@ RI_portrait = {
 			}
 		}
 	}
-	sddrag_01 = {
+	RI_sddrag_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = sddrag_01
+				template = RI_sddrag_01
 				value = 0.5
 			}
 		}
@@ -5888,12 +5888,12 @@ RI_portrait = {
 			}
 		}
 	}
-	sensi_01 = {
+	RI_sensi_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = sensi_01
+				template = RI_sensi_01
 				value = 0.5
 			}
 		}
@@ -5906,12 +5906,12 @@ RI_portrait = {
 			}
 		}
 	}
-	serum_01 = {
+	RI_serum_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = serum_01
+				template = RI_serum_01
 				value = 0.5
 			}
 		}
@@ -5924,12 +5924,12 @@ RI_portrait = {
 			}
 		}
 	}
-	sesa_01 = {
+	RI_sesa_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = sesa_01
+				template = RI_sesa_01
 				value = 0.5
 			}
 		}
@@ -5942,12 +5942,12 @@ RI_portrait = {
 			}
 		}
 	}
-	shining_01 = {
+	RI_shining_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = shining_01
+				template = RI_shining_01
 				value = 0.5
 			}
 		}
@@ -5960,12 +5960,12 @@ RI_portrait = {
 			}
 		}
 	}
-	shotst_01 = {
+	RI_shotst_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = shotst_01
+				template = RI_shotst_01
 				value = 0.5
 			}
 		}
@@ -5978,12 +5978,12 @@ RI_portrait = {
 			}
 		}
 	}
-	shu_01 = {
+	RI_shu_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = shu_01
+				template = RI_shu_01
 				value = 0.5
 			}
 		}
@@ -5996,12 +5996,12 @@ RI_portrait = {
 			}
 		}
 	}
-	shwaz_01 = {
+	RI_shwaz_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = shwaz_01
+				template = RI_shwaz_01
 				value = 0.5
 			}
 		}
@@ -6014,12 +6014,12 @@ RI_portrait = {
 			}
 		}
 	}
-	sidero_01 = {
+	RI_sidero_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = sidero_01
+				template = RI_sidero_01
 				value = 0.5
 			}
 		}
@@ -6032,12 +6032,12 @@ RI_portrait = {
 			}
 		}
 	}
-	siege2_01 = {
+	RI_siege2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = siege2_01
+				template = RI_siege2_01
 				value = 0.5
 			}
 		}
@@ -6050,12 +6050,12 @@ RI_portrait = {
 			}
 		}
 	}
-	siege_01 = {
+	RI_siege_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = siege_01
+				template = RI_siege_01
 				value = 0.5
 			}
 		}
@@ -6068,12 +6068,12 @@ RI_portrait = {
 			}
 		}
 	}
-	silent_01 = {
+	RI_silent_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = silent_01
+				template = RI_silent_01
 				value = 0.5
 			}
 		}
@@ -6086,12 +6086,12 @@ RI_portrait = {
 			}
 		}
 	}
-	skadi2_01 = {
+	RI_skadi2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = skadi2_01
+				template = RI_skadi2_01
 				value = 0.5
 			}
 		}
@@ -6104,12 +6104,12 @@ RI_portrait = {
 			}
 		}
 	}
-	skadi_01 = {
+	RI_skadi_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = skadi_01
+				template = RI_skadi_01
 				value = 0.5
 			}
 		}
@@ -6122,12 +6122,12 @@ RI_portrait = {
 			}
 		}
 	}
-	skfire_01 = {
+	RI_skfire_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = skfire_01
+				template = RI_skfire_01
 				value = 0.5
 			}
 		}
@@ -6140,12 +6140,12 @@ RI_portrait = {
 			}
 		}
 	}
-	skgoat_01 = {
+	RI_skgoat_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = skgoat_01
+				template = RI_skgoat_01
 				value = 0.5
 			}
 		}
@@ -6158,12 +6158,12 @@ RI_portrait = {
 			}
 		}
 	}
-	skybx_01 = {
+	RI_skybx_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = skybx_01
+				template = RI_skybx_01
 				value = 0.5
 			}
 		}
@@ -6176,12 +6176,12 @@ RI_portrait = {
 			}
 		}
 	}
-	slbell_01 = {
+	RI_slbell_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = slbell_01
+				template = RI_slbell_01
 				value = 0.5
 			}
 		}
@@ -6194,12 +6194,12 @@ RI_portrait = {
 			}
 		}
 	}
-	slchan_01 = {
+	RI_slchan_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = slchan_01
+				template = RI_slchan_01
 				value = 0.5
 			}
 		}
@@ -6212,12 +6212,12 @@ RI_portrait = {
 			}
 		}
 	}
-	sleach_01 = {
+	RI_sleach_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = sleach_01
+				template = RI_sleach_01
 				value = 0.5
 			}
 		}
@@ -6230,12 +6230,12 @@ RI_portrait = {
 			}
 		}
 	}
-	slent2_01 = {
+	RI_slent2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = slent2_01
+				template = RI_slent2_01
 				value = 0.5
 			}
 		}
@@ -6248,12 +6248,12 @@ RI_portrait = {
 			}
 		}
 	}
-	snakek_01 = {
+	RI_snakek_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = snakek_01
+				template = RI_snakek_01
 				value = 0.5
 			}
 		}
@@ -6266,12 +6266,12 @@ RI_portrait = {
 			}
 		}
 	}
-	snhunt_01 = {
+	RI_snhunt_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = snhunt_01
+				template = RI_snhunt_01
 				value = 0.5
 			}
 		}
@@ -6284,12 +6284,12 @@ RI_portrait = {
 			}
 		}
 	}
-	snsant_01 = {
+	RI_snsant_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = snsant_01
+				template = RI_snsant_01
 				value = 0.5
 			}
 		}
@@ -6302,12 +6302,12 @@ RI_portrait = {
 			}
 		}
 	}
-	sntlla_01 = {
+	RI_sntlla_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = sntlla_01
+				template = RI_sntlla_01
 				value = 0.5
 			}
 		}
@@ -6320,12 +6320,12 @@ RI_portrait = {
 			}
 		}
 	}
-	sophia_01 = {
+	RI_sophia_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = sophia_01
+				template = RI_sophia_01
 				value = 0.5
 			}
 		}
@@ -6338,12 +6338,12 @@ RI_portrait = {
 			}
 		}
 	}
-	sora_01 = {
+	RI_sora_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = sora_01
+				template = RI_sora_01
 				value = 0.5
 			}
 		}
@@ -6356,12 +6356,12 @@ RI_portrait = {
 			}
 		}
 	}
-	spikes_01 = {
+	RI_spikes_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = spikes_01
+				template = RI_spikes_01
 				value = 0.5
 			}
 		}
@@ -6374,12 +6374,12 @@ RI_portrait = {
 			}
 		}
 	}
-	spot_01 = {
+	RI_spot_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = spot_01
+				template = RI_spot_01
 				value = 0.5
 			}
 		}
@@ -6392,12 +6392,12 @@ RI_portrait = {
 			}
 		}
 	}
-	spuria_01 = {
+	RI_spuria_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = spuria_01
+				template = RI_spuria_01
 				value = 0.5
 			}
 		}
@@ -6410,12 +6410,12 @@ RI_portrait = {
 			}
 		}
 	}
-	sqrrel_01 = {
+	RI_sqrrel_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = sqrrel_01
+				template = RI_sqrrel_01
 				value = 0.5
 			}
 		}
@@ -6428,12 +6428,12 @@ RI_portrait = {
 			}
 		}
 	}
-	strong_01 = {
+	RI_strong_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = strong_01
+				template = RI_strong_01
 				value = 0.5
 			}
 		}
@@ -6446,12 +6446,12 @@ RI_portrait = {
 			}
 		}
 	}
-	stward_01 = {
+	RI_stward_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = stward_01
+				template = RI_stward_01
 				value = 0.5
 			}
 		}
@@ -6464,12 +6464,12 @@ RI_portrait = {
 			}
 		}
 	}
-	sunbr_01 = {
+	RI_sunbr_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = sunbr_01
+				template = RI_sunbr_01
 				value = 0.5
 			}
 		}
@@ -6482,12 +6482,12 @@ RI_portrait = {
 			}
 		}
 	}
-	surfer_01 = {
+	RI_surfer_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = surfer_01
+				template = RI_surfer_01
 				value = 0.5
 			}
 		}
@@ -6500,12 +6500,12 @@ RI_portrait = {
 			}
 		}
 	}
-	surtr_01 = {
+	RI_surtr_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = surtr_01
+				template = RI_surtr_01
 				value = 0.5
 			}
 		}
@@ -6518,12 +6518,12 @@ RI_portrait = {
 			}
 		}
 	}
-	susuro_01 = {
+	RI_susuro_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = susuro_01
+				template = RI_susuro_01
 				value = 0.5
 			}
 		}
@@ -6536,12 +6536,12 @@ RI_portrait = {
 			}
 		}
 	}
-	svash2_01 = {
+	RI_svash2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = svash2_01
+				template = RI_svash2_01
 				value = 0.5
 			}
 		}
@@ -6554,12 +6554,12 @@ RI_portrait = {
 			}
 		}
 	}
-	svrash_01 = {
+	RI_svrash_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = svrash_01
+				template = RI_svrash_01
 				value = 0.5
 			}
 		}
@@ -6572,12 +6572,12 @@ RI_portrait = {
 			}
 		}
 	}
-	swire2_01 = {
+	RI_swire2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = swire2_01
+				template = RI_swire2_01
 				value = 0.5
 			}
 		}
@@ -6590,12 +6590,12 @@ RI_portrait = {
 			}
 		}
 	}
-	swire_01 = {
+	RI_swire_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = swire_01
+				template = RI_swire_01
 				value = 0.5
 			}
 		}
@@ -6608,12 +6608,12 @@ RI_portrait = {
 			}
 		}
 	}
-	swllow_01 = {
+	RI_swllow_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = swllow_01
+				template = RI_swllow_01
 				value = 0.5
 			}
 		}
@@ -6626,12 +6626,12 @@ RI_portrait = {
 			}
 		}
 	}
-	tachak_01 = {
+	RI_tachak_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = tachak_01
+				template = RI_tachak_01
 				value = 0.5
 			}
 		}
@@ -6644,12 +6644,12 @@ RI_portrait = {
 			}
 		}
 	}
-	takila_01 = {
+	RI_takila_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = takila_01
+				template = RI_takila_01
 				value = 0.5
 			}
 		}
@@ -6662,12 +6662,12 @@ RI_portrait = {
 			}
 		}
 	}
-	talr_01 = {
+	RI_talr_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = talr_01
+				template = RI_talr_01
 				value = 0.5
 			}
 		}
@@ -6680,12 +6680,12 @@ RI_portrait = {
 			}
 		}
 	}
-	tanya_01 = {
+	RI_tanya_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = tanya_01
+				template = RI_tanya_01
 				value = 0.5
 			}
 		}
@@ -6698,12 +6698,12 @@ RI_portrait = {
 			}
 		}
 	}
-	taraxa_01 = {
+	RI_taraxa_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = taraxa_01
+				template = RI_taraxa_01
 				value = 0.5
 			}
 		}
@@ -6716,12 +6716,12 @@ RI_portrait = {
 			}
 		}
 	}
-	tecno_01 = {
+	RI_tecno_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = tecno_01
+				template = RI_tecno_01
 				value = 0.5
 			}
 		}
@@ -6734,12 +6734,12 @@ RI_portrait = {
 			}
 		}
 	}
-	texas2_01 = {
+	RI_texas2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = texas2_01
+				template = RI_texas2_01
 				value = 0.5
 			}
 		}
@@ -6752,12 +6752,12 @@ RI_portrait = {
 			}
 		}
 	}
-	texas_01 = {
+	RI_texas_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = texas_01
+				template = RI_texas_01
 				value = 0.5
 			}
 		}
@@ -6770,12 +6770,12 @@ RI_portrait = {
 			}
 		}
 	}
-	therex_01 = {
+	RI_therex_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = therex_01
+				template = RI_therex_01
 				value = 0.5
 			}
 		}
@@ -6788,12 +6788,12 @@ RI_portrait = {
 			}
 		}
 	}
-	thorn2_01 = {
+	RI_thorn2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = thorn2_01
+				template = RI_thorn2_01
 				value = 0.5
 			}
 		}
@@ -6806,12 +6806,12 @@ RI_portrait = {
 			}
 		}
 	}
-	thorns_01 = {
+	RI_thorns_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = thorns_01
+				template = RI_thorns_01
 				value = 0.5
 			}
 		}
@@ -6824,12 +6824,12 @@ RI_portrait = {
 			}
 		}
 	}
-	threye_01 = {
+	RI_threye_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = threye_01
+				template = RI_threye_01
 				value = 0.5
 			}
 		}
@@ -6842,12 +6842,12 @@ RI_portrait = {
 			}
 		}
 	}
-	thumpy_01 = {
+	RI_thumpy_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = thumpy_01
+				template = RI_thumpy_01
 				value = 0.5
 			}
 		}
@@ -6860,12 +6860,12 @@ RI_portrait = {
 			}
 		}
 	}
-	tiger_01 = {
+	RI_tiger_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = tiger_01
+				template = RI_tiger_01
 				value = 0.5
 			}
 		}
@@ -6878,12 +6878,12 @@ RI_portrait = {
 			}
 		}
 	}
-	tinman_01 = {
+	RI_tinman_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = tinman_01
+				template = RI_tinman_01
 				value = 0.5
 			}
 		}
@@ -6896,12 +6896,12 @@ RI_portrait = {
 			}
 		}
 	}
-	tippi_01 = {
+	RI_tippi_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = tippi_01
+				template = RI_tippi_01
 				value = 0.5
 			}
 		}
@@ -6914,12 +6914,12 @@ RI_portrait = {
 			}
 		}
 	}
-	titi_01 = {
+	RI_titi_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = titi_01
+				template = RI_titi_01
 				value = 0.5
 			}
 		}
@@ -6932,12 +6932,12 @@ RI_portrait = {
 			}
 		}
 	}
-	tknogi_01 = {
+	RI_tknogi_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = tknogi_01
+				template = RI_tknogi_01
 				value = 0.5
 			}
 		}
@@ -6950,12 +6950,12 @@ RI_portrait = {
 			}
 		}
 	}
-	tmoris_01 = {
+	RI_tmoris_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = tmoris_01
+				template = RI_tmoris_01
 				value = 0.5
 			}
 		}
@@ -6968,12 +6968,12 @@ RI_portrait = {
 			}
 		}
 	}
-	tmslot_01 = {
+	RI_tmslot_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = tmslot_01
+				template = RI_tmslot_01
 				value = 0.5
 			}
 		}
@@ -6986,12 +6986,12 @@ RI_portrait = {
 			}
 		}
 	}
-	toddi_01 = {
+	RI_toddi_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = toddi_01
+				template = RI_toddi_01
 				value = 0.5
 			}
 		}
@@ -7004,12 +7004,12 @@ RI_portrait = {
 			}
 		}
 	}
-	tomimi_01 = {
+	RI_tomimi_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = tomimi_01
+				template = RI_tomimi_01
 				value = 0.5
 			}
 		}
@@ -7022,12 +7022,12 @@ RI_portrait = {
 			}
 		}
 	}
-	totter_01 = {
+	RI_totter_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = totter_01
+				template = RI_totter_01
 				value = 0.5
 			}
 		}
@@ -7040,12 +7040,12 @@ RI_portrait = {
 			}
 		}
 	}
-	turdus_01 = {
+	RI_turdus_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = turdus_01
+				template = RI_turdus_01
 				value = 0.5
 			}
 		}
@@ -7058,12 +7058,12 @@ RI_portrait = {
 			}
 		}
 	}
-	tuye_01 = {
+	RI_tuye_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = tuye_01
+				template = RI_tuye_01
 				value = 0.5
 			}
 		}
@@ -7076,12 +7076,12 @@ RI_portrait = {
 			}
 		}
 	}
-	typhon_01 = {
+	RI_typhon_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = typhon_01
+				template = RI_typhon_01
 				value = 0.5
 			}
 		}
@@ -7094,12 +7094,12 @@ RI_portrait = {
 			}
 		}
 	}
-	udflow_01 = {
+	RI_udflow_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = udflow_01
+				template = RI_udflow_01
 				value = 0.5
 			}
 		}
@@ -7112,12 +7112,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ulika_01 = {
+	RI_ulika_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = ulika_01
+				template = RI_ulika_01
 				value = 0.5
 			}
 		}
@@ -7130,12 +7130,12 @@ RI_portrait = {
 			}
 		}
 	}
-	ulpia_01 = {
+	RI_ulpia_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = ulpia_01
+				template = RI_ulpia_01
 				value = 0.5
 			}
 		}
@@ -7148,12 +7148,12 @@ RI_portrait = {
 			}
 		}
 	}
-	utage_01 = {
+	RI_utage_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = utage_01
+				template = RI_utage_01
 				value = 0.5
 			}
 		}
@@ -7166,12 +7166,12 @@ RI_portrait = {
 			}
 		}
 	}
-	varkis_01 = {
+	RI_varkis_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = varkis_01
+				template = RI_varkis_01
 				value = 0.5
 			}
 		}
@@ -7184,12 +7184,12 @@ RI_portrait = {
 			}
 		}
 	}
-	veen_01 = {
+	RI_veen_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = veen_01
+				template = RI_veen_01
 				value = 0.5
 			}
 		}
@@ -7202,12 +7202,12 @@ RI_portrait = {
 			}
 		}
 	}
-	vendla_01 = {
+	RI_vendla_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = vendla_01
+				template = RI_vendla_01
 				value = 0.5
 			}
 		}
@@ -7220,12 +7220,12 @@ RI_portrait = {
 			}
 		}
 	}
-	vigil_01 = {
+	RI_vigil_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = vigil_01
+				template = RI_vigil_01
 				value = 0.5
 			}
 		}
@@ -7238,12 +7238,12 @@ RI_portrait = {
 			}
 		}
 	}
-	vigna_01 = {
+	RI_vigna_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = vigna_01
+				template = RI_vigna_01
 				value = 0.5
 			}
 		}
@@ -7256,12 +7256,12 @@ RI_portrait = {
 			}
 		}
 	}
-	vodfox_01 = {
+	RI_vodfox_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = vodfox_01
+				template = RI_vodfox_01
 				value = 0.5
 			}
 		}
@@ -7274,12 +7274,12 @@ RI_portrait = {
 			}
 		}
 	}
-	vrdant_01 = {
+	RI_vrdant_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = vrdant_01
+				template = RI_vrdant_01
 				value = 0.5
 			}
 		}
@@ -7292,12 +7292,12 @@ RI_portrait = {
 			}
 		}
 	}
-	vulpis_01 = {
+	RI_vulpis_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = vulpis_01
+				template = RI_vulpis_01
 				value = 0.5
 			}
 		}
@@ -7310,12 +7310,12 @@ RI_portrait = {
 			}
 		}
 	}
-	vvana_01 = {
+	RI_vvana_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = vvana_01
+				template = RI_vvana_01
 				value = 0.5
 			}
 		}
@@ -7328,12 +7328,12 @@ RI_portrait = {
 			}
 		}
 	}
-	waaifu_01 = {
+	RI_waaifu_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = waaifu_01
+				template = RI_waaifu_01
 				value = 0.5
 			}
 		}
@@ -7346,12 +7346,12 @@ RI_portrait = {
 			}
 		}
 	}
-	wang_01 = {
+	RI_wang_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = wang_01
+				template = RI_wang_01
 				value = 0.5
 			}
 		}
@@ -7364,12 +7364,12 @@ RI_portrait = {
 			}
 		}
 	}
-	wanqin_01 = {
+	RI_wanqin_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = wanqin_01
+				template = RI_wanqin_01
 				value = 0.5
 			}
 		}
@@ -7382,12 +7382,12 @@ RI_portrait = {
 			}
 		}
 	}
-	warmy_01 = {
+	RI_warmy_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = warmy_01
+				template = RI_warmy_01
 				value = 0.5
 			}
 		}
@@ -7400,12 +7400,12 @@ RI_portrait = {
 			}
 		}
 	}
-	weedy_01 = {
+	RI_weedy_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = weedy_01
+				template = RI_weedy_01
 				value = 0.5
 			}
 		}
@@ -7418,12 +7418,12 @@ RI_portrait = {
 			}
 		}
 	}
-	whispr_01 = {
+	RI_whispr_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = whispr_01
+				template = RI_whispr_01
 				value = 0.5
 			}
 		}
@@ -7436,12 +7436,12 @@ RI_portrait = {
 			}
 		}
 	}
-	whitew_01 = {
+	RI_whitew_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = whitew_01
+				template = RI_whitew_01
 				value = 0.5
 			}
 		}
@@ -7454,12 +7454,12 @@ RI_portrait = {
 			}
 		}
 	}
-	whitw2_01 = {
+	RI_whitw2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = whitw2_01
+				template = RI_whitw2_01
 				value = 0.5
 			}
 		}
@@ -7472,12 +7472,12 @@ RI_portrait = {
 			}
 		}
 	}
-	wildmn_01 = {
+	RI_wildmn_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = wildmn_01
+				template = RI_wildmn_01
 				value = 0.5
 			}
 		}
@@ -7490,12 +7490,12 @@ RI_portrait = {
 			}
 		}
 	}
-	windft_01 = {
+	RI_windft_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = windft_01
+				template = RI_windft_01
 				value = 0.5
 			}
 		}
@@ -7508,12 +7508,12 @@ RI_portrait = {
 			}
 		}
 	}
-	wintim_01 = {
+	RI_wintim_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = wintim_01
+				template = RI_wintim_01
 				value = 0.5
 			}
 		}
@@ -7526,12 +7526,12 @@ RI_portrait = {
 			}
 		}
 	}
-	wisdel_01 = {
+	RI_wisdel_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = wisdel_01
+				template = RI_wisdel_01
 				value = 0.5
 			}
 		}
@@ -7544,12 +7544,12 @@ RI_portrait = {
 			}
 		}
 	}
-	wscoot_01 = {
+	RI_wscoot_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = wscoot_01
+				template = RI_wscoot_01
 				value = 0.5
 			}
 		}
@@ -7562,12 +7562,12 @@ RI_portrait = {
 			}
 		}
 	}
-	wulfen_01 = {
+	RI_wulfen_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = wulfen_01
+				template = RI_wulfen_01
 				value = 0.5
 			}
 		}
@@ -7580,12 +7580,12 @@ RI_portrait = {
 			}
 		}
 	}
-	wyvern_01 = {
+	RI_wyvern_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = wyvern_01
+				template = RI_wyvern_01
 				value = 0.5
 			}
 		}
@@ -7598,12 +7598,12 @@ RI_portrait = {
 			}
 		}
 	}
-	xingzh_01 = {
+	RI_xingzh_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = xingzh_01
+				template = RI_xingzh_01
 				value = 0.5
 			}
 		}
@@ -7616,12 +7616,12 @@ RI_portrait = {
 			}
 		}
 	}
-	yak_01 = {
+	RI_yak_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = yak_01
+				template = RI_yak_01
 				value = 0.5
 			}
 		}
@@ -7634,12 +7634,12 @@ RI_portrait = {
 			}
 		}
 	}
-	yato2_01 = {
+	RI_yato2_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = yato2_01
+				template = RI_yato2_01
 				value = 0.5
 			}
 		}
@@ -7652,12 +7652,12 @@ RI_portrait = {
 			}
 		}
 	}
-	yu_01 = {
+	RI_yu_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = yu_01
+				template = RI_yu_01
 				value = 0.5
 			}
 		}
@@ -7670,12 +7670,12 @@ RI_portrait = {
 			}
 		}
 	}
-	yukari_01 = {
+	RI_yukari_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = yukari_01
+				template = RI_yukari_01
 				value = 0.5
 			}
 		}
@@ -7688,12 +7688,12 @@ RI_portrait = {
 			}
 		}
 	}
-	yuki_01 = {
+	RI_yuki_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = yuki_01
+				template = RI_yuki_01
 				value = 0.5
 			}
 		}
@@ -7706,12 +7706,12 @@ RI_portrait = {
 			}
 		}
 	}
-	zebra_01 = {
+	RI_zebra_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = zebra_01
+				template = RI_zebra_01
 				value = 0.5
 			}
 		}
@@ -7724,12 +7724,12 @@ RI_portrait = {
 			}
 		}
 	}
-	zumama_01 = {
+	RI_zumama_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = zumama_01
+				template = RI_zumama_01
 				value = 0.5
 			}
 		}
@@ -7742,12 +7742,12 @@ RI_portrait = {
 			}
 		}
 	}
-	zuole_01 = {
+	RI_zuole_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = RIprops_2
-				template = zuole_01
+				template = RI_zuole_01
 				value = 0.5
 			}
 		}

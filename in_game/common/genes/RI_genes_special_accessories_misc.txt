@@ -3,9 +3,9 @@ accessory_genes = {
 		gene_RI_blank_1 = {
 			index = 0
 		}
-		absin_01 = {
+		RI_absin_01 = {
 			index = 1
-			male = { 1 = absin_01 }
+			male = { 1 = RI_absin_01 }
 			female = male
 			boy = male
 			girl = male
@@ -13,9 +13,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		acdrop_01 = {
+		RI_acdrop_01 = {
 			index = 2
-			male = { 1 = acdrop_01 }
+			male = { 1 = RI_acdrop_01 }
 			female = male
 			boy = male
 			girl = male
@@ -23,9 +23,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		adnach_01 = {
+		RI_adnach_01 = {
 			index = 3
-			male = { 1 = adnach_01 }
+			male = { 1 = RI_adnach_01 }
 			female = male
 			boy = male
 			girl = male
@@ -33,9 +33,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		aglina_01 = {
+		RI_aglina_01 = {
 			index = 4
-			male = { 1 = aglina_01 }
+			male = { 1 = RI_aglina_01 }
 			female = male
 			boy = male
 			girl = male
@@ -43,9 +43,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		aglna2_01 = {
+		RI_aglna2_01 = {
 			index = 5
-			male = { 1 = aglna2_01 }
+			male = { 1 = RI_aglna2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -53,9 +53,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		agoat2_01 = {
+		RI_agoat2_01 = {
 			index = 6
-			male = { 1 = agoat2_01 }
+			male = { 1 = RI_agoat2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -63,9 +63,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		aigis_01 = {
+		RI_aigis_01 = {
 			index = 7
-			male = { 1 = aigis_01 }
+			male = { 1 = RI_aigis_01 }
 			female = male
 			boy = male
 			girl = male
@@ -73,9 +73,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		akafyu_01 = {
+		RI_akafyu_01 = {
 			index = 8
-			male = { 1 = akafyu_01 }
+			male = { 1 = RI_akafyu_01 }
 			female = male
 			boy = male
 			girl = male
@@ -83,9 +83,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		akkord_01 = {
+		RI_akkord_01 = {
 			index = 9
-			male = { 1 = akkord_01 }
+			male = { 1 = RI_akkord_01 }
 			female = male
 			boy = male
 			girl = male
@@ -93,9 +93,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		alanna_01 = {
+		RI_alanna_01 = {
 			index = 10
-			male = { 1 = alanna_01 }
+			male = { 1 = RI_alanna_01 }
 			female = male
 			boy = male
 			girl = male
@@ -103,9 +103,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		almond_01 = {
+		RI_almond_01 = {
 			index = 11
-			male = { 1 = almond_01 }
+			male = { 1 = RI_almond_01 }
 			female = male
 			boy = male
 			girl = male
@@ -113,9 +113,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		amgoat_01 = {
+		RI_amgoat_01 = {
 			index = 12
-			male = { 1 = amgoat_01 }
+			male = { 1 = RI_amgoat_01 }
 			female = male
 			boy = male
 			girl = male
@@ -123,9 +123,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		amiya2_01 = {
+		RI_amiya2_01 = {
 			index = 13
-			male = { 1 = amiya2_01 }
+			male = { 1 = RI_amiya2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -133,9 +133,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		amiya3_01 = {
+		RI_amiya3_01 = {
 			index = 14
-			male = { 1 = amiya3_01 }
+			male = { 1 = RI_amiya3_01 }
 			female = male
 			boy = male
 			girl = male
@@ -143,9 +143,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		amiya_01 = {
+		RI_amiya_01 = {
 			index = 15
-			male = { 1 = amiya_01 }
+			male = { 1 = RI_amiya_01 }
 			female = male
 			boy = male
 			girl = male
@@ -153,9 +153,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		amoris_01 = {
+		RI_amoris_01 = {
 			index = 16
-			male = { 1 = amoris_01 }
+			male = { 1 = RI_amoris_01 }
 			female = male
 			boy = male
 			girl = male
@@ -163,9 +163,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		angel2_01 = {
+		RI_angel2_01 = {
 			index = 17
-			male = { 1 = angel2_01 }
+			male = { 1 = RI_angel2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -173,9 +173,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		angel_01 = {
+		RI_angel_01 = {
 			index = 18
-			male = { 1 = angel_01 }
+			male = { 1 = RI_angel_01 }
 			female = male
 			boy = male
 			girl = male
@@ -183,9 +183,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ansel_01 = {
+		RI_ansel_01 = {
 			index = 19
-			male = { 1 = ansel_01 }
+			male = { 1 = RI_ansel_01 }
 			female = male
 			boy = male
 			girl = male
@@ -193,9 +193,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		aosta_01 = {
+		RI_aosta_01 = {
 			index = 20
-			male = { 1 = aosta_01 }
+			male = { 1 = RI_aosta_01 }
 			female = male
 			boy = male
 			girl = male
@@ -203,9 +203,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		aphris_01 = {
+		RI_aphris_01 = {
 			index = 21
-			male = { 1 = aphris_01 }
+			male = { 1 = RI_aphris_01 }
 			female = male
 			boy = male
 			girl = male
@@ -213,9 +213,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		aprl_01 = {
+		RI_aprl_01 = {
 			index = 22
-			male = { 1 = aprl_01 }
+			male = { 1 = RI_aprl_01 }
 			female = male
 			boy = male
 			girl = male
@@ -223,9 +223,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		aprot_01 = {
+		RI_aprot_01 = {
 			index = 23
-			male = { 1 = aprot_01 }
+			male = { 1 = RI_aprot_01 }
 			female = male
 			boy = male
 			girl = male
@@ -233,9 +233,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		archet_01 = {
+		RI_archet_01 = {
 			index = 24
-			male = { 1 = archet_01 }
+			male = { 1 = RI_archet_01 }
 			female = male
 			boy = male
 			girl = male
@@ -243,9 +243,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ardign_01 = {
+		RI_ardign_01 = {
 			index = 25
-			male = { 1 = ardign_01 }
+			male = { 1 = RI_ardign_01 }
 			female = male
 			boy = male
 			girl = male
@@ -253,9 +253,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		aroma_01 = {
+		RI_aroma_01 = {
 			index = 26
-			male = { 1 = aroma_01 }
+			male = { 1 = RI_aroma_01 }
 			female = male
 			boy = male
 			girl = male
@@ -263,9 +263,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		asbest_01 = {
+		RI_asbest_01 = {
 			index = 27
-			male = { 1 = asbest_01 }
+			male = { 1 = RI_asbest_01 }
 			female = male
 			boy = male
 			girl = male
@@ -273,9 +273,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ascln_01 = {
+		RI_ascln_01 = {
 			index = 28
-			male = { 1 = ascln_01 }
+			male = { 1 = RI_ascln_01 }
 			female = male
 			boy = male
 			girl = male
@@ -283,9 +283,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ash_01 = {
+		RI_ash_01 = {
 			index = 29
-			male = { 1 = ash_01 }
+			male = { 1 = RI_ash_01 }
 			female = male
 			boy = male
 			girl = male
@@ -293,9 +293,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ashlok_01 = {
+		RI_ashlok_01 = {
 			index = 30
-			male = { 1 = ashlok_01 }
+			male = { 1 = RI_ashlok_01 }
 			female = male
 			boy = male
 			girl = male
@@ -303,9 +303,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		astesi_01 = {
+		RI_astesi_01 = {
 			index = 31
-			male = { 1 = astesi_01 }
+			male = { 1 = RI_astesi_01 }
 			female = male
 			boy = male
 			girl = male
@@ -313,9 +313,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		aurora_01 = {
+		RI_aurora_01 = {
 			index = 32
-			male = { 1 = aurora_01 }
+			male = { 1 = RI_aurora_01 }
 			female = male
 			boy = male
 			girl = male
@@ -323,9 +323,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ayer_01 = {
+		RI_ayer_01 = {
 			index = 33
-			male = { 1 = ayer_01 }
+			male = { 1 = RI_ayer_01 }
 			female = male
 			boy = male
 			girl = male
@@ -333,9 +333,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		baslin_01 = {
+		RI_baslin_01 = {
 			index = 34
-			male = { 1 = baslin_01 }
+			male = { 1 = RI_baslin_01 }
 			female = male
 			boy = male
 			girl = male
@@ -343,9 +343,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		bdhkgt_01 = {
+		RI_bdhkgt_01 = {
 			index = 35
-			male = { 1 = bdhkgt_01 }
+			male = { 1 = RI_bdhkgt_01 }
 			female = male
 			boy = male
 			girl = male
@@ -353,9 +353,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		beagle_01 = {
+		RI_beagle_01 = {
 			index = 36
-			male = { 1 = beagle_01 }
+			male = { 1 = RI_beagle_01 }
 			female = male
 			boy = male
 			girl = male
@@ -363,9 +363,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		beewax_01 = {
+		RI_beewax_01 = {
 			index = 37
-			male = { 1 = beewax_01 }
+			male = { 1 = RI_beewax_01 }
 			female = male
 			boy = male
 			girl = male
@@ -373,9 +373,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		bena_01 = {
+		RI_bena_01 = {
 			index = 38
-			male = { 1 = bena_01 }
+			male = { 1 = RI_bena_01 }
 			female = male
 			boy = male
 			girl = male
@@ -383,9 +383,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		bgsnow_01 = {
+		RI_bgsnow_01 = {
 			index = 39
-			male = { 1 = bgsnow_01 }
+			male = { 1 = RI_bgsnow_01 }
 			female = male
 			boy = male
 			girl = male
@@ -393,9 +393,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		bibeak_01 = {
+		RI_bibeak_01 = {
 			index = 40
-			male = { 1 = bibeak_01 }
+			male = { 1 = RI_bibeak_01 }
 			female = male
 			boy = male
 			girl = male
@@ -403,9 +403,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		billro_01 = {
+		RI_billro_01 = {
 			index = 41
-			male = { 1 = billro_01 }
+			male = { 1 = RI_billro_01 }
 			female = male
 			boy = male
 			girl = male
@@ -413,9 +413,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		bison_01 = {
+		RI_bison_01 = {
 			index = 42
-			male = { 1 = bison_01 }
+			male = { 1 = RI_bison_01 }
 			female = male
 			boy = male
 			girl = male
@@ -423,9 +423,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		blackd_01 = {
+		RI_blackd_01 = {
 			index = 43
-			male = { 1 = blackd_01 }
+			male = { 1 = RI_blackd_01 }
 			female = male
 			boy = male
 			girl = male
@@ -433,9 +433,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		blaze2_01 = {
+		RI_blaze2_01 = {
 			index = 44
-			male = { 1 = blaze2_01 }
+			male = { 1 = RI_blaze2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -443,9 +443,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		bldsk_01 = {
+		RI_bldsk_01 = {
 			index = 45
-			male = { 1 = bldsk_01 }
+			male = { 1 = RI_bldsk_01 }
 			female = male
 			boy = male
 			girl = male
@@ -453,9 +453,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		blemsh_01 = {
+		RI_blemsh_01 = {
 			index = 46
-			male = { 1 = blemsh_01 }
+			male = { 1 = RI_blemsh_01 }
 			female = male
 			boy = male
 			girl = male
@@ -463,9 +463,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		blitz_01 = {
+		RI_blitz_01 = {
 			index = 47
-			male = { 1 = blitz_01 }
+			male = { 1 = RI_blitz_01 }
 			female = male
 			boy = male
 			girl = male
@@ -473,9 +473,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		blkkgt_01 = {
+		RI_blkkgt_01 = {
 			index = 48
-			male = { 1 = blkkgt_01 }
+			male = { 1 = RI_blkkgt_01 }
 			female = male
 			boy = male
 			girl = male
@@ -483,9 +483,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		blkngt_01 = {
+		RI_blkngt_01 = {
 			index = 49
-			male = { 1 = blkngt_01 }
+			male = { 1 = RI_blkngt_01 }
 			female = male
 			boy = male
 			girl = male
@@ -493,9 +493,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		bluep_01 = {
+		RI_bluep_01 = {
 			index = 50
-			male = { 1 = bluep_01 }
+			male = { 1 = RI_bluep_01 }
 			female = male
 			boy = male
 			girl = male
@@ -503,9 +503,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		bobb_01 = {
+		RI_bobb_01 = {
 			index = 51
-			male = { 1 = bobb_01 }
+			male = { 1 = RI_bobb_01 }
 			female = male
 			boy = male
 			girl = male
@@ -513,9 +513,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		botany_01 = {
+		RI_botany_01 = {
 			index = 52
-			male = { 1 = botany_01 }
+			male = { 1 = RI_botany_01 }
 			female = male
 			boy = male
 			girl = male
@@ -523,9 +523,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		bpipe_01 = {
+		RI_bpipe_01 = {
 			index = 53
-			male = { 1 = bpipe_01 }
+			male = { 1 = RI_bpipe_01 }
 			female = male
 			boy = male
 			girl = male
@@ -533,9 +533,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		branch_01 = {
+		RI_branch_01 = {
 			index = 54
-			male = { 1 = branch_01 }
+			male = { 1 = RI_branch_01 }
 			female = male
 			boy = male
 			girl = male
@@ -543,9 +543,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		breeze_01 = {
+		RI_breeze_01 = {
 			index = 55
-			male = { 1 = breeze_01 }
+			male = { 1 = RI_breeze_01 }
 			female = male
 			boy = male
 			girl = male
@@ -553,9 +553,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		brigid_01 = {
+		RI_brigid_01 = {
 			index = 56
-			male = { 1 = brigid_01 }
+			male = { 1 = RI_brigid_01 }
 			female = male
 			boy = male
 			girl = male
@@ -563,9 +563,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		broca_01 = {
+		RI_broca_01 = {
 			index = 57
-			male = { 1 = broca_01 }
+			male = { 1 = RI_broca_01 }
 			female = male
 			boy = male
 			girl = male
@@ -573,9 +573,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		brownb_01 = {
+		RI_brownb_01 = {
 			index = 58
-			male = { 1 = brownb_01 }
+			male = { 1 = RI_brownb_01 }
 			female = male
 			boy = male
 			girl = male
@@ -583,9 +583,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		bryota_01 = {
+		RI_bryota_01 = {
 			index = 59
-			male = { 1 = bryota_01 }
+			male = { 1 = RI_bryota_01 }
 			female = male
 			boy = male
 			girl = male
@@ -593,9 +593,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		bstalk_01 = {
+		RI_bstalk_01 = {
 			index = 60
-			male = { 1 = bstalk_01 }
+			male = { 1 = RI_bstalk_01 }
 			female = male
 			boy = male
 			girl = male
@@ -603,9 +603,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		bubble_01 = {
+		RI_bubble_01 = {
 			index = 61
-			male = { 1 = bubble_01 }
+			male = { 1 = RI_bubble_01 }
 			female = male
 			boy = male
 			girl = male
@@ -613,9 +613,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		buddy_01 = {
+		RI_buddy_01 = {
 			index = 62
-			male = { 1 = buddy_01 }
+			male = { 1 = RI_buddy_01 }
 			female = male
 			boy = male
 			girl = male
@@ -623,9 +623,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		buildr_01 = {
+		RI_buildr_01 = {
 			index = 63
-			male = { 1 = buildr_01 }
+			male = { 1 = RI_buildr_01 }
 			female = male
 			boy = male
 			girl = male
@@ -633,9 +633,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		c12fce_01 = {
+		RI_c12fce_01 = {
 			index = 64
-			male = { 1 = c12fce_01 }
+			male = { 1 = RI_c12fce_01 }
 			female = male
 			boy = male
 			girl = male
@@ -643,9 +643,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		cairn_01 = {
+		RI_cairn_01 = {
 			index = 65
-			male = { 1 = cairn_01 }
+			male = { 1 = RI_cairn_01 }
 			female = male
 			boy = male
 			girl = male
@@ -653,9 +653,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		cammou_01 = {
+		RI_cammou_01 = {
 			index = 66
-			male = { 1 = cammou_01 }
+			male = { 1 = RI_cammou_01 }
 			female = male
 			boy = male
 			girl = male
@@ -663,9 +663,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		caper_01 = {
+		RI_caper_01 = {
 			index = 67
-			male = { 1 = caper_01 }
+			male = { 1 = RI_caper_01 }
 			female = male
 			boy = male
 			girl = male
@@ -673,9 +673,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		cast3_01 = {
+		RI_cast3_01 = {
 			index = 68
-			male = { 1 = cast3_01 }
+			male = { 1 = RI_cast3_01 }
 			female = male
 			boy = male
 			girl = male
@@ -683,9 +683,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		catap2_01 = {
+		RI_catap2_01 = {
 			index = 69
-			male = { 1 = catap2_01 }
+			male = { 1 = RI_catap2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -693,9 +693,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		catap_01 = {
+		RI_catap_01 = {
 			index = 70
-			male = { 1 = catap_01 }
+			male = { 1 = RI_catap_01 }
 			female = male
 			boy = male
 			girl = male
@@ -703,9 +703,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		cathy_01 = {
+		RI_cathy_01 = {
 			index = 71
-			male = { 1 = cathy_01 }
+			male = { 1 = RI_cathy_01 }
 			female = male
 			boy = male
 			girl = male
@@ -713,9 +713,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ccheal_01 = {
+		RI_ccheal_01 = {
 			index = 72
-			male = { 1 = ccheal_01 }
+			male = { 1 = RI_ccheal_01 }
 			female = male
 			boy = male
 			girl = male
@@ -723,9 +723,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		cello_01 = {
+		RI_cello_01 = {
 			index = 73
-			male = { 1 = cello_01 }
+			male = { 1 = RI_cello_01 }
 			female = male
 			boy = male
 			girl = male
@@ -733,9 +733,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		cement_01 = {
+		RI_cement_01 = {
 			index = 74
-			male = { 1 = cement_01 }
+			male = { 1 = RI_cement_01 }
 			female = male
 			boy = male
 			girl = male
@@ -743,9 +743,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		cerber_01 = {
+		RI_cerber_01 = {
 			index = 75
-			male = { 1 = cerber_01 }
+			male = { 1 = RI_cerber_01 }
 			female = male
 			boy = male
 			girl = male
@@ -753,9 +753,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		cetsyr_01 = {
+		RI_cetsyr_01 = {
 			index = 76
-			male = { 1 = cetsyr_01 }
+			male = { 1 = RI_cetsyr_01 }
 			female = male
 			boy = male
 			girl = male
@@ -763,9 +763,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ceylon_01 = {
+		RI_ceylon_01 = {
 			index = 77
-			male = { 1 = ceylon_01 }
+			male = { 1 = RI_ceylon_01 }
 			female = male
 			boy = male
 			girl = male
@@ -773,9 +773,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		cgbird_01 = {
+		RI_cgbird_01 = {
 			index = 78
-			male = { 1 = cgbird_01 }
+			male = { 1 = RI_cgbird_01 }
 			female = male
 			boy = male
 			girl = male
@@ -783,9 +783,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		chen2_01 = {
+		RI_chen2_01 = {
 			index = 79
-			male = { 1 = chen2_01 }
+			male = { 1 = RI_chen2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -793,9 +793,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		chen3_01 = {
+		RI_chen3_01 = {
 			index = 80
-			male = { 1 = chen3_01 }
+			male = { 1 = RI_chen3_01 }
 			female = male
 			boy = male
 			girl = male
@@ -803,9 +803,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		chen_01 = {
+		RI_chen_01 = {
 			index = 81
-			male = { 1 = chen_01 }
+			male = { 1 = RI_chen_01 }
 			female = male
 			boy = male
 			girl = male
@@ -813,9 +813,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		chiave_01 = {
+		RI_chiave_01 = {
 			index = 82
-			male = { 1 = chiave_01 }
+			male = { 1 = RI_chiave_01 }
 			female = male
 			boy = male
 			girl = male
@@ -823,9 +823,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		chilc_01 = {
+		RI_chilc_01 = {
 			index = 83
-			male = { 1 = chilc_01 }
+			male = { 1 = RI_chilc_01 }
 			female = male
 			boy = male
 			girl = male
@@ -833,9 +833,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		chimes_01 = {
+		RI_chimes_01 = {
 			index = 84
-			male = { 1 = chimes_01 }
+			male = { 1 = RI_chimes_01 }
 			female = male
 			boy = male
 			girl = male
@@ -843,9 +843,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		chnut_01 = {
+		RI_chnut_01 = {
 			index = 85
-			male = { 1 = chnut_01 }
+			male = { 1 = RI_chnut_01 }
 			female = male
 			boy = male
 			girl = male
@@ -853,9 +853,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		christ_01 = {
+		RI_christ_01 = {
 			index = 86
-			male = { 1 = christ_01 }
+			male = { 1 = RI_christ_01 }
 			female = male
 			boy = male
 			girl = male
@@ -863,9 +863,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		chyue_01 = {
+		RI_chyue_01 = {
 			index = 87
-			male = { 1 = chyue_01 }
+			male = { 1 = RI_chyue_01 }
 			female = male
 			boy = male
 			girl = male
@@ -873,9 +873,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		closur_01 = {
+		RI_closur_01 = {
 			index = 88
-			male = { 1 = closur_01 }
+			male = { 1 = RI_closur_01 }
 			female = male
 			boy = male
 			girl = male
@@ -883,9 +883,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		clour_01 = {
+		RI_clour_01 = {
 			index = 89
-			male = { 1 = clour_01 }
+			male = { 1 = RI_clour_01 }
 			female = male
 			boy = male
 			girl = male
@@ -893,9 +893,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		coldst_01 = {
+		RI_coldst_01 = {
 			index = 90
-			male = { 1 = coldst_01 }
+			male = { 1 = RI_coldst_01 }
 			female = male
 			boy = male
 			girl = male
@@ -903,9 +903,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		confes_01 = {
+		RI_confes_01 = {
 			index = 91
-			male = { 1 = confes_01 }
+			male = { 1 = RI_confes_01 }
 			female = male
 			boy = male
 			girl = male
@@ -913,9 +913,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		cqbw_01 = {
+		RI_cqbw_01 = {
 			index = 92
-			male = { 1 = cqbw_01 }
+			male = { 1 = RI_cqbw_01 }
 			female = male
 			boy = male
 			girl = male
@@ -923,9 +923,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		crosly_01 = {
+		RI_crosly_01 = {
 			index = 93
-			male = { 1 = crosly_01 }
+			male = { 1 = RI_crosly_01 }
 			female = male
 			boy = male
 			girl = male
@@ -933,9 +933,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		crow_01 = {
+		RI_crow_01 = {
 			index = 94
-			male = { 1 = crow_01 }
+			male = { 1 = RI_crow_01 }
 			female = male
 			boy = male
 			girl = male
@@ -943,9 +943,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ctable_01 = {
+		RI_ctable_01 = {
 			index = 95
-			male = { 1 = ctable_01 }
+			male = { 1 = RI_ctable_01 }
 			female = male
 			boy = male
 			girl = male
@@ -953,9 +953,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ctrail_01 = {
+		RI_ctrail_01 = {
 			index = 96
-			male = { 1 = ctrail_01 }
+			male = { 1 = RI_ctrail_01 }
 			female = male
 			boy = male
 			girl = male
@@ -963,9 +963,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		cutter_01 = {
+		RI_cutter_01 = {
 			index = 97
-			male = { 1 = cutter_01 }
+			male = { 1 = RI_cutter_01 }
 			female = male
 			boy = male
 			girl = male
@@ -973,9 +973,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		cuttle_01 = {
+		RI_cuttle_01 = {
 			index = 98
-			male = { 1 = cuttle_01 }
+			male = { 1 = RI_cuttle_01 }
 			female = male
 			boy = male
 			girl = male
@@ -983,9 +983,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		dagda_01 = {
+		RI_dagda_01 = {
 			index = 99
-			male = { 1 = dagda_01 }
+			male = { 1 = RI_dagda_01 }
 			female = male
 			boy = male
 			girl = male
@@ -993,9 +993,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		deepcl_01 = {
+		RI_deepcl_01 = {
 			index = 100
-			male = { 1 = deepcl_01 }
+			male = { 1 = RI_deepcl_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1003,9 +1003,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		delphn_01 = {
+		RI_delphn_01 = {
 			index = 101
-			male = { 1 = delphn_01 }
+			male = { 1 = RI_delphn_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1013,9 +1013,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		demetr_01 = {
+		RI_demetr_01 = {
 			index = 102
-			male = { 1 = demetr_01 }
+			male = { 1 = RI_demetr_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1023,9 +1023,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		demkni_01 = {
+		RI_demkni_01 = {
 			index = 103
-			male = { 1 = demkni_01 }
+			male = { 1 = RI_demkni_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1033,9 +1033,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		doberm_01 = {
+		RI_doberm_01 = {
 			index = 104
-			male = { 1 = doberm_01 }
+			male = { 1 = RI_doberm_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1043,9 +1043,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		dolris_01 = {
+		RI_dolris_01 = {
 			index = 105
-			male = { 1 = dolris_01 }
+			male = { 1 = RI_dolris_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1053,9 +1053,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		doroth_01 = {
+		RI_doroth_01 = {
 			index = 106
-			male = { 1 = doroth_01 }
+			male = { 1 = RI_doroth_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1063,9 +1063,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		durin_01 = {
+		RI_durin_01 = {
 			index = 107
-			male = { 1 = durin_01 }
+			male = { 1 = RI_durin_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1073,9 +1073,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		durnar_01 = {
+		RI_durnar_01 = {
 			index = 108
-			male = { 1 = durnar_01 }
+			male = { 1 = RI_durnar_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1083,9 +1083,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		dusk_01 = {
+		RI_dusk_01 = {
 			index = 109
-			male = { 1 = dusk_01 }
+			male = { 1 = RI_dusk_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1093,9 +1093,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ebnhlz_01 = {
+		RI_ebnhlz_01 = {
 			index = 110
-			male = { 1 = ebnhlz_01 }
+			male = { 1 = RI_ebnhlz_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1103,9 +1103,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ela_01 = {
+		RI_ela_01 = {
 			index = 111
-			male = { 1 = ela_01 }
+			male = { 1 = RI_ela_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1113,9 +1113,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		elysm_01 = {
+		RI_elysm_01 = {
 			index = 112
-			male = { 1 = elysm_01 }
+			male = { 1 = RI_elysm_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1123,9 +1123,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		erato_01 = {
+		RI_erato_01 = {
 			index = 113
-			male = { 1 = erato_01 }
+			male = { 1 = RI_erato_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1133,9 +1133,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		estell_01 = {
+		RI_estell_01 = {
 			index = 114
-			male = { 1 = estell_01 }
+			male = { 1 = RI_estell_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1143,9 +1143,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ethan_01 = {
+		RI_ethan_01 = {
 			index = 115
-			male = { 1 = ethan_01 }
+			male = { 1 = RI_ethan_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1153,9 +1153,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		etlchi_01 = {
+		RI_etlchi_01 = {
 			index = 116
-			male = { 1 = etlchi_01 }
+			male = { 1 = RI_etlchi_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1163,9 +1163,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		excu2_01 = {
+		RI_excu2_01 = {
 			index = 117
-			male = { 1 = excu2_01 }
+			male = { 1 = RI_excu2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1173,9 +1173,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		excu_01 = {
+		RI_excu_01 = {
 			index = 118
-			male = { 1 = excu_01 }
+			male = { 1 = RI_excu_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1183,9 +1183,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		f12yin_01 = {
+		RI_f12yin_01 = {
 			index = 119
-			male = { 1 = f12yin_01 }
+			male = { 1 = RI_f12yin_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1193,9 +1193,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		falco_01 = {
+		RI_falco_01 = {
 			index = 120
-			male = { 1 = falco_01 }
+			male = { 1 = RI_falco_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1203,9 +1203,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		fang2_01 = {
+		RI_fang2_01 = {
 			index = 121
-			male = { 1 = fang2_01 }
+			male = { 1 = RI_fang2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1213,9 +1213,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		fang_01 = {
+		RI_fang_01 = {
 			index = 122
-			male = { 1 = fang_01 }
+			male = { 1 = RI_fang_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1223,9 +1223,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		fartth_01 = {
+		RI_fartth_01 = {
 			index = 123
-			male = { 1 = fartth_01 }
+			male = { 1 = RI_fartth_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1233,9 +1233,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		finlpp_01 = {
+		RI_finlpp_01 = {
 			index = 124
-			male = { 1 = finlpp_01 }
+			male = { 1 = RI_finlpp_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1243,9 +1243,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		firwhl_01 = {
+		RI_firwhl_01 = {
 			index = 125
-			male = { 1 = firwhl_01 }
+			male = { 1 = RI_firwhl_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1253,9 +1253,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		flameb_01 = {
+		RI_flameb_01 = {
 			index = 126
-			male = { 1 = flameb_01 }
+			male = { 1 = RI_flameb_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1263,9 +1263,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		flamtl_01 = {
+		RI_flamtl_01 = {
 			index = 127
-			male = { 1 = flamtl_01 }
+			male = { 1 = RI_flamtl_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1273,9 +1273,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		flint_01 = {
+		RI_flint_01 = {
 			index = 128
-			male = { 1 = flint_01 }
+			male = { 1 = RI_flint_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1283,9 +1283,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		flower_01 = {
+		RI_flower_01 = {
 			index = 129
-			male = { 1 = flower_01 }
+			male = { 1 = RI_flower_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1293,9 +1293,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		flwr2_01 = {
+		RI_flwr2_01 = {
 			index = 130
-			male = { 1 = flwr2_01 }
+			male = { 1 = RI_flwr2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1303,9 +1303,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		fmout_01 = {
+		RI_fmout_01 = {
 			index = 131
-			male = { 1 = fmout_01 }
+			male = { 1 = RI_fmout_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1313,9 +1313,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		folivo_01 = {
+		RI_folivo_01 = {
 			index = 132
-			male = { 1 = folivo_01 }
+			male = { 1 = RI_folivo_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1323,9 +1323,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		folnic_01 = {
+		RI_folnic_01 = {
 			index = 133
-			male = { 1 = folnic_01 }
+			male = { 1 = RI_folnic_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1333,9 +1333,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		forcer_01 = {
+		RI_forcer_01 = {
 			index = 134
-			male = { 1 = forcer_01 }
+			male = { 1 = RI_forcer_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1343,9 +1343,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		franka_01 = {
+		RI_franka_01 = {
 			index = 135
-			male = { 1 = franka_01 }
+			male = { 1 = RI_franka_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1353,9 +1353,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		frncat_01 = {
+		RI_frncat_01 = {
 			index = 136
-			male = { 1 = frncat_01 }
+			male = { 1 = RI_frncat_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1363,9 +1363,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		frostl_01 = {
+		RI_frostl_01 = {
 			index = 137
-			male = { 1 = frostl_01 }
+			male = { 1 = RI_frostl_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1373,9 +1373,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		frston_01 = {
+		RI_frston_01 = {
 			index = 138
-			male = { 1 = frston_01 }
+			male = { 1 = RI_frston_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1383,9 +1383,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		fuze_01 = {
+		RI_fuze_01 = {
 			index = 139
-			male = { 1 = fuze_01 }
+			male = { 1 = RI_fuze_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1393,9 +1393,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		gallus_01 = {
+		RI_gallus_01 = {
 			index = 140
-			male = { 1 = gallus_01 }
+			male = { 1 = RI_gallus_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1403,9 +1403,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		gdglow_01 = {
+		RI_gdglow_01 = {
 			index = 141
-			male = { 1 = gdglow_01 }
+			male = { 1 = RI_gdglow_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1413,9 +1413,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ghost2_01 = {
+		RI_ghost2_01 = {
 			index = 142
-			male = { 1 = ghost2_01 }
+			male = { 1 = RI_ghost2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1423,9 +1423,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ghost_01 = {
+		RI_ghost_01 = {
 			index = 143
-			male = { 1 = ghost_01 }
+			male = { 1 = RI_ghost_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1433,9 +1433,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		glacus_01 = {
+		RI_glacus_01 = {
 			index = 144
-			male = { 1 = glacus_01 }
+			male = { 1 = RI_glacus_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1443,9 +1443,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		glady_01 = {
+		RI_glady_01 = {
 			index = 145
-			male = { 1 = glady_01 }
+			male = { 1 = RI_glady_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1453,9 +1453,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		glassb_01 = {
+		RI_glassb_01 = {
 			index = 146
-			male = { 1 = glassb_01 }
+			male = { 1 = RI_glassb_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1463,9 +1463,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		glaze_01 = {
+		RI_glaze_01 = {
 			index = 147
-			male = { 1 = glaze_01 }
+			male = { 1 = RI_glaze_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1473,9 +1473,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		glider_01 = {
+		RI_glider_01 = {
 			index = 148
-			male = { 1 = glider_01 }
+			male = { 1 = RI_glider_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1483,9 +1483,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		gnosis_01 = {
+		RI_gnosis_01 = {
 			index = 149
-			male = { 1 = gnosis_01 }
+			male = { 1 = RI_gnosis_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1493,9 +1493,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		grabds_01 = {
+		RI_grabds_01 = {
 			index = 150
-			male = { 1 = grabds_01 }
+			male = { 1 = RI_grabds_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1503,9 +1503,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		graceb_01 = {
+		RI_graceb_01 = {
 			index = 151
-			male = { 1 = graceb_01 }
+			male = { 1 = RI_graceb_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1513,9 +1513,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		grani_01 = {
+		RI_grani_01 = {
 			index = 152
-			male = { 1 = grani_01 }
+			male = { 1 = RI_grani_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1523,9 +1523,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		gravel_01 = {
+		RI_gravel_01 = {
 			index = 153
-			male = { 1 = gravel_01 }
+			male = { 1 = RI_gravel_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1533,9 +1533,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		greyy2_01 = {
+		RI_greyy2_01 = {
 			index = 154
-			male = { 1 = greyy2_01 }
+			male = { 1 = RI_greyy2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1543,9 +1543,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		greyy_01 = {
+		RI_greyy_01 = {
 			index = 155
-			male = { 1 = greyy_01 }
+			male = { 1 = RI_greyy_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1553,9 +1553,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		gvial2_01 = {
+		RI_gvial2_01 = {
 			index = 156
-			male = { 1 = gvial2_01 }
+			male = { 1 = RI_gvial2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1563,9 +1563,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		gyuki_01 = {
+		RI_gyuki_01 = {
 			index = 157
-			male = { 1 = gyuki_01 }
+			male = { 1 = RI_gyuki_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1573,9 +1573,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		haak_01 = {
+		RI_haak_01 = {
 			index = 158
-			male = { 1 = haak_01 }
+			male = { 1 = RI_haak_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1583,9 +1583,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		hadiya_01 = {
+		RI_hadiya_01 = {
 			index = 159
-			male = { 1 = hadiya_01 }
+			male = { 1 = RI_hadiya_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1593,9 +1593,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		haini_01 = {
+		RI_haini_01 = {
 			index = 160
-			male = { 1 = haini_01 }
+			male = { 1 = RI_haini_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1603,9 +1603,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		halo2_01 = {
+		RI_halo2_01 = {
 			index = 161
-			male = { 1 = halo2_01 }
+			male = { 1 = RI_halo2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1613,9 +1613,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		halo_01 = {
+		RI_halo_01 = {
 			index = 162
-			male = { 1 = halo_01 }
+			male = { 1 = RI_halo_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1623,9 +1623,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		hamoni_01 = {
+		RI_hamoni_01 = {
 			index = 163
-			male = { 1 = hamoni_01 }
+			male = { 1 = RI_hamoni_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1633,9 +1633,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		harold_01 = {
+		RI_harold_01 = {
 			index = 164
-			male = { 1 = harold_01 }
+			male = { 1 = RI_harold_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1643,9 +1643,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		haruka_01 = {
+		RI_haruka_01 = {
 			index = 165
-			male = { 1 = haruka_01 }
+			male = { 1 = RI_haruka_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1653,9 +1653,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		hbisc2_01 = {
+		RI_hbisc2_01 = {
 			index = 166
-			male = { 1 = hbisc2_01 }
+			male = { 1 = RI_hbisc2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1663,9 +1663,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		headb2_01 = {
+		RI_headb2_01 = {
 			index = 167
-			male = { 1 = headb2_01 }
+			male = { 1 = RI_headb2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1673,9 +1673,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		headbr_01 = {
+		RI_headbr_01 = {
 			index = 168
-			male = { 1 = headbr_01 }
+			male = { 1 = RI_headbr_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1683,9 +1683,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		heidi_01 = {
+		RI_heidi_01 = {
 			index = 169
-			male = { 1 = heidi_01 }
+			male = { 1 = RI_heidi_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1693,9 +1693,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		helage_01 = {
+		RI_helage_01 = {
 			index = 170
-			male = { 1 = helage_01 }
+			male = { 1 = RI_helage_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1703,9 +1703,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		heyak_01 = {
+		RI_heyak_01 = {
 			index = 171
-			male = { 1 = heyak_01 }
+			male = { 1 = RI_heyak_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1713,9 +1713,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		hibisc_01 = {
+		RI_hibisc_01 = {
 			index = 172
-			male = { 1 = hibisc_01 }
+			male = { 1 = RI_hibisc_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1723,9 +1723,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		highmo_01 = {
+		RI_highmo_01 = {
 			index = 173
-			male = { 1 = highmo_01 }
+			male = { 1 = RI_highmo_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1733,9 +1733,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		hmau_01 = {
+		RI_hmau_01 = {
 			index = 174
-			male = { 1 = hmau_01 }
+			male = { 1 = RI_hmau_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1743,9 +1743,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		hodrer_01 = {
+		RI_hodrer_01 = {
 			index = 175
-			male = { 1 = hodrer_01 }
+			male = { 1 = RI_hodrer_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1753,9 +1753,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		horn_01 = {
+		RI_horn_01 = {
 			index = 176
-			male = { 1 = horn_01 }
+			male = { 1 = RI_horn_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1763,9 +1763,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		hpsts_01 = {
+		RI_hpsts_01 = {
 			index = 177
-			male = { 1 = hpsts_01 }
+			male = { 1 = RI_hpsts_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1773,9 +1773,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		hsgma2_01 = {
+		RI_hsgma2_01 = {
 			index = 178
-			male = { 1 = hsgma2_01 }
+			male = { 1 = RI_hsgma2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1783,9 +1783,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		hsguma_01 = {
+		RI_hsguma_01 = {
 			index = 179
-			male = { 1 = hsguma_01 }
+			male = { 1 = RI_hsguma_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1793,9 +1793,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		huang_01 = {
+		RI_huang_01 = {
 			index = 180
-			male = { 1 = huang_01 }
+			male = { 1 = RI_huang_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1803,9 +1803,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		humus_01 = {
+		RI_humus_01 = {
 			index = 181
-			male = { 1 = humus_01 }
+			male = { 1 = RI_humus_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1813,9 +1813,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		iana_01 = {
+		RI_iana_01 = {
 			index = 182
-			male = { 1 = iana_01 }
+			male = { 1 = RI_iana_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1823,9 +1823,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ifrit_01 = {
+		RI_ifrit_01 = {
 			index = 183
-			male = { 1 = ifrit_01 }
+			male = { 1 = RI_ifrit_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1833,9 +1833,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		indigo_01 = {
+		RI_indigo_01 = {
 			index = 184
-			male = { 1 = indigo_01 }
+			male = { 1 = RI_indigo_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1843,9 +1843,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ines_01 = {
+		RI_ines_01 = {
 			index = 185
-			male = { 1 = ines_01 }
+			male = { 1 = RI_ines_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1853,9 +1853,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		inside_01 = {
+		RI_inside_01 = {
 			index = 186
-			male = { 1 = inside_01 }
+			male = { 1 = RI_inside_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1863,9 +1863,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		irene_01 = {
+		RI_irene_01 = {
 			index = 187
-			male = { 1 = irene_01 }
+			male = { 1 = RI_irene_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1873,9 +1873,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		iris_01 = {
+		RI_iris_01 = {
 			index = 188
-			male = { 1 = iris_01 }
+			male = { 1 = RI_iris_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1883,9 +1883,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ironmn_01 = {
+		RI_ironmn_01 = {
 			index = 189
-			male = { 1 = ironmn_01 }
+			male = { 1 = RI_ironmn_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1893,9 +1893,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		jaksel_01 = {
+		RI_jaksel_01 = {
 			index = 190
-			male = { 1 = jaksel_01 }
+			male = { 1 = RI_jaksel_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1903,9 +1903,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		jcinta_01 = {
+		RI_jcinta_01 = {
 			index = 191
-			male = { 1 = jcinta_01 }
+			male = { 1 = RI_jcinta_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1913,9 +1913,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		jesca2_01 = {
+		RI_jesca2_01 = {
 			index = 192
-			male = { 1 = jesca2_01 }
+			male = { 1 = RI_jesca2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1923,9 +1923,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		jesica_01 = {
+		RI_jesica_01 = {
 			index = 193
-			male = { 1 = jesica_01 }
+			male = { 1 = RI_jesica_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1933,9 +1933,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		jnight_01 = {
+		RI_jnight_01 = {
 			index = 194
-			male = { 1 = jnight_01 }
+			male = { 1 = RI_jnight_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1943,9 +1943,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ju_01 = {
+		RI_ju_01 = {
 			index = 195
-			male = { 1 = ju_01 }
+			male = { 1 = RI_ju_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1953,9 +1953,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		judge_01 = {
+		RI_judge_01 = {
 			index = 196
-			male = { 1 = judge_01 }
+			male = { 1 = RI_judge_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1963,9 +1963,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		kafka_01 = {
+		RI_kafka_01 = {
 			index = 197
-			male = { 1 = kafka_01 }
+			male = { 1 = RI_kafka_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1973,9 +1973,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		kaitou_01 = {
+		RI_kaitou_01 = {
 			index = 198
-			male = { 1 = kaitou_01 }
+			male = { 1 = RI_kaitou_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1983,9 +1983,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		kalts2_01 = {
+		RI_kalts2_01 = {
 			index = 199
-			male = { 1 = kalts2_01 }
+			male = { 1 = RI_kalts2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -1993,9 +1993,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		kalts_01 = {
+		RI_kalts_01 = {
 			index = 200
-			male = { 1 = kalts_01 }
+			male = { 1 = RI_kalts_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2003,9 +2003,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		kazema_01 = {
+		RI_kazema_01 = {
 			index = 201
-			male = { 1 = kazema_01 }
+			male = { 1 = RI_kazema_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2013,9 +2013,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		kichi_01 = {
+		RI_kichi_01 = {
 			index = 202
-			male = { 1 = kichi_01 }
+			male = { 1 = RI_kichi_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2023,9 +2023,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		kjera_01 = {
+		RI_kirara_01 = {
 			index = 203
-			male = { 1 = kjera_01 }
+			male = { 1 = RI_kirara_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2033,9 +2033,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		kormr_01 = {
+		RI_kjera_01 = {
 			index = 204
-			male = { 1 = kormr_01 }
+			male = { 1 = RI_kjera_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2043,9 +2043,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		kroos2_01 = {
+		RI_kormr_01 = {
 			index = 205
-			male = { 1 = kroos2_01 }
+			male = { 1 = RI_kormr_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2053,9 +2053,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		kroos_01 = {
+		RI_kroos2_01 = {
 			index = 206
-			male = { 1 = kroos_01 }
+			male = { 1 = RI_kroos2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2063,9 +2063,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		laios_01 = {
+		RI_kroos_01 = {
 			index = 207
-			male = { 1 = laios_01 }
+			male = { 1 = RI_kroos_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2073,9 +2073,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		lasher_01 = {
+		RI_laios_01 = {
 			index = 208
-			male = { 1 = lasher_01 }
+			male = { 1 = RI_laios_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2083,9 +2083,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		lava2_01 = {
+		RI_lasher_01 = {
 			index = 209
-			male = { 1 = lava2_01 }
+			male = { 1 = RI_lasher_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2093,9 +2093,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		lava_01 = {
+		RI_lava2_01 = {
 			index = 210
-			male = { 1 = lava_01 }
+			male = { 1 = RI_lava2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2103,9 +2103,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		leizi2_01 = {
+		RI_lava_01 = {
 			index = 211
-			male = { 1 = leizi2_01 }
+			male = { 1 = RI_lava_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2113,9 +2113,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		leizi_01 = {
+		RI_leizi2_01 = {
 			index = 212
-			male = { 1 = leizi_01 }
+			male = { 1 = RI_leizi2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2123,9 +2123,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		lemuen_01 = {
+		RI_leizi_01 = {
 			index = 213
-			male = { 1 = lemuen_01 }
+			male = { 1 = RI_leizi_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2133,9 +2133,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		lessng_01 = {
+		RI_lemuen_01 = {
 			index = 214
-			male = { 1 = lessng_01 }
+			male = { 1 = RI_lemuen_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2143,9 +2143,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		leto_01 = {
+		RI_lessng_01 = {
 			index = 215
-			male = { 1 = leto_01 }
+			male = { 1 = RI_lessng_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2153,9 +2153,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		liesel_01 = {
+		RI_leto_01 = {
 			index = 216
-			male = { 1 = liesel_01 }
+			male = { 1 = RI_leto_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2163,9 +2163,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		lin_01 = {
+		RI_liesel_01 = {
 			index = 217
-			male = { 1 = lin_01 }
+			male = { 1 = RI_liesel_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2173,9 +2173,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ling_01 = {
+		RI_lin_01 = {
 			index = 218
-			male = { 1 = ling_01 }
+			male = { 1 = RI_lin_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2183,9 +2183,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		lionhd_01 = {
+		RI_ling_01 = {
 			index = 219
-			male = { 1 = lionhd_01 }
+			male = { 1 = RI_ling_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2193,9 +2193,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		lisa_01 = {
+		RI_lionhd_01 = {
 			index = 220
-			male = { 1 = lisa_01 }
+			male = { 1 = RI_lionhd_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2203,9 +2203,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		liskam_01 = {
+		RI_lisa_01 = {
 			index = 221
-			male = { 1 = liskam_01 }
+			male = { 1 = RI_lisa_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2213,9 +2213,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		lmlee_01 = {
+		RI_liskam_01 = {
 			index = 222
-			male = { 1 = lmlee_01 }
+			male = { 1 = RI_liskam_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2223,9 +2223,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		logos_01 = {
+		RI_lmlee_01 = {
 			index = 223
-			male = { 1 = logos_01 }
+			male = { 1 = RI_lmlee_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2233,9 +2233,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		lolxh_01 = {
+		RI_logos_01 = {
 			index = 224
-			male = { 1 = lolxh_01 }
+			male = { 1 = RI_logos_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2243,9 +2243,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		lumen_01 = {
+		RI_lolxh_01 = {
 			index = 225
-			male = { 1 = lumen_01 }
+			male = { 1 = RI_lolxh_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2253,9 +2253,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		lunacu_01 = {
+		RI_lumen_01 = {
 			index = 226
-			male = { 1 = lunacu_01 }
+			male = { 1 = RI_lumen_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2263,9 +2263,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		luton_01 = {
+		RI_lunacu_01 = {
 			index = 227
-			male = { 1 = luton_01 }
+			male = { 1 = RI_lunacu_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2273,9 +2273,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		makiri_01 = {
+		RI_luton_01 = {
 			index = 228
-			male = { 1 = makiri_01 }
+			male = { 1 = RI_luton_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2283,9 +2283,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		makoto_01 = {
+		RI_makiri_01 = {
 			index = 229
-			male = { 1 = makoto_01 }
+			male = { 1 = RI_makiri_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2293,9 +2293,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		malist_01 = {
+		RI_makoto_01 = {
 			index = 230
-			male = { 1 = malist_01 }
+			male = { 1 = RI_makoto_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2303,9 +2303,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		mantic_01 = {
+		RI_malist_01 = {
 			index = 231
-			male = { 1 = mantic_01 }
+			male = { 1 = RI_malist_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2313,9 +2313,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		mantra_01 = {
+		RI_mantic_01 = {
 			index = 232
-			male = { 1 = mantra_01 }
+			male = { 1 = RI_mantic_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2323,9 +2323,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		marcil_01 = {
+		RI_mantra_01 = {
 			index = 233
-			male = { 1 = marcil_01 }
+			male = { 1 = RI_mantra_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2333,9 +2333,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		mberry_01 = {
+		RI_marcil_01 = {
 			index = 234
-			male = { 1 = mberry_01 }
+			male = { 1 = RI_marcil_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2343,9 +2343,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		mcnist_01 = {
+		RI_mberry_01 = {
 			index = 235
-			male = { 1 = mcnist_01 }
+			male = { 1 = RI_mberry_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2353,9 +2353,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		medic2_01 = {
+		RI_mcnist_01 = {
 			index = 236
-			male = { 1 = medic2_01 }
+			male = { 1 = RI_mcnist_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2363,9 +2363,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		melan_01 = {
+		RI_medic2_01 = {
 			index = 237
-			male = { 1 = melan_01 }
+			male = { 1 = RI_medic2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2373,9 +2373,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		melnte_01 = {
+		RI_melan_01 = {
 			index = 238
-			male = { 1 = melnte_01 }
+			male = { 1 = RI_melan_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2383,9 +2383,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		meteo_01 = {
+		RI_melnte_01 = {
 			index = 239
-			male = { 1 = meteo_01 }
+			male = { 1 = RI_melnte_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2393,9 +2393,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		mgllan_01 = {
+		RI_meteo_01 = {
 			index = 240
-			male = { 1 = mgllan_01 }
+			male = { 1 = RI_meteo_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2403,9 +2403,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		midn_01 = {
+		RI_mgllan_01 = {
 			index = 241
-			male = { 1 = midn_01 }
+			male = { 1 = RI_mgllan_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2413,9 +2413,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		milu_01 = {
+		RI_midn_01 = {
 			index = 242
-			male = { 1 = milu_01 }
+			male = { 1 = RI_midn_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2423,9 +2423,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		mint_01 = {
+		RI_milu_01 = {
 			index = 243
-			male = { 1 = mint_01 }
+			male = { 1 = RI_milu_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2433,9 +2433,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		mitm_01 = {
+		RI_mint_01 = {
 			index = 244
-			male = { 1 = mitm_01 }
+			male = { 1 = RI_mint_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2443,9 +2443,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		mizuki_01 = {
+		RI_mitm_01 = {
 			index = 245
-			male = { 1 = mizuki_01 }
+			male = { 1 = RI_mitm_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2453,9 +2453,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		mlynar_01 = {
+		RI_mizuki_01 = {
 			index = 246
-			male = { 1 = mlynar_01 }
+			male = { 1 = RI_mizuki_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2463,9 +2463,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		mlyss_01 = {
+		RI_mlynar_01 = {
 			index = 247
-			male = { 1 = mlyss_01 }
+			male = { 1 = RI_mlynar_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2473,9 +2473,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		mm_01 = {
+		RI_mlyss_01 = {
 			index = 248
-			male = { 1 = mm_01 }
+			male = { 1 = RI_mlyss_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2483,9 +2483,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		moeshd_01 = {
+		RI_mm_01 = {
 			index = 249
-			male = { 1 = moeshd_01 }
+			male = { 1 = RI_mm_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2493,9 +2493,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		monstr_01 = {
+		RI_moeshd_01 = {
 			index = 250
-			male = { 1 = monstr_01 }
+			male = { 1 = RI_moeshd_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2503,9 +2503,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		morgan_01 = {
+		RI_monstr_01 = {
 			index = 251
-			male = { 1 = morgan_01 }
+			male = { 1 = RI_monstr_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2513,9 +2513,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		mortis_01 = {
+		RI_morgan_01 = {
 			index = 252
-			male = { 1 = mortis_01 }
+			male = { 1 = RI_morgan_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2523,9 +2523,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		mostma_01 = {
+		RI_mortis_01 = {
 			index = 253
-			male = { 1 = mostma_01 }
+			male = { 1 = RI_mortis_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2533,9 +2533,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		mudrok_01 = {
+		RI_mostma_01 = {
 			index = 254
-			male = { 1 = mudrok_01 }
+			male = { 1 = RI_mostma_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2543,9 +2543,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		myrrh_01 = {
+		RI_mudrok_01 = {
 			index = 255
-			male = { 1 = myrrh_01 }
+			male = { 1 = RI_mudrok_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2558,9 +2558,9 @@ accessory_genes = {
 		gene_RI_blank_2 = {
 			index = 0
 		}
-		myrtle_01 = {
+		RI_myrrh_01 = {
 			index = 1
-			male = { 1 = myrtle_01 }
+			male = { 1 = RI_myrrh_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2568,9 +2568,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		narant_01 = {
+		RI_myrtle_01 = {
 			index = 2
-			male = { 1 = narant_01 }
+			male = { 1 = RI_myrtle_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2578,9 +2578,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		nasti_01 = {
+		RI_narant_01 = {
 			index = 3
-			male = { 1 = nasti_01 }
+			male = { 1 = RI_narant_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2588,9 +2588,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		nblade_01 = {
+		RI_nasti_01 = {
 			index = 4
-			male = { 1 = nblade_01 }
+			male = { 1 = RI_nasti_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2598,9 +2598,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ncdeer_01 = {
+		RI_nblade_01 = {
 			index = 5
-			male = { 1 = ncdeer_01 }
+			male = { 1 = RI_nblade_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2608,9 +2608,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		nearl2_01 = {
+		RI_ncdeer_01 = {
 			index = 6
-			male = { 1 = nearl2_01 }
+			male = { 1 = RI_ncdeer_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2618,9 +2618,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		nearl_01 = {
+		RI_nearl2_01 = {
 			index = 7
-			male = { 1 = nearl_01 }
+			male = { 1 = RI_nearl2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2628,9 +2628,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		necras_01 = {
+		RI_nearl_01 = {
 			index = 8
-			male = { 1 = necras_01 }
+			male = { 1 = RI_nearl_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2638,9 +2638,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		nian_01 = {
+		RI_necras_01 = {
 			index = 9
-			male = { 1 = nian_01 }
+			male = { 1 = RI_necras_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2648,9 +2648,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		nightm_01 = {
+		RI_nian_01 = {
 			index = 10
-			male = { 1 = nightm_01 }
+			male = { 1 = RI_nian_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2658,9 +2658,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		nights_01 = {
+		RI_nightm_01 = {
 			index = 11
-			male = { 1 = nights_01 }
+			male = { 1 = RI_nightm_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2668,9 +2668,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		noirc2_01 = {
+		RI_nights_01 = {
 			index = 12
-			male = { 1 = noirc2_01 }
+			male = { 1 = RI_nights_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2678,9 +2678,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		noirc_01 = {
+		RI_noirc2_01 = {
 			index = 13
-			male = { 1 = noirc_01 }
+			male = { 1 = RI_noirc2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2688,9 +2688,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		nothin_01 = {
+		RI_noirc_01 = {
 			index = 14
-			male = { 1 = nothin_01 }
+			male = { 1 = RI_noirc_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2698,9 +2698,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		nowell_01 = {
+		RI_nothin_01 = {
 			index = 15
-			male = { 1 = nowell_01 }
+			male = { 1 = RI_nothin_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2708,9 +2708,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		nymph_01 = {
+		RI_nowell_01 = {
 			index = 16
-			male = { 1 = nymph_01 }
+			male = { 1 = RI_nowell_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2718,9 +2718,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		oblvns_01 = {
+		RI_nymph_01 = {
 			index = 17
-			male = { 1 = oblvns_01 }
+			male = { 1 = RI_nymph_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2728,9 +2728,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		odda_01 = {
+		RI_oblvns_01 = {
 			index = 18
-			male = { 1 = odda_01 }
+			male = { 1 = RI_oblvns_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2738,9 +2738,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		orchd2_01 = {
+		RI_odda_01 = {
 			index = 19
-			male = { 1 = orchd2_01 }
+			male = { 1 = RI_odda_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2748,9 +2748,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		orchid_01 = {
+		RI_orchd2_01 = {
 			index = 20
-			male = { 1 = orchid_01 }
+			male = { 1 = RI_orchd2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2758,9 +2758,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		otter_01 = {
+		RI_orchid_01 = {
 			index = 21
-			male = { 1 = otter_01 }
+			male = { 1 = RI_orchid_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2768,9 +2768,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		palico_01 = {
+		RI_otter_01 = {
 			index = 22
-			male = { 1 = palico_01 }
+			male = { 1 = RI_otter_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2778,9 +2778,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		pallas_01 = {
+		RI_palico_01 = {
 			index = 23
-			male = { 1 = pallas_01 }
+			male = { 1 = RI_palico_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2788,9 +2788,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		panda_01 = {
+		RI_pallas_01 = {
 			index = 24
-			male = { 1 = panda_01 }
+			male = { 1 = RI_pallas_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2798,9 +2798,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		papyrs_01 = {
+		RI_panda_01 = {
 			index = 25
-			male = { 1 = papyrs_01 }
+			male = { 1 = RI_panda_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2808,9 +2808,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		pasngr_01 = {
+		RI_papyrs_01 = {
 			index = 26
-			male = { 1 = pasngr_01 }
+			male = { 1 = RI_papyrs_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2818,9 +2818,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		peacok_01 = {
+		RI_pasngr_01 = {
 			index = 27
-			male = { 1 = peacok_01 }
+			male = { 1 = RI_pasngr_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2828,9 +2828,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		pedro_01 = {
+		RI_peacok_01 = {
 			index = 28
-			male = { 1 = pedro_01 }
+			male = { 1 = RI_peacok_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2838,9 +2838,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		pepe_01 = {
+		RI_pedro_01 = {
 			index = 29
-			male = { 1 = pepe_01 }
+			male = { 1 = RI_pedro_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2848,9 +2848,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		peper_01 = {
+		RI_pepe_01 = {
 			index = 30
-			male = { 1 = peper_01 }
+			male = { 1 = RI_pepe_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2858,9 +2858,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		phatm2_01 = {
+		RI_peper_01 = {
 			index = 31
-			male = { 1 = phatm2_01 }
+			male = { 1 = RI_peper_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2868,9 +2868,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		phatom_01 = {
+		RI_phatm2_01 = {
 			index = 32
-			male = { 1 = phatom_01 }
+			male = { 1 = RI_phatm2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2878,9 +2878,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		phenxi_01 = {
+		RI_phatom_01 = {
 			index = 33
-			male = { 1 = phenxi_01 }
+			male = { 1 = RI_phatom_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2888,9 +2888,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		philae_01 = {
+		RI_phenxi_01 = {
 			index = 34
-			male = { 1 = philae_01 }
+			male = { 1 = RI_phenxi_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2898,9 +2898,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		phonor_01 = {
+		RI_philae_01 = {
 			index = 35
-			male = { 1 = phonor_01 }
+			male = { 1 = RI_philae_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2908,9 +2908,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		pianst_01 = {
+		RI_phonor_01 = {
 			index = 36
-			male = { 1 = pianst_01 }
+			male = { 1 = RI_phonor_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2918,9 +2918,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		pinecn_01 = {
+		RI_pianst_01 = {
 			index = 37
-			male = { 1 = pinecn_01 }
+			male = { 1 = RI_pianst_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2928,9 +2928,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		platnm_01 = {
+		RI_pinecn_01 = {
 			index = 38
-			male = { 1 = platnm_01 }
+			male = { 1 = RI_pinecn_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2938,9 +2938,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		plosis_01 = {
+		RI_platnm_01 = {
 			index = 39
-			male = { 1 = plosis_01 }
+			male = { 1 = RI_platnm_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2948,9 +2948,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		poca_01 = {
+		RI_plosis_01 = {
 			index = 40
-			male = { 1 = poca_01 }
+			male = { 1 = RI_plosis_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2958,9 +2958,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		podego_01 = {
+		RI_poca_01 = {
 			index = 41
-			male = { 1 = podego_01 }
+			male = { 1 = RI_poca_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2968,9 +2968,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		popka_01 = {
+		RI_podego_01 = {
 			index = 42
-			male = { 1 = popka_01 }
+			male = { 1 = RI_podego_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2978,9 +2978,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		prove_01 = {
+		RI_popka_01 = {
 			index = 43
-			male = { 1 = prove_01 }
+			male = { 1 = RI_popka_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2988,9 +2988,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		provs_01 = {
+		RI_prove_01 = {
 			index = 44
-			male = { 1 = provs_01 }
+			male = { 1 = RI_prove_01 }
 			female = male
 			boy = male
 			girl = male
@@ -2998,9 +2998,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		pudd_01 = {
+		RI_provs_01 = {
 			index = 45
-			male = { 1 = pudd_01 }
+			male = { 1 = RI_provs_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3008,9 +3008,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		puzzle_01 = {
+		RI_pudd_01 = {
 			index = 46
-			male = { 1 = puzzle_01 }
+			male = { 1 = RI_pudd_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3018,9 +3018,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		qanik_01 = {
+		RI_puzzle_01 = {
 			index = 47
-			male = { 1 = qanik_01 }
+			male = { 1 = RI_puzzle_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3028,9 +3028,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		qiubai_01 = {
+		RI_qanik_01 = {
 			index = 48
-			male = { 1 = qiubai_01 }
+			male = { 1 = RI_qanik_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3038,9 +3038,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		quartz_01 = {
+		RI_qiubai_01 = {
 			index = 49
-			male = { 1 = quartz_01 }
+			male = { 1 = RI_qiubai_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3048,9 +3048,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		quercu_01 = {
+		RI_quartz_01 = {
 			index = 50
-			male = { 1 = quercu_01 }
+			male = { 1 = RI_quartz_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3058,9 +3058,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		radian_01 = {
+		RI_quercu_01 = {
 			index = 51
-			male = { 1 = radian_01 }
+			male = { 1 = RI_quercu_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3068,9 +3068,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		rang_01 = {
+		RI_radian_01 = {
 			index = 52
-			male = { 1 = rang_01 }
+			male = { 1 = RI_radian_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3078,9 +3078,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ray_01 = {
+		RI_rang_01 = {
 			index = 53
-			male = { 1 = ray_01 }
+			male = { 1 = RI_rang_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3088,9 +3088,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		rdoc_01 = {
+		RI_ray_01 = {
 			index = 54
-			male = { 1 = rdoc_01 }
+			male = { 1 = RI_ray_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3098,9 +3098,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		reckpr_01 = {
+		RI_rdoc_01 = {
 			index = 55
-			male = { 1 = reckpr_01 }
+			male = { 1 = RI_rdoc_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3108,9 +3108,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		red_01 = {
+		RI_reckpr_01 = {
 			index = 56
-			male = { 1 = red_01 }
+			male = { 1 = RI_reckpr_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3118,9 +3118,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		reed2_01 = {
+		RI_red_01 = {
 			index = 57
-			male = { 1 = reed2_01 }
+			male = { 1 = RI_red_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3128,9 +3128,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		rfalcn_01 = {
+		RI_reed2_01 = {
 			index = 58
-			male = { 1 = rfalcn_01 }
+			male = { 1 = RI_reed2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3138,9 +3138,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		rfrost_01 = {
+		RI_rfalcn_01 = {
 			index = 59
-			male = { 1 = rfrost_01 }
+			male = { 1 = RI_rfalcn_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3148,9 +3148,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		rikirara_01 = {
+		RI_rfrost_01 = {
 			index = 60
-			male = { 1 = rikirara_01 }
+			male = { 1 = RI_rfrost_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3158,9 +3158,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		rmixer_01 = {
+		RI_rmixer_01 = {
 			index = 61
-			male = { 1 = rmixer_01 }
+			male = { 1 = RI_rmixer_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3168,9 +3168,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		robin_01 = {
+		RI_robin_01 = {
 			index = 62
-			male = { 1 = robin_01 }
+			male = { 1 = RI_robin_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3178,9 +3178,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		robrta_01 = {
+		RI_robrta_01 = {
 			index = 63
-			male = { 1 = robrta_01 }
+			male = { 1 = RI_robrta_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3188,9 +3188,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		rockr_01 = {
+		RI_rockr_01 = {
 			index = 64
-			male = { 1 = rockr_01 }
+			male = { 1 = RI_rockr_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3198,9 +3198,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		rope_01 = {
+		RI_rope_01 = {
 			index = 65
-			male = { 1 = rope_01 }
+			male = { 1 = RI_rope_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3208,9 +3208,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		rosesa_01 = {
+		RI_rosesa_01 = {
 			index = 66
-			male = { 1 = rosesa_01 }
+			male = { 1 = RI_rosesa_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3218,9 +3218,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		rosmon_01 = {
+		RI_rosmon_01 = {
 			index = 67
-			male = { 1 = rosmon_01 }
+			male = { 1 = RI_rosmon_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3228,9 +3228,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		saga_01 = {
+		RI_saga_01 = {
 			index = 68
-			male = { 1 = saga_01 }
+			male = { 1 = RI_saga_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3238,9 +3238,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		savage_01 = {
+		RI_savage_01 = {
 			index = 69
-			male = { 1 = savage_01 }
+			male = { 1 = RI_savage_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3248,9 +3248,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		sbell2_01 = {
+		RI_sbell2_01 = {
 			index = 70
-			male = { 1 = sbell2_01 }
+			male = { 1 = RI_sbell2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3258,9 +3258,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		scave_01 = {
+		RI_scave_01 = {
 			index = 71
-			male = { 1 = scave_01 }
+			male = { 1 = RI_scave_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3268,9 +3268,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		sddrag_01 = {
+		RI_sddrag_01 = {
 			index = 72
-			male = { 1 = sddrag_01 }
+			male = { 1 = RI_sddrag_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3278,9 +3278,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		sensi_01 = {
+		RI_sensi_01 = {
 			index = 73
-			male = { 1 = sensi_01 }
+			male = { 1 = RI_sensi_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3288,9 +3288,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		serum_01 = {
+		RI_serum_01 = {
 			index = 74
-			male = { 1 = serum_01 }
+			male = { 1 = RI_serum_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3298,9 +3298,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		sesa_01 = {
+		RI_sesa_01 = {
 			index = 75
-			male = { 1 = sesa_01 }
+			male = { 1 = RI_sesa_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3308,9 +3308,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		shining_01 = {
+		RI_shining_01 = {
 			index = 76
-			male = { 1 = shining_01 }
+			male = { 1 = RI_shining_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3318,9 +3318,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		shotst_01 = {
+		RI_shotst_01 = {
 			index = 77
-			male = { 1 = shotst_01 }
+			male = { 1 = RI_shotst_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3328,9 +3328,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		shu_01 = {
+		RI_shu_01 = {
 			index = 78
-			male = { 1 = shu_01 }
+			male = { 1 = RI_shu_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3338,9 +3338,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		shwaz_01 = {
+		RI_shwaz_01 = {
 			index = 79
-			male = { 1 = shwaz_01 }
+			male = { 1 = RI_shwaz_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3348,9 +3348,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		sidero_01 = {
+		RI_sidero_01 = {
 			index = 80
-			male = { 1 = sidero_01 }
+			male = { 1 = RI_sidero_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3358,9 +3358,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		siege2_01 = {
+		RI_siege2_01 = {
 			index = 81
-			male = { 1 = siege2_01 }
+			male = { 1 = RI_siege2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3368,9 +3368,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		siege_01 = {
+		RI_siege_01 = {
 			index = 82
-			male = { 1 = siege_01 }
+			male = { 1 = RI_siege_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3378,9 +3378,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		silent_01 = {
+		RI_silent_01 = {
 			index = 83
-			male = { 1 = silent_01 }
+			male = { 1 = RI_silent_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3388,9 +3388,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		skadi2_01 = {
+		RI_skadi2_01 = {
 			index = 84
-			male = { 1 = skadi2_01 }
+			male = { 1 = RI_skadi2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3398,9 +3398,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		skadi_01 = {
+		RI_skadi_01 = {
 			index = 85
-			male = { 1 = skadi_01 }
+			male = { 1 = RI_skadi_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3408,9 +3408,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		skfire_01 = {
+		RI_skfire_01 = {
 			index = 86
-			male = { 1 = skfire_01 }
+			male = { 1 = RI_skfire_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3418,9 +3418,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		skgoat_01 = {
+		RI_skgoat_01 = {
 			index = 87
-			male = { 1 = skgoat_01 }
+			male = { 1 = RI_skgoat_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3428,9 +3428,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		skybx_01 = {
+		RI_skybx_01 = {
 			index = 88
-			male = { 1 = skybx_01 }
+			male = { 1 = RI_skybx_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3438,9 +3438,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		slbell_01 = {
+		RI_slbell_01 = {
 			index = 89
-			male = { 1 = slbell_01 }
+			male = { 1 = RI_slbell_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3448,9 +3448,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		slchan_01 = {
+		RI_slchan_01 = {
 			index = 90
-			male = { 1 = slchan_01 }
+			male = { 1 = RI_slchan_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3458,9 +3458,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		sleach_01 = {
+		RI_sleach_01 = {
 			index = 91
-			male = { 1 = sleach_01 }
+			male = { 1 = RI_sleach_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3468,9 +3468,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		slent2_01 = {
+		RI_slent2_01 = {
 			index = 92
-			male = { 1 = slent2_01 }
+			male = { 1 = RI_slent2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3478,9 +3478,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		snakek_01 = {
+		RI_snakek_01 = {
 			index = 93
-			male = { 1 = snakek_01 }
+			male = { 1 = RI_snakek_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3488,9 +3488,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		snhunt_01 = {
+		RI_snhunt_01 = {
 			index = 94
-			male = { 1 = snhunt_01 }
+			male = { 1 = RI_snhunt_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3498,9 +3498,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		snsant_01 = {
+		RI_snsant_01 = {
 			index = 95
-			male = { 1 = snsant_01 }
+			male = { 1 = RI_snsant_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3508,9 +3508,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		sntlla_01 = {
+		RI_sntlla_01 = {
 			index = 96
-			male = { 1 = sntlla_01 }
+			male = { 1 = RI_sntlla_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3518,9 +3518,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		sophia_01 = {
+		RI_sophia_01 = {
 			index = 97
-			male = { 1 = sophia_01 }
+			male = { 1 = RI_sophia_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3528,9 +3528,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		sora_01 = {
+		RI_sora_01 = {
 			index = 98
-			male = { 1 = sora_01 }
+			male = { 1 = RI_sora_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3538,9 +3538,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		spikes_01 = {
+		RI_spikes_01 = {
 			index = 99
-			male = { 1 = spikes_01 }
+			male = { 1 = RI_spikes_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3548,9 +3548,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		spot_01 = {
+		RI_spot_01 = {
 			index = 100
-			male = { 1 = spot_01 }
+			male = { 1 = RI_spot_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3558,9 +3558,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		spuria_01 = {
+		RI_spuria_01 = {
 			index = 101
-			male = { 1 = spuria_01 }
+			male = { 1 = RI_spuria_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3568,9 +3568,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		sqrrel_01 = {
+		RI_sqrrel_01 = {
 			index = 102
-			male = { 1 = sqrrel_01 }
+			male = { 1 = RI_sqrrel_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3578,9 +3578,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		strong_01 = {
+		RI_strong_01 = {
 			index = 103
-			male = { 1 = strong_01 }
+			male = { 1 = RI_strong_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3588,9 +3588,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		stward_01 = {
+		RI_stward_01 = {
 			index = 104
-			male = { 1 = stward_01 }
+			male = { 1 = RI_stward_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3598,9 +3598,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		sunbr_01 = {
+		RI_sunbr_01 = {
 			index = 105
-			male = { 1 = sunbr_01 }
+			male = { 1 = RI_sunbr_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3608,9 +3608,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		surfer_01 = {
+		RI_surfer_01 = {
 			index = 106
-			male = { 1 = surfer_01 }
+			male = { 1 = RI_surfer_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3618,9 +3618,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		surtr_01 = {
+		RI_surtr_01 = {
 			index = 107
-			male = { 1 = surtr_01 }
+			male = { 1 = RI_surtr_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3628,9 +3628,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		susuro_01 = {
+		RI_susuro_01 = {
 			index = 108
-			male = { 1 = susuro_01 }
+			male = { 1 = RI_susuro_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3638,9 +3638,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		svash2_01 = {
+		RI_svash2_01 = {
 			index = 109
-			male = { 1 = svash2_01 }
+			male = { 1 = RI_svash2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3648,9 +3648,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		svrash_01 = {
+		RI_svrash_01 = {
 			index = 110
-			male = { 1 = svrash_01 }
+			male = { 1 = RI_svrash_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3658,9 +3658,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		swire2_01 = {
+		RI_swire2_01 = {
 			index = 111
-			male = { 1 = swire2_01 }
+			male = { 1 = RI_swire2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3668,9 +3668,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		swire_01 = {
+		RI_swire_01 = {
 			index = 112
-			male = { 1 = swire_01 }
+			male = { 1 = RI_swire_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3678,9 +3678,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		swllow_01 = {
+		RI_swllow_01 = {
 			index = 113
-			male = { 1 = swllow_01 }
+			male = { 1 = RI_swllow_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3688,9 +3688,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		tachak_01 = {
+		RI_tachak_01 = {
 			index = 114
-			male = { 1 = tachak_01 }
+			male = { 1 = RI_tachak_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3698,9 +3698,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		takila_01 = {
+		RI_takila_01 = {
 			index = 115
-			male = { 1 = takila_01 }
+			male = { 1 = RI_takila_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3708,9 +3708,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		talr_01 = {
+		RI_talr_01 = {
 			index = 116
-			male = { 1 = talr_01 }
+			male = { 1 = RI_talr_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3718,9 +3718,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		tanya_01 = {
+		RI_tanya_01 = {
 			index = 117
-			male = { 1 = tanya_01 }
+			male = { 1 = RI_tanya_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3728,9 +3728,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		taraxa_01 = {
+		RI_taraxa_01 = {
 			index = 118
-			male = { 1 = taraxa_01 }
+			male = { 1 = RI_taraxa_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3738,9 +3738,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		tecno_01 = {
+		RI_tecno_01 = {
 			index = 119
-			male = { 1 = tecno_01 }
+			male = { 1 = RI_tecno_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3748,9 +3748,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		texas2_01 = {
+		RI_texas2_01 = {
 			index = 120
-			male = { 1 = texas2_01 }
+			male = { 1 = RI_texas2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3758,9 +3758,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		texas_01 = {
+		RI_texas_01 = {
 			index = 121
-			male = { 1 = texas_01 }
+			male = { 1 = RI_texas_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3768,9 +3768,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		therex_01 = {
+		RI_therex_01 = {
 			index = 122
-			male = { 1 = therex_01 }
+			male = { 1 = RI_therex_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3778,9 +3778,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		thorn2_01 = {
+		RI_thorn2_01 = {
 			index = 123
-			male = { 1 = thorn2_01 }
+			male = { 1 = RI_thorn2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3788,9 +3788,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		thorns_01 = {
+		RI_thorns_01 = {
 			index = 124
-			male = { 1 = thorns_01 }
+			male = { 1 = RI_thorns_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3798,9 +3798,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		threye_01 = {
+		RI_threye_01 = {
 			index = 125
-			male = { 1 = threye_01 }
+			male = { 1 = RI_threye_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3808,9 +3808,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		thumpy_01 = {
+		RI_thumpy_01 = {
 			index = 126
-			male = { 1 = thumpy_01 }
+			male = { 1 = RI_thumpy_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3818,9 +3818,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		tiger_01 = {
+		RI_tiger_01 = {
 			index = 127
-			male = { 1 = tiger_01 }
+			male = { 1 = RI_tiger_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3828,9 +3828,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		tinman_01 = {
+		RI_tinman_01 = {
 			index = 128
-			male = { 1 = tinman_01 }
+			male = { 1 = RI_tinman_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3838,9 +3838,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		tippi_01 = {
+		RI_tippi_01 = {
 			index = 129
-			male = { 1 = tippi_01 }
+			male = { 1 = RI_tippi_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3848,9 +3848,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		titi_01 = {
+		RI_titi_01 = {
 			index = 130
-			male = { 1 = titi_01 }
+			male = { 1 = RI_titi_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3858,9 +3858,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		tknogi_01 = {
+		RI_tknogi_01 = {
 			index = 131
-			male = { 1 = tknogi_01 }
+			male = { 1 = RI_tknogi_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3868,9 +3868,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		tmoris_01 = {
+		RI_tmoris_01 = {
 			index = 132
-			male = { 1 = tmoris_01 }
+			male = { 1 = RI_tmoris_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3878,9 +3878,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		tmslot_01 = {
+		RI_tmslot_01 = {
 			index = 133
-			male = { 1 = tmslot_01 }
+			male = { 1 = RI_tmslot_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3888,9 +3888,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		toddi_01 = {
+		RI_toddi_01 = {
 			index = 134
-			male = { 1 = toddi_01 }
+			male = { 1 = RI_toddi_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3898,9 +3898,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		tomimi_01 = {
+		RI_tomimi_01 = {
 			index = 135
-			male = { 1 = tomimi_01 }
+			male = { 1 = RI_tomimi_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3908,9 +3908,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		totter_01 = {
+		RI_totter_01 = {
 			index = 136
-			male = { 1 = totter_01 }
+			male = { 1 = RI_totter_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3918,9 +3918,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		turdus_01 = {
+		RI_turdus_01 = {
 			index = 137
-			male = { 1 = turdus_01 }
+			male = { 1 = RI_turdus_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3928,9 +3928,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		tuye_01 = {
+		RI_tuye_01 = {
 			index = 138
-			male = { 1 = tuye_01 }
+			male = { 1 = RI_tuye_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3938,9 +3938,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		typhon_01 = {
+		RI_typhon_01 = {
 			index = 139
-			male = { 1 = typhon_01 }
+			male = { 1 = RI_typhon_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3948,9 +3948,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		udflow_01 = {
+		RI_udflow_01 = {
 			index = 140
-			male = { 1 = udflow_01 }
+			male = { 1 = RI_udflow_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3958,9 +3958,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ulika_01 = {
+		RI_ulika_01 = {
 			index = 141
-			male = { 1 = ulika_01 }
+			male = { 1 = RI_ulika_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3968,9 +3968,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		ulpia_01 = {
+		RI_ulpia_01 = {
 			index = 142
-			male = { 1 = ulpia_01 }
+			male = { 1 = RI_ulpia_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3978,9 +3978,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		utage_01 = {
+		RI_utage_01 = {
 			index = 143
-			male = { 1 = utage_01 }
+			male = { 1 = RI_utage_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3988,9 +3988,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		varkis_01 = {
+		RI_varkis_01 = {
 			index = 144
-			male = { 1 = varkis_01 }
+			male = { 1 = RI_varkis_01 }
 			female = male
 			boy = male
 			girl = male
@@ -3998,9 +3998,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		veen_01 = {
+		RI_veen_01 = {
 			index = 145
-			male = { 1 = veen_01 }
+			male = { 1 = RI_veen_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4008,9 +4008,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		vendla_01 = {
+		RI_vendla_01 = {
 			index = 146
-			male = { 1 = vendla_01 }
+			male = { 1 = RI_vendla_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4018,9 +4018,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		vigil_01 = {
+		RI_vigil_01 = {
 			index = 147
-			male = { 1 = vigil_01 }
+			male = { 1 = RI_vigil_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4028,9 +4028,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		vigna_01 = {
+		RI_vigna_01 = {
 			index = 148
-			male = { 1 = vigna_01 }
+			male = { 1 = RI_vigna_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4038,9 +4038,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		vodfox_01 = {
+		RI_vodfox_01 = {
 			index = 149
-			male = { 1 = vodfox_01 }
+			male = { 1 = RI_vodfox_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4048,9 +4048,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		vrdant_01 = {
+		RI_vrdant_01 = {
 			index = 150
-			male = { 1 = vrdant_01 }
+			male = { 1 = RI_vrdant_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4058,9 +4058,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		vulpis_01 = {
+		RI_vulpis_01 = {
 			index = 151
-			male = { 1 = vulpis_01 }
+			male = { 1 = RI_vulpis_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4068,9 +4068,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		vvana_01 = {
+		RI_vvana_01 = {
 			index = 152
-			male = { 1 = vvana_01 }
+			male = { 1 = RI_vvana_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4078,9 +4078,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		waaifu_01 = {
+		RI_waaifu_01 = {
 			index = 153
-			male = { 1 = waaifu_01 }
+			male = { 1 = RI_waaifu_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4088,9 +4088,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		wang_01 = {
+		RI_wang_01 = {
 			index = 154
-			male = { 1 = wang_01 }
+			male = { 1 = RI_wang_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4098,9 +4098,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		wanqin_01 = {
+		RI_wanqin_01 = {
 			index = 155
-			male = { 1 = wanqin_01 }
+			male = { 1 = RI_wanqin_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4108,9 +4108,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		warmy_01 = {
+		RI_warmy_01 = {
 			index = 156
-			male = { 1 = warmy_01 }
+			male = { 1 = RI_warmy_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4118,9 +4118,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		weedy_01 = {
+		RI_weedy_01 = {
 			index = 157
-			male = { 1 = weedy_01 }
+			male = { 1 = RI_weedy_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4128,9 +4128,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		whispr_01 = {
+		RI_whispr_01 = {
 			index = 158
-			male = { 1 = whispr_01 }
+			male = { 1 = RI_whispr_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4138,9 +4138,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		whitew_01 = {
+		RI_whitew_01 = {
 			index = 159
-			male = { 1 = whitew_01 }
+			male = { 1 = RI_whitew_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4148,9 +4148,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		whitw2_01 = {
+		RI_whitw2_01 = {
 			index = 160
-			male = { 1 = whitw2_01 }
+			male = { 1 = RI_whitw2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4158,9 +4158,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		wildmn_01 = {
+		RI_wildmn_01 = {
 			index = 161
-			male = { 1 = wildmn_01 }
+			male = { 1 = RI_wildmn_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4168,9 +4168,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		windft_01 = {
+		RI_windft_01 = {
 			index = 162
-			male = { 1 = windft_01 }
+			male = { 1 = RI_windft_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4178,9 +4178,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		wintim_01 = {
+		RI_wintim_01 = {
 			index = 163
-			male = { 1 = wintim_01 }
+			male = { 1 = RI_wintim_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4188,9 +4188,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		wisdel_01 = {
+		RI_wisdel_01 = {
 			index = 164
-			male = { 1 = wisdel_01 }
+			male = { 1 = RI_wisdel_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4198,9 +4198,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		wscoot_01 = {
+		RI_wscoot_01 = {
 			index = 165
-			male = { 1 = wscoot_01 }
+			male = { 1 = RI_wscoot_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4208,9 +4208,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		wulfen_01 = {
+		RI_wulfen_01 = {
 			index = 166
-			male = { 1 = wulfen_01 }
+			male = { 1 = RI_wulfen_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4218,9 +4218,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		wyvern_01 = {
+		RI_wyvern_01 = {
 			index = 167
-			male = { 1 = wyvern_01 }
+			male = { 1 = RI_wyvern_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4228,9 +4228,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		xingzh_01 = {
+		RI_xingzh_01 = {
 			index = 168
-			male = { 1 = xingzh_01 }
+			male = { 1 = RI_xingzh_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4238,9 +4238,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		yak_01 = {
+		RI_yak_01 = {
 			index = 169
-			male = { 1 = yak_01 }
+			male = { 1 = RI_yak_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4248,9 +4248,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		yato2_01 = {
+		RI_yato2_01 = {
 			index = 170
-			male = { 1 = yato2_01 }
+			male = { 1 = RI_yato2_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4258,9 +4258,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		yu_01 = {
+		RI_yu_01 = {
 			index = 171
-			male = { 1 = yu_01 }
+			male = { 1 = RI_yu_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4268,9 +4268,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		yukari_01 = {
+		RI_yukari_01 = {
 			index = 172
-			male = { 1 = yukari_01 }
+			male = { 1 = RI_yukari_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4278,9 +4278,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		yuki_01 = {
+		RI_yuki_01 = {
 			index = 173
-			male = { 1 = yuki_01 }
+			male = { 1 = RI_yuki_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4288,9 +4288,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		zebra_01 = {
+		RI_zebra_01 = {
 			index = 174
-			male = { 1 = zebra_01 }
+			male = { 1 = RI_zebra_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4298,9 +4298,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		zumama_01 = {
+		RI_zumama_01 = {
 			index = 175
-			male = { 1 = zumama_01 }
+			male = { 1 = RI_zumama_01 }
 			female = male
 			boy = male
 			girl = male
@@ -4308,9 +4308,9 @@ accessory_genes = {
 			adolescent_girl = male
 			infant = male
 		}
-		zuole_01 = {
+		RI_zuole_01 = {
 			index = 176
-			male = { 1 = zuole_01 }
+			male = { 1 = RI_zuole_01 }
 			female = male
 			boy = male
 			girl = male
