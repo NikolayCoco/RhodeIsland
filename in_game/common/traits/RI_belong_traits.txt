@@ -1,133 +1,266 @@
 # ======== 出身国/势力标签特质（category = ruler）——M2 生成 ========
 RI_belong_RhodesIsland_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Columbia_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Yan_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Victoria_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Sargon_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Siracusa_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Laterano_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_RimBilliton_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Ursus_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Kazimierz_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Higashi_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Kjerag_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Leithanien_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Iberia_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Aegir_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Bolivar_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Minos_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Sami_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_belong_Kazdel_trait = {
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}

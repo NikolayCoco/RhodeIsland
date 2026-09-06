@@ -1,56 +1,112 @@
 # ======== 八职业标签特质（category = ruler，纯标签 + 小占位修正） ========
 RI_vanguard_trait = { # 先锋
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_guard_trait = { # 近卫
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_defender_trait = { # 重装
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_sniper_trait = { # 狙击
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_caster_trait = { # 术师
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_medic_trait = { # 医疗
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_supporter_trait = { # 辅助
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
 }
 RI_specialist_trait = { # 特种
 	category = ruler
-	allow = { always = yes }
+	allow = {
+			OR = {
+				has_character_modifier = RI_character_base_modifier
+				has_character_modifier = RI_character_base_modifier_immortal
+				has_character_modifier = RI_character_base_modifier_marriage
+				has_character_modifier = RI_character_base_modifier_marriage_immortal
+			}
+		}
 	modifier = {
 		character_cabinet_efficiency = 0.01
 	}
