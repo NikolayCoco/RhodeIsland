@@ -29,7 +29,7 @@
  RI_CI_Subject_Ruler_past: "[recipient.GetName]已被派遣前往统治[target.GetName]。"
  RI_CI_Subject_Ruler_act_past: "[recipient.GetName]已经成为了[target.GetName]的新[target.GetCountry.GetGovernment.GetRulerTitle]。"
  RI_character_events.1.title: "干员寻访：[target_character.GetName]"
- RI_character_events.1.desc: "无论相隔多远，命运都会让彼此相遇。\n罗德岛的干员跨越世界而来，只为一纸契约与一个承诺。"
+ RI_character_events.1.desc: "人事部的同事们每天都要处理巨量信息，但他们总是能从砂土中淘出那块属于罗德岛的黄金。\n相比罗德岛，猎头公司有着更广的人脉与资源。他们或许比罗德岛更擅长从各个领域发掘人才，而这也是人事部愿意支付高额佣金的唯一原因。"
  RI_character_events.1.desc_immortal: "$RI_character_events.1.desc$\n\n#italic [target_character.GetName]经历漫长的岁月，拥有悠长的寿数。#!"
  RI_character_events.1.desc_child: "$RI_character_events.1.desc$\n\n#italic [target_character.GetName]还只是一个孩子，将会在16岁后正式参与事务。#!"
  RI_character_events.1.a: "欢迎加入罗德岛"
