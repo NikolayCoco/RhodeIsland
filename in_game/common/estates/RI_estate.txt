@@ -24,7 +24,7 @@ ri_estate = {
     # Satisfaction modifiers (multiplied by satisfaction - threshold)
     satisfaction = {
     	# 满意干员协助安定地方：减叛乱增长（名义-0.15，满满意度实际约-0.075=vanilla最强1.5倍）
-    	monthly_rebel_growth = -0.15
+    	monthly_rebel_growth = -0.1
     }
 
     # High power modifiers (when power > threshold)
