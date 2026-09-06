@@ -1,6 +1,6 @@
 ﻿l_simp_chinese:
  RI_rhodes_IO: "罗德岛"
- RI_rhodes_IO_desc: "#italic 「这里既是公司，也是一座小小的移动城市。」#!"
+ RI_rhodes_IO_desc: "#italic 「重铸未来，方舟启航！欢迎来到罗德岛。」#!"
  RI_rhodes_desc: "罗德岛制药公司与我们之间建立了联系。罗德岛的干员中既有救死扶伤的医师，也有身经百战的战士与运筹帷幄的干员，他们愿意为我们的国家效力，守护我们的子民免受疫病与战乱之苦。"
  RI_rhodes_IO_hint_title: "$RI_events.1.title$"
  RI_rhodes_IO_hint_desc: "$RI_events.1.desc$"
