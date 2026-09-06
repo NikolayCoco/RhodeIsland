@@ -23,11 +23,8 @@ ri_estate = {
 
     # Satisfaction modifiers (multiplied by satisfaction - threshold)
     satisfaction = {
-    	tolerance_own = 2
-    	tolerance_heretic = 1
-    	tolerance_heathen = 1
-    	# 满意干员协助安定地方：减叛乱增长
-    	monthly_rebel_growth = -0.1
+    	# 满意干员协助安定地方：减叛乱增长（名义-0.15，满满意度实际约-0.075=vanilla最强1.5倍）
+    	monthly_rebel_growth = -0.15
     }
 
     # High power modifiers (when power > threshold)
@@ -42,7 +39,6 @@ ri_estate = {
 
     # Power-based modifiers (scaled by power)
     power = {
-    	global_max_control = 0.1
     	# 建筑同款：医疗干员提供全国疾病抗性
     	global_disease_resistance = 0.1
     }
