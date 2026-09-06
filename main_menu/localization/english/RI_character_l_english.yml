@@ -29,7 +29,7 @@
  RI_CI_Subject_Ruler_past: "[recipient.GetName] has been dispatched to govern [target.GetName]."
  RI_CI_Subject_Ruler_act_past: "[recipient.GetName] has become the new [target.GetCountry.GetGovernment.GetRulerTitle] of [target.GetName]."
  RI_character_events.1.title: "Operator Headhunting: [target_character.GetName]"
- RI_character_events.1.desc: "No matter how far apart, fate brings people together.\nOperators of Rhodes Island cross worlds for a contract and a promise."
+ RI_character_events.1.desc: "Our colleagues in the Human Resource Department have to manage a deluge of information each and every day, but they always manage to dig out Rhodes Island's diamonds from the rough.\nCompared to Rhodes Island, headhunting companies have more contacts and resources. They are probably more capable of finding skilled operators in all fields, which is why the Human Resource Department is willing to pay their exorbitant commissions."
  RI_character_events.1.desc_immortal: "$RI_character_events.1.desc$\n\n#italic [target_character.GetName] has lived through the long years and holds a long lifespan.#!"
  RI_character_events.1.desc_child: "$RI_character_events.1.desc$\n\n#italic [target_character.GetName] is still a child; they will take part in affairs after turning 16.#!"
  RI_character_events.1.a: "Welcome to Rhodes Island"
