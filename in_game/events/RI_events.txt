@@ -5,6 +5,7 @@ RI_events.1 = {
 
 	title = RI_events.1.title
 	desc = RI_events.1.desc
+	image = "gfx/event_pictures/RI_main.dds"
 	
 	trigger = {  }
 

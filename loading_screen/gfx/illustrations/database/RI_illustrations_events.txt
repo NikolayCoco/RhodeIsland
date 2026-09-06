@@ -1,0 +1,7 @@
+# 罗德岛招募事件插图绑定（loading_screen 场景库）
+illustration_RI_recruit_event = {
+    scene = "RI_recruit_event"
+	tags = {
+		10 = RI_recruit_event
+	}
+}

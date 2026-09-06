@@ -1,0 +1,212 @@
+# 罗德岛招募事件背景插图集：按干员 belong trait 选择对应国家事件图
+RI_recruit_event_illustration = {
+    tag = "RI_recruit_backgrounds"
+    # 通用（罗德岛/默认）——所有干员都带 RI_belong_<国>_trait，此处作为无匹配时的兜底
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_main.dds"
+		priority = 1000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+        }
+	}
+    # 炎（含龙门）
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Yan.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Yan_trait }
+        }
+	}
+    # 乌萨斯
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Ursus.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Ursus_trait }
+        }
+	}
+    # 维多利亚
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Victoria.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Victoria_trait }
+        }
+	}
+    # 哥伦比亚
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Columbia.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Columbia_trait }
+        }
+	}
+    # 卡西米尔
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Kazimierz.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Kazimierz_trait }
+        }
+	}
+    # 萨尔贡
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Sargon.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Sargon_trait }
+        }
+	}
+    # 叙拉古
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Siracusa.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Siracusa_trait }
+        }
+	}
+    # 拉特兰
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Laterano.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Laterano_trait }
+        }
+	}
+    # 雷姆必拓
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_RimBilliton.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_RimBilliton_trait }
+        }
+	}
+    # 莱塔尼亚
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Leithanien.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Leithanien_trait }
+        }
+	}
+    # 伊比利亚
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Iberia.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Iberia_trait }
+        }
+	}
+    # 东
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Higashi.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Higashi_trait }
+        }
+	}
+    # 谢拉格
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Kjerag.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Kjerag_trait }
+        }
+	}
+    # 阿戈尔
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Aegir.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Aegir_trait }
+        }
+	}
+    # 萨米
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Sami.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Sami_trait }
+        }
+	}
+    # 米诺斯
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Minos.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Minos_trait }
+        }
+	}
+    # 玻利瓦尔
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Bolivar.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Bolivar_trait }
+        }
+	}
+    # 卡兹戴尔
+	illustration_image = {
+		texture_file = "gfx/event_pictures/RI_Kazdel.dds"
+		priority = 2000
+		scope = country
+		trigger = {
+            event_illustration_background_trigger = yes
+            scope:target_pop_type_bckg ?= { this = pop_type:ri_pop }
+			scope:target_character = { has_trait = RI_belong_Kazdel_trait }
+        }
+	}
+}

@@ -1,4 +1,43 @@
 organization_panel = {
+	 # 顶部标志和背景
+	blockoverride "organization_panel_extra_item" {
+		allow_outside = yes
+		flowcontainer = {
+			parentanchor = top|hcenter
+			icon = {
+				parentanchor = top
+				texture = "gfx/interface/icons/international_organizations/RI_rhodes_IO_coa.dds"
+				texture_density = 2
+				size = { 100 100 }
+			}
+			position = {0 -50}
+		}
+		tooltipwidget = {
+			ContextualTooltipType = {
+				blockoverride "title_icon" {
+					icon = {
+						texture = "gfx/interface/icons/international_organizations/RI_rhodes_IO.dds"
+						size = { 42 42 }
+					}
+				}
+				blockoverride "title_text" {
+					text = "RI_rhodes_IO"
+				}
+				blockoverride "tooltip_content" {
+					TooltipTextBlock = {
+						blockoverride "text" {
+							text = "RI_rhodes_IO_desc"
+						}
+					}
+					TooltipTextBlock = {
+						blockoverride "text" {
+							text = "RI_rhodes_desc"
+						}
+					}
+				}
+			}
+		}
+	}
 	# 概览
     blockoverride "organization_overview_tab_visible" {
         visible = yes
@@ -23,6 +62,13 @@ organization_panel = {
 				autoresize = yes
 				align = right
 				raw_text = "[GetPlayer.MakeScope.GetVariable('RI_Orundum').GetValue]"
+			}
+			widget = {
+				size = { 24 24 }
+				icon = {
+					size = { 100% 100% }
+					texture = "gfx/interface/icons/text/RI_Orundum.dds"
+				}
 			}
 			tooltipwidget = {
 				ContextualTooltipType = {
