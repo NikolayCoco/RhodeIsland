@@ -36,7 +36,13 @@ RI_create_operator = {
         }
         if = {
             limit = { has_dynasty = no }
-            found_dynasty = $nameL$
+            if = {
+                limit = { exists = dynasty:$nameL$ }
+                change_dynasty = dynasty:$nameL$
+            }
+            else = {
+                found_dynasty = $nameL$
+            }
         }
         save_scope_as = target_character
     }
@@ -48,7 +54,7 @@ RI_create_operator = {
             type = pop_type:ri_pop
             size = 0.001
             religion = scope:actor.religion
-            culture = culture:terra_culture
+            culture = culture:$culture_key$
         }
     }
     scope:actor.ruler = {
