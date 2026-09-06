@@ -1,5 +1,5 @@
 # 通用干员建造器：建号 -> 特质 -> 基底修正 -> 王朝 -> 首都附送 1 干员 pop -> 演出事件 -> 登记全局列表
-# 注意：create_character 内部不可写 if/limit（报 untyped trigger），所有条件分支移到 scope:target_character 执行
+# （结构对齐 DvT_create_character：特质/if/王朝 等都写在 create_character 块内，save_scope_as 之后仅用于登记全局列表）
 RI_create_operator = {
 	create_character = {
         first_name = $nameF$
@@ -12,9 +12,6 @@ RI_create_operator = {
         mil = { value = { 0 5 } add = $ability_level$ }
         female = $female_bool$
         remove_traits_of_category = ruler
-        save_scope_as = target_character
-    }
-    scope:target_character = {
         add_trait = trait:RI_$code$_01_trait
         add_trait = trait:RI_$code$_01_trait_leader
         add_trait = trait:RI_$profession$_trait
@@ -41,6 +38,7 @@ RI_create_operator = {
             limit = { has_dynasty = no }
             found_dynasty = $nameL$
         }
+        save_scope_as = target_character
     }
     random_owned_location = {
         limit = {
