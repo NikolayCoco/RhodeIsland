@@ -1,4 +1,22 @@
 texticon = {
+	icon = OriginitePrime
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_OriginitePrime.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = MonthCard
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_MonthCard.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
 	icon = Orundum
 	iconsize = {
 		texture = "gfx/interface/icons/text/RI_Orundum.dds"
