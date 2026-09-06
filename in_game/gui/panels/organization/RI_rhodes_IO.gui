@@ -28,7 +28,7 @@ organization_panel = {
 				ContextualTooltipType = {
 					blockoverride "title_icon" {
 						icon = {
-							texture = "gfx/interface/icons/flat_icons/gold.dds"
+							texture = "gfx/interface/icons/text/RI_Orundum.dds"
 							size = { 42 42 }
 						}
 					}
@@ -72,7 +72,7 @@ organization_panel = {
 				blockoverride "title_icon" {
 					icon = {
 						using = tooltip_title_icon_size
-						texture = "gfx/interface/icons/flat_icons/gold.dds"
+						texture = "gfx/interface/icons/international_organizations/action/RI_Pay_30.dds"
 					}
 				}
             }
@@ -90,7 +90,7 @@ organization_panel = {
 				blockoverride "title_icon" {
 					icon = {
 						using = tooltip_title_icon_size
-						texture = "gfx/interface/icons/flat_icons/gold.dds"
+						texture = "gfx/interface/icons/international_organizations/action/RI_Pay_648.dds"
 					}
 				}
             }
@@ -108,7 +108,7 @@ organization_panel = {
 				blockoverride "title_icon" {
 					icon = {
 						using = tooltip_title_icon_size
-						texture = "gfx/interface/icons/flat_icons/gold.dds"
+						texture = "gfx/interface/icons/international_organizations/action/RI_create_character.dds"
 					}
 				}
             }
@@ -126,7 +126,7 @@ organization_panel = {
 				blockoverride "title_icon" {
 					icon = {
 						using = tooltip_title_icon_size
-						texture = "gfx/interface/icons/flat_icons/gold.dds"
+						texture = "gfx/interface/icons/international_organizations/action/RI_create_pop.dds"
 					}
 				}
             }

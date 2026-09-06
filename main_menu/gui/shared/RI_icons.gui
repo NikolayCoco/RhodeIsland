@@ -1,0 +1,252 @@
+texticon = {
+	icon = Orundum
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Orundum.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = vanguard
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_vanguard.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = guard
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_guard.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = defender
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_defender.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = sniper
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_sniper.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = caster
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_caster.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = medic
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_medic.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = supporter
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_supporter.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = specialist
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_specialist.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Higashi
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Higashi.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Ursus
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Ursus.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Iberia
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Iberia.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Kazimierz
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Kazimierz.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Siracusa
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Siracusa.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Columbia
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Columbia.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Laterano
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Laterano.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Yan
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Yan.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Bolivar
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Bolivar.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Minos
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Minos.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Victoria
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Victoria.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Leithanien
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Leithanien.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Sargon
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Sargon.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Sami
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Sami.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Kjerag
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Kjerag.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Aegir
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Aegir.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = RimBilliton
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_RimBilliton.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = RhodesIsland
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_RhodesIsland.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = Kazdel
+	iconsize = {
+		texture = "gfx/interface/icons/text/RI_Kazdel.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
