@@ -24,12 +24,59 @@
     [*]吞并其他国家后，可以获得其干员。
 [/olist]
 
-[h2]相关 mod[/h2]
+[hr][/hr]
+[h1]友情链接[/h1]
+[h2]作者的其他二游IOmod[/h2]
+[list]
+    [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3622918102]【原神】探索提瓦特[/url]
+[/list]
+[h2]其他泛二次元mod[/h2]
+[list]
+    [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3602248049]国家娘美化[/url]
+    [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3599700212]幻萌入侵 Open Beta[/url]
+    [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3608139493]抽卡系统·原神风味包[/url]
+[/list]
+
+
+
+
+
+
+[Arknights] Rhodes Island
+A small auxiliary anime-style mod.
+
+[h1]This mod includes the following:[/h1]
 [olist]
-    [*]同框架的姊妹 mod：【原神】探索提瓦特（DiscoverTeyvat）。
-    [*]EU4 原神奇观及合集：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3402452670] 原神奇观及相关mod合集 [/url]
-    [*]EU4 防挖人：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3614595223] 共和制国家不会再抢走你的臣民 [/url]
+    [*]The [Rhodes Island] building.
+    [*]The [Rhodes Island] International Organization.
+    [*]430+ Operators from Terra, along with the dynasty coats of arms of their respective factions/countries.
+    [*]The [Rhodes Island Operators] estate, with class-specific privileges. Operators belong to this estate.
+    [*]Terra's ethnic cultures (Sarkaz, Savra, Zalak, etc.).
+[/olist]
+
+[h2]How to Use[/h2]
+[olist]
+    [*]Build the [Rhodes Island] building in your capital; after a month passes you will automatically join the [Rhodes Island] International Organization.
+[/olist]
+
+[h1]Gameplay Overview[/h1]
+[olist]
+    [*]After building [Rhodes Island] in your capital, you join the [Rhodes Island] International Organization and gain Orundum each month.
+    [*]Spend Orundum on Operator Headhunting and Open Recruitment to hire Operators from Terra; you can also buy the Monthly Card for extra Orundum.
+    [*]Operators belong to the [Rhodes Island Operators] estate. Once you grant them privileges, you can hire them into your Cabinet, make them Commanders, or even Rulers, or assign them to govern your Subjects.
+    [*]Rhodes Island outposts and medical Operators increase disease resistance and lessen the impact of epidemics; satisfied Operators also reduce rebellion.
+    [*]After annexing other countries, you also gain their Operators.
 [/olist]
 
 [hr][/hr]
-目前处于测试阶段，未来或许会添加更多内容。
+[h1]Links[/h1]
+[h2]Other anime-style IO mods by the author[/h2]
+[list]
+    [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3622918102][Genshin] Discover Teyvat[/url]
+[/list]
+[h2]Other anime-themed mods[/h2]
+[list]
+    [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3602248049] Anime Style Makeover [ALL language support] [/url]
+    [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3599700212]幻萌入侵 Open Beta[/url]
+    [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3608139493] eu5_gacha [/url]
+[/list]
