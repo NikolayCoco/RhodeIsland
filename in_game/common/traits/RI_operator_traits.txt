@@ -1,6034 +1,3017 @@
 # ======== 干员身份特质（category = cabinet）——M2 生成 431 实装干员 ========
 RI_c12fce_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_cast3_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_confes_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_frston_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_gallus_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_medic2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_christ_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_monstr_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_phonor_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_therex_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ulika_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_cqbw_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_haak_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_alanna_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_aroma_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_amiya_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_amiya2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_amiya3_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ascln_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_sqrrel_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_aigis_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_erato_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ela_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_irene_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_estell_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_amgoat_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_iris_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_glaze_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_adnach_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_aglina_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ansel_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_cuttle_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_rope_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_odda_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_aosta_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_tmoris_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_platnm_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_plosis_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ironmn_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_yuki_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_gvial2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_bibeak_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_varkis_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_bison_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_spot_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_mint_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_savage_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_zebra_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_demetr_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_bena_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_sophia_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_coldst_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_bobb_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_podego_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_botany_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_pudd_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_broca_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_talr_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_bryota_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_gyuki_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_pianst_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_chen_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_greyy2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_gdglow_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_wscoot_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_judge_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_akafyu_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_chen3_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_qiubai_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_slbell_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_agoat2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_vigil_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_vendla_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_slent2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_saga_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_dagda_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_delphn_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_provs_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_fuze_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_texas_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_skgoat_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_jesca2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_tippi_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_radian_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_flower_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_wintim_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_bstalk_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_doberm_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_durin_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_mitm_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ayer_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_peacok_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_doroth_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_chimes_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_spikes_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_philae_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_phenxi_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_fang_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_oblvns_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_bpipe_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_kazema_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_taraxa_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_franka_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_hibisc_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_liesel_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_glady_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_grani_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_glacus_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_greyy_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_sunbr_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ghost2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_rosesa_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_hadiya_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_harold_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_heidi_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_highmo_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_haini_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_kroos2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_sntlla_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_horn_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_hamoni_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_hodrer_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_helage_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_silent_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_chnut_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_shwaz_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ebnhlz_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_noirc_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_lasher_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_hmau_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_red_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_vigna_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_rfalcn_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_clour_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_bgsnow_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_kormr_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_bldsk_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_waaifu_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_whitw2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_huang_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ashlok_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_swllow_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ash_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_noirc2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_firwhl_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_hpsts_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_heyak_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_mcnist_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_kichi_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_aurora_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_elysm_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_thorns_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ccheal_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_jcinta_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_chiave_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_chen2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_durnar_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_texas2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_blkkgt_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_forcer_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_yak_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_strong_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_jaksel_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_jesica_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_makoto_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_bdhkgt_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_leizi_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ncdeer_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_phatm2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ju_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_cammou_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_kafka_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_billro_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ardign_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_kalts_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_kalts2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_cathy_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_closur_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_moeshd_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_kroos_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_cutter_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_cerber_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_sora_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_catap_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_spuria_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_archet_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_absin_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_phatom_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_whitew_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_lionhd_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_laios_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ray_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_bluep_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_lmlee_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_catap2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_liskam_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_lemuen_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_fang2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_gravel_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_leto_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_brownb_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_tanya_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_lin_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_nearl_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_swire2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_headbr_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_threye_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_svash2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_gnosis_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_lisa_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_graceb_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_falco_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ling_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_lumen_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_shotst_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_takila_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_reckpr_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_luton_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_robrta_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_robin_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_buddy_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_lolxh_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_logos_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_rockr_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_windft_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_mlynar_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_marcil_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_mgllan_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_melnte_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_melan_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_mm_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_otter_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_rosmon_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_puzzle_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_beagle_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_beewax_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_glider_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_peper_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_aphris_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_morgan_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_cetsyr_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_myrrh_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_mostma_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_mlyss_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_wulfen_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_frncat_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_aprot_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_narant_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_nasti_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_angel_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_nymph_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_mudrok_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_nian_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_headb2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_nowell_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_pallas_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_bubble_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_popka_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_pedro_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_pepe_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_prove_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_chilc_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_yato2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_kirara_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_totter_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_sleach_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_buildr_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_scave_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_finlpp_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_vulpis_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_toddi_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_mortis_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_demkni_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_dolris_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_mberry_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_zumama_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_sensi_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_papyrs_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_f12yin_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_thumpy_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_blitz_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_shining_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_snakek_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_sesa_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_indigo_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_deepcl_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_baslin_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_udflow_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_sbell2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_excu2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_swire_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_mantic_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_asbest_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_quartz_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_tmslot_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_panda_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_serum_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_stward_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_surtr_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_crosly_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_milu_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_shu_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_iana_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_rfrost_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_frostl_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_brigid_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_mizuki_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_leizi2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_skadi_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_necras_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_aprl_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_pinecn_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_makiri_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_excu_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_susuro_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_cello_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_halo2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_acdrop_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_flint_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_palico_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_myrtle_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_tecno_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_tomimi_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_typhon_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_titi_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_skfire_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_skybx_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_tuye_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_siege_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_wanqin_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_wang_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_breeze_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_vvana_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_vrdant_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_siege2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_wisdel_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_veen_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_sddrag_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_weedy_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_warmy_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ulpia_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_turdus_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_nothin_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_vodfox_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_dusk_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_folivo_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ceylon_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_tinman_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_blemsh_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_quercu_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_wyvern_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_cairn_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_grabds_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ctable_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_akkord_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_flwr2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_angel2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_rmixer_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_astesi_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_hsguma_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_halo_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_xingzh_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_almond_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_humus_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_whispr_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_snhunt_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_qanik_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_snsant_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_surfer_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_rang_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_blackd_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_slchan_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_folnic_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_flameb_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_lava_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_lava2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_utage_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_orchd2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_flamtl_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_reed2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_cement_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_haruka_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_nearl2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_kjera_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_wildmn_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_blkngt_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_nblade_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_nightm_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_nights_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_cgbird_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ifrit_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ines_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ethan_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_rdoc_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_pasngr_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_tiger_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_svrash_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_thorn2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_etlchi_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_inside_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ghost_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_amoris_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_yu_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_aglna2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_crow_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_fmout_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_fartth_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_tknogi_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_midn_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_yukari_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_caper_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_ctrail_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_meteo_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_poca_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_hsgma2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_tachak_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_kaitou_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_branch_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_glassb_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_mantra_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_jnight_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_lessng_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_malist_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_chyue_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_blaze2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_sidero_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_skadi2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_hbisc2_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_lunacu_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_orchid_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
 }
 RI_zuole_01_trait = {
 	category = cabinet
-	allow = {
-			OR = {
-				has_character_modifier = RI_character_base_modifier
-				has_character_modifier = RI_character_base_modifier_immortal
-				has_character_modifier = RI_character_base_modifier_marriage
-				has_character_modifier = RI_character_base_modifier_marriage_immortal
-			}
-		}
+	allow = { RI_operator_trigger = yes }
 	modifier = {
 		character_cabinet_efficiency = 0.02
 	}
