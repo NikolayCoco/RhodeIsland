@@ -22,7 +22,7 @@
  RI_create_character_desc: "Rhodes Island offers us headhunting services. Spend #N -3000#!@Orundum! on a headhunt to randomly obtain an Operator who has not yet joined us."
  RI_exist_operator_tooltip: "There are Operators who can still be headhunted"
  RI_create_operator_random_tooltip: "Randomly#P obtain an#! Operator."
- RI_create_pop: "@Orundum! Public Recruitment"
+ RI_create_pop: "@Recruit! Public Recruitment"
  RI_create_pop_desc: "Spend #N -3000#!@Orundum! on a public recruitment to register 10 Operators for one of our Rhodes Island posts."
  RI_create_pop_tooltip: "Register #P 10#! Operators at a Rhodes Island post (if it is understaffed)."
  RI_Orundum_for_golden: "@gold! Orundum to LMD"

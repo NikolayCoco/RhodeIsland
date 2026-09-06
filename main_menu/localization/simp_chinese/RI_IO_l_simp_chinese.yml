@@ -22,7 +22,7 @@
  RI_create_character_desc: "罗德岛为我们提供干员寻访服务。花费#N -3000#!@Orundum!进行一次寻访，将随机获得一位尚未加入的干员。"
  RI_exist_operator_tooltip: "存在可以寻访到的干员"
  RI_create_operator_random_tooltip: "随机#P 获得一位#!干员。"
- RI_create_pop: "@Orundum!公开招募"
+ RI_create_pop: "@Recruit!公开招募"
  RI_create_pop_desc: "花费#N -3000#!@Orundum!进行一次公开招募，为我们的罗德岛据点补充 10 名干员。"
  RI_create_pop_tooltip: "为一座罗德岛据点补充#P 10#!名干员（若据点未满编）。"
  RI_Orundum_for_golden: "@gold!合成玉兑换龙门币"
