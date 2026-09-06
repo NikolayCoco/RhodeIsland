@@ -1,0 +1,314 @@
+terra_savra = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_zalak = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_sarkaz = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_feline = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_lupo = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_liberi = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_archosauria = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_caprinae = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_sankta = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_vulpo = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_cautus = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_aegir = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_kuranta = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_anaty = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_fortuna = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_rebbah = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_elafia = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_perro = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_oni = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_dragon = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_dulin = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_vouivre = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_ursus = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_fedia = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_anasa = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_qilin = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_anura = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_elf = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_cerato = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_petram = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_manticore = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_draco = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_aslan = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_pilosa = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}
+
+terra_itra = {
+	language = common_language
+	color = RI_main_color
+	tags = { terra_gfx european_gfx }
+	culture_groups = { terra_group }
+	opinions = {
+	}
+}

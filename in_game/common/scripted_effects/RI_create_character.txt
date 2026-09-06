@@ -4,7 +4,7 @@ RI_create_operator = {
 	create_character = {
         first_name = $nameF$
         last_name = $nameL$
-        culture = culture:terra_culture
+        culture = culture:$culture$
         age = $age$
         estate = estate_type:ri_estate
         adm = { value = { 0 5 } add = $ability_level$ }
