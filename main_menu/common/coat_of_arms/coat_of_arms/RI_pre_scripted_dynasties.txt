@@ -1,0 +1,524 @@
+# 罗德岛阵营 COA —— 预置王朝纹章(指定徽章 logo)
+# key 必须精确等于运行时 found_dynasty = nameL_<id> 创建的王朝 id
+# 徽章贴图承载完整可见图案(黑底+白色logo); pattern+color1/2 作兜底场
+
+nameL_AbyssalHunters = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_abyssalhunters.dds"
+	}
+}
+
+nameL_Aegir = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_aegir.dds"
+	}
+}
+
+nameL_Babel = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_babel.dds"
+	}
+}
+
+nameL_Blacksteel = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_blacksteel.dds"
+	}
+}
+
+nameL_Bolivar = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_bolivar.dds"
+	}
+}
+
+nameL_ChiaveGang = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_chiavegang.dds"
+	}
+}
+
+nameL_Columbia = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_columbia.dds"
+	}
+}
+
+nameL_Followers = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_followers.dds"
+	}
+}
+
+nameL_GlasgowGang = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_glasgowgang.dds"
+	}
+}
+
+nameL_Higashi = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_higashi.dds"
+	}
+}
+
+nameL_Iberia = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_iberia.dds"
+	}
+}
+
+nameL_KarlanTrade = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_karlantrade.dds"
+	}
+}
+
+nameL_Kazimierz = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_kazimierz.dds"
+	}
+}
+
+nameL_Kjerag = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_kjerag.dds"
+	}
+}
+
+nameL_LaiosParty = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_laiosparty.dds"
+	}
+}
+
+nameL_Laterano = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_laterano.dds"
+	}
+}
+
+nameL_LeesAgency = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_leesagency.dds"
+	}
+}
+
+nameL_Leithanien = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_leithanien.dds"
+	}
+}
+
+nameL_Lungmen = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_lungmen.dds"
+	}
+}
+
+nameL_LungmenGuard = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_lungmenguard.dds"
+	}
+}
+
+nameL_Minos = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_minos.dds"
+	}
+}
+
+nameL_OpTeamA4 = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_opteama4.dds"
+	}
+}
+
+nameL_PenguinLogistics = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_penguinlogistics.dds"
+	}
+}
+
+nameL_RainbowTeam = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_rainbowteam.dds"
+	}
+}
+
+nameL_RedPineKnights = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_redpineknights.dds"
+	}
+}
+
+nameL_ReserveA1 = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_reservea1.dds"
+	}
+}
+
+nameL_ReserveA4 = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_reservea4.dds"
+	}
+}
+
+nameL_ReserveA6 = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_reservea6.dds"
+	}
+}
+
+nameL_RhineLab = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_rhinelab.dds"
+	}
+}
+
+nameL_RhodesElite = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_rhodeselite.dds"
+	}
+}
+
+nameL_RhodesIsland = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_rhodesisland.dds"
+	}
+}
+
+nameL_RimBilliton = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_rimbilliton.dds"
+	}
+}
+
+nameL_SWEEP = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_sweep.dds"
+	}
+}
+
+nameL_Sami = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_sami.dds"
+	}
+}
+
+nameL_Sargon = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_sargon.dds"
+	}
+}
+
+nameL_Siesta = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_siesta.dds"
+	}
+}
+
+nameL_Siracusa = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_siracusa.dds"
+	}
+}
+
+nameL_Tara = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_tara.dds"
+	}
+}
+
+nameL_USSG = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_ussg.dds"
+	}
+}
+
+nameL_Ursus = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_ursus.dds"
+	}
+}
+
+nameL_Victoria = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_victoria.dds"
+	}
+}
+
+nameL_Yan = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_yan.dds"
+	}
+}
+
+nameL_YanSui = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_yansui.dds"
+	}
+}
+
+nameL_AveMujica = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_avemujica.dds"
+	}
+}
+
+nameL_SEES = {
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "red"
+
+	textured_emblem = {
+		texture = "te_coa_sees.dds"
+	}
+}
+
+nameL_DKZ = {
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "white"
+
+	textured_emblem = {
+		texture = "te_coa_dkz.dds"
+	}
+}
+
+nameL_RhodesOverride = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_rhodesoverride.dds"
+	}
+}
+
+nameL_Kazdel = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_kazdel.dds"
+	}
+}
+
+nameL_KazdelMC = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_kazdelmc.dds"
+	}
+}
+
+nameL_Endfield = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_endfield.dds"
+	}
+}
+
+nameL_DeepPool = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_deeppool.dds"
+	}
+}
+
+nameL_EndfieldIndustries = {
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "black"
+
+	textured_emblem = {
+		texture = "te_coa_endfieldindustries.dds"
+	}
+}
+
