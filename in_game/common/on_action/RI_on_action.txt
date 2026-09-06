@@ -6,6 +6,10 @@ on_game_start = {
 on_RI_start = {
     effect = {
         if = {
+            limit = { NOT = { has_global_variable = RI_2D_portrait_enabled } }
+            set_global_variable = RI_2D_portrait_enabled
+        }
+        if = {
             limit = { NOT = { has_global_variable = RI_start_end } }
             set_global_variable = RI_start_end
             every_country = { trigger_event_non_silently = { id = RI_events.1 } }

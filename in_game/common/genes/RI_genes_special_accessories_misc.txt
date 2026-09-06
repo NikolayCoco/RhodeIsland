@@ -1,0 +1,4322 @@
+accessory_genes = {
+	RIprops_1 = {
+		gene_RI_blank_1 = {
+			index = 0
+		}
+		absin_01 = {
+			index = 1
+			male = { 1 = absin_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		acdrop_01 = {
+			index = 2
+			male = { 1 = acdrop_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		adnach_01 = {
+			index = 3
+			male = { 1 = adnach_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		aglina_01 = {
+			index = 4
+			male = { 1 = aglina_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		aglna2_01 = {
+			index = 5
+			male = { 1 = aglna2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		agoat2_01 = {
+			index = 6
+			male = { 1 = agoat2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		aigis_01 = {
+			index = 7
+			male = { 1 = aigis_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		akafyu_01 = {
+			index = 8
+			male = { 1 = akafyu_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		akkord_01 = {
+			index = 9
+			male = { 1 = akkord_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		alanna_01 = {
+			index = 10
+			male = { 1 = alanna_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		almond_01 = {
+			index = 11
+			male = { 1 = almond_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		amgoat_01 = {
+			index = 12
+			male = { 1 = amgoat_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		amiya2_01 = {
+			index = 13
+			male = { 1 = amiya2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		amiya3_01 = {
+			index = 14
+			male = { 1 = amiya3_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		amiya_01 = {
+			index = 15
+			male = { 1 = amiya_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		amoris_01 = {
+			index = 16
+			male = { 1 = amoris_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		angel2_01 = {
+			index = 17
+			male = { 1 = angel2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		angel_01 = {
+			index = 18
+			male = { 1 = angel_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ansel_01 = {
+			index = 19
+			male = { 1 = ansel_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		aosta_01 = {
+			index = 20
+			male = { 1 = aosta_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		aphris_01 = {
+			index = 21
+			male = { 1 = aphris_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		aprl_01 = {
+			index = 22
+			male = { 1 = aprl_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		aprot_01 = {
+			index = 23
+			male = { 1 = aprot_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		archet_01 = {
+			index = 24
+			male = { 1 = archet_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ardign_01 = {
+			index = 25
+			male = { 1 = ardign_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		aroma_01 = {
+			index = 26
+			male = { 1 = aroma_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		asbest_01 = {
+			index = 27
+			male = { 1 = asbest_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ascln_01 = {
+			index = 28
+			male = { 1 = ascln_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ash_01 = {
+			index = 29
+			male = { 1 = ash_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ashlok_01 = {
+			index = 30
+			male = { 1 = ashlok_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		astesi_01 = {
+			index = 31
+			male = { 1 = astesi_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		aurora_01 = {
+			index = 32
+			male = { 1 = aurora_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ayer_01 = {
+			index = 33
+			male = { 1 = ayer_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		baslin_01 = {
+			index = 34
+			male = { 1 = baslin_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		bdhkgt_01 = {
+			index = 35
+			male = { 1 = bdhkgt_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		beagle_01 = {
+			index = 36
+			male = { 1 = beagle_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		beewax_01 = {
+			index = 37
+			male = { 1 = beewax_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		bena_01 = {
+			index = 38
+			male = { 1 = bena_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		bgsnow_01 = {
+			index = 39
+			male = { 1 = bgsnow_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		bibeak_01 = {
+			index = 40
+			male = { 1 = bibeak_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		billro_01 = {
+			index = 41
+			male = { 1 = billro_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		bison_01 = {
+			index = 42
+			male = { 1 = bison_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		blackd_01 = {
+			index = 43
+			male = { 1 = blackd_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		blaze2_01 = {
+			index = 44
+			male = { 1 = blaze2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		bldsk_01 = {
+			index = 45
+			male = { 1 = bldsk_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		blemsh_01 = {
+			index = 46
+			male = { 1 = blemsh_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		blitz_01 = {
+			index = 47
+			male = { 1 = blitz_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		blkkgt_01 = {
+			index = 48
+			male = { 1 = blkkgt_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		blkngt_01 = {
+			index = 49
+			male = { 1 = blkngt_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		bluep_01 = {
+			index = 50
+			male = { 1 = bluep_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		bobb_01 = {
+			index = 51
+			male = { 1 = bobb_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		botany_01 = {
+			index = 52
+			male = { 1 = botany_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		bpipe_01 = {
+			index = 53
+			male = { 1 = bpipe_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		branch_01 = {
+			index = 54
+			male = { 1 = branch_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		breeze_01 = {
+			index = 55
+			male = { 1 = breeze_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		brigid_01 = {
+			index = 56
+			male = { 1 = brigid_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		broca_01 = {
+			index = 57
+			male = { 1 = broca_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		brownb_01 = {
+			index = 58
+			male = { 1 = brownb_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		bryota_01 = {
+			index = 59
+			male = { 1 = bryota_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		bstalk_01 = {
+			index = 60
+			male = { 1 = bstalk_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		bubble_01 = {
+			index = 61
+			male = { 1 = bubble_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		buddy_01 = {
+			index = 62
+			male = { 1 = buddy_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		buildr_01 = {
+			index = 63
+			male = { 1 = buildr_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		c12fce_01 = {
+			index = 64
+			male = { 1 = c12fce_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		cairn_01 = {
+			index = 65
+			male = { 1 = cairn_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		cammou_01 = {
+			index = 66
+			male = { 1 = cammou_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		caper_01 = {
+			index = 67
+			male = { 1 = caper_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		cast3_01 = {
+			index = 68
+			male = { 1 = cast3_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		catap2_01 = {
+			index = 69
+			male = { 1 = catap2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		catap_01 = {
+			index = 70
+			male = { 1 = catap_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		cathy_01 = {
+			index = 71
+			male = { 1 = cathy_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ccheal_01 = {
+			index = 72
+			male = { 1 = ccheal_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		cello_01 = {
+			index = 73
+			male = { 1 = cello_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		cement_01 = {
+			index = 74
+			male = { 1 = cement_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		cerber_01 = {
+			index = 75
+			male = { 1 = cerber_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		cetsyr_01 = {
+			index = 76
+			male = { 1 = cetsyr_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ceylon_01 = {
+			index = 77
+			male = { 1 = ceylon_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		cgbird_01 = {
+			index = 78
+			male = { 1 = cgbird_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		chen2_01 = {
+			index = 79
+			male = { 1 = chen2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		chen3_01 = {
+			index = 80
+			male = { 1 = chen3_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		chen_01 = {
+			index = 81
+			male = { 1 = chen_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		chiave_01 = {
+			index = 82
+			male = { 1 = chiave_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		chilc_01 = {
+			index = 83
+			male = { 1 = chilc_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		chimes_01 = {
+			index = 84
+			male = { 1 = chimes_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		chnut_01 = {
+			index = 85
+			male = { 1 = chnut_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		christ_01 = {
+			index = 86
+			male = { 1 = christ_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		chyue_01 = {
+			index = 87
+			male = { 1 = chyue_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		closur_01 = {
+			index = 88
+			male = { 1 = closur_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		clour_01 = {
+			index = 89
+			male = { 1 = clour_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		coldst_01 = {
+			index = 90
+			male = { 1 = coldst_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		confes_01 = {
+			index = 91
+			male = { 1 = confes_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		cqbw_01 = {
+			index = 92
+			male = { 1 = cqbw_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		crosly_01 = {
+			index = 93
+			male = { 1 = crosly_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		crow_01 = {
+			index = 94
+			male = { 1 = crow_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ctable_01 = {
+			index = 95
+			male = { 1 = ctable_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ctrail_01 = {
+			index = 96
+			male = { 1 = ctrail_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		cutter_01 = {
+			index = 97
+			male = { 1 = cutter_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		cuttle_01 = {
+			index = 98
+			male = { 1 = cuttle_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		dagda_01 = {
+			index = 99
+			male = { 1 = dagda_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		deepcl_01 = {
+			index = 100
+			male = { 1 = deepcl_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		delphn_01 = {
+			index = 101
+			male = { 1 = delphn_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		demetr_01 = {
+			index = 102
+			male = { 1 = demetr_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		demkni_01 = {
+			index = 103
+			male = { 1 = demkni_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		doberm_01 = {
+			index = 104
+			male = { 1 = doberm_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		dolris_01 = {
+			index = 105
+			male = { 1 = dolris_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		doroth_01 = {
+			index = 106
+			male = { 1 = doroth_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		durin_01 = {
+			index = 107
+			male = { 1 = durin_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		durnar_01 = {
+			index = 108
+			male = { 1 = durnar_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		dusk_01 = {
+			index = 109
+			male = { 1 = dusk_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ebnhlz_01 = {
+			index = 110
+			male = { 1 = ebnhlz_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ela_01 = {
+			index = 111
+			male = { 1 = ela_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		elysm_01 = {
+			index = 112
+			male = { 1 = elysm_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		erato_01 = {
+			index = 113
+			male = { 1 = erato_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		estell_01 = {
+			index = 114
+			male = { 1 = estell_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ethan_01 = {
+			index = 115
+			male = { 1 = ethan_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		etlchi_01 = {
+			index = 116
+			male = { 1 = etlchi_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		excu2_01 = {
+			index = 117
+			male = { 1 = excu2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		excu_01 = {
+			index = 118
+			male = { 1 = excu_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		f12yin_01 = {
+			index = 119
+			male = { 1 = f12yin_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		falco_01 = {
+			index = 120
+			male = { 1 = falco_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		fang2_01 = {
+			index = 121
+			male = { 1 = fang2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		fang_01 = {
+			index = 122
+			male = { 1 = fang_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		fartth_01 = {
+			index = 123
+			male = { 1 = fartth_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		finlpp_01 = {
+			index = 124
+			male = { 1 = finlpp_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		firwhl_01 = {
+			index = 125
+			male = { 1 = firwhl_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		flameb_01 = {
+			index = 126
+			male = { 1 = flameb_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		flamtl_01 = {
+			index = 127
+			male = { 1 = flamtl_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		flint_01 = {
+			index = 128
+			male = { 1 = flint_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		flower_01 = {
+			index = 129
+			male = { 1 = flower_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		flwr2_01 = {
+			index = 130
+			male = { 1 = flwr2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		fmout_01 = {
+			index = 131
+			male = { 1 = fmout_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		folivo_01 = {
+			index = 132
+			male = { 1 = folivo_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		folnic_01 = {
+			index = 133
+			male = { 1 = folnic_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		forcer_01 = {
+			index = 134
+			male = { 1 = forcer_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		franka_01 = {
+			index = 135
+			male = { 1 = franka_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		frncat_01 = {
+			index = 136
+			male = { 1 = frncat_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		frostl_01 = {
+			index = 137
+			male = { 1 = frostl_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		frston_01 = {
+			index = 138
+			male = { 1 = frston_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		fuze_01 = {
+			index = 139
+			male = { 1 = fuze_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		gallus_01 = {
+			index = 140
+			male = { 1 = gallus_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		gdglow_01 = {
+			index = 141
+			male = { 1 = gdglow_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ghost2_01 = {
+			index = 142
+			male = { 1 = ghost2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ghost_01 = {
+			index = 143
+			male = { 1 = ghost_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		glacus_01 = {
+			index = 144
+			male = { 1 = glacus_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		glady_01 = {
+			index = 145
+			male = { 1 = glady_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		glassb_01 = {
+			index = 146
+			male = { 1 = glassb_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		glaze_01 = {
+			index = 147
+			male = { 1 = glaze_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		glider_01 = {
+			index = 148
+			male = { 1 = glider_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		gnosis_01 = {
+			index = 149
+			male = { 1 = gnosis_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		grabds_01 = {
+			index = 150
+			male = { 1 = grabds_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		graceb_01 = {
+			index = 151
+			male = { 1 = graceb_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		grani_01 = {
+			index = 152
+			male = { 1 = grani_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		gravel_01 = {
+			index = 153
+			male = { 1 = gravel_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		greyy2_01 = {
+			index = 154
+			male = { 1 = greyy2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		greyy_01 = {
+			index = 155
+			male = { 1 = greyy_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		gvial2_01 = {
+			index = 156
+			male = { 1 = gvial2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		gyuki_01 = {
+			index = 157
+			male = { 1 = gyuki_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		haak_01 = {
+			index = 158
+			male = { 1 = haak_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		hadiya_01 = {
+			index = 159
+			male = { 1 = hadiya_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		haini_01 = {
+			index = 160
+			male = { 1 = haini_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		halo2_01 = {
+			index = 161
+			male = { 1 = halo2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		halo_01 = {
+			index = 162
+			male = { 1 = halo_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		hamoni_01 = {
+			index = 163
+			male = { 1 = hamoni_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		harold_01 = {
+			index = 164
+			male = { 1 = harold_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		haruka_01 = {
+			index = 165
+			male = { 1 = haruka_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		hbisc2_01 = {
+			index = 166
+			male = { 1 = hbisc2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		headb2_01 = {
+			index = 167
+			male = { 1 = headb2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		headbr_01 = {
+			index = 168
+			male = { 1 = headbr_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		heidi_01 = {
+			index = 169
+			male = { 1 = heidi_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		helage_01 = {
+			index = 170
+			male = { 1 = helage_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		heyak_01 = {
+			index = 171
+			male = { 1 = heyak_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		hibisc_01 = {
+			index = 172
+			male = { 1 = hibisc_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		highmo_01 = {
+			index = 173
+			male = { 1 = highmo_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		hmau_01 = {
+			index = 174
+			male = { 1 = hmau_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		hodrer_01 = {
+			index = 175
+			male = { 1 = hodrer_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		horn_01 = {
+			index = 176
+			male = { 1 = horn_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		hpsts_01 = {
+			index = 177
+			male = { 1 = hpsts_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		hsgma2_01 = {
+			index = 178
+			male = { 1 = hsgma2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		hsguma_01 = {
+			index = 179
+			male = { 1 = hsguma_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		huang_01 = {
+			index = 180
+			male = { 1 = huang_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		humus_01 = {
+			index = 181
+			male = { 1 = humus_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		iana_01 = {
+			index = 182
+			male = { 1 = iana_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ifrit_01 = {
+			index = 183
+			male = { 1 = ifrit_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		indigo_01 = {
+			index = 184
+			male = { 1 = indigo_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ines_01 = {
+			index = 185
+			male = { 1 = ines_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		inside_01 = {
+			index = 186
+			male = { 1 = inside_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		irene_01 = {
+			index = 187
+			male = { 1 = irene_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		iris_01 = {
+			index = 188
+			male = { 1 = iris_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ironmn_01 = {
+			index = 189
+			male = { 1 = ironmn_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		jaksel_01 = {
+			index = 190
+			male = { 1 = jaksel_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		jcinta_01 = {
+			index = 191
+			male = { 1 = jcinta_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		jesca2_01 = {
+			index = 192
+			male = { 1 = jesca2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		jesica_01 = {
+			index = 193
+			male = { 1 = jesica_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		jnight_01 = {
+			index = 194
+			male = { 1 = jnight_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ju_01 = {
+			index = 195
+			male = { 1 = ju_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		judge_01 = {
+			index = 196
+			male = { 1 = judge_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		kafka_01 = {
+			index = 197
+			male = { 1 = kafka_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		kaitou_01 = {
+			index = 198
+			male = { 1 = kaitou_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		kalts2_01 = {
+			index = 199
+			male = { 1 = kalts2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		kalts_01 = {
+			index = 200
+			male = { 1 = kalts_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		kazema_01 = {
+			index = 201
+			male = { 1 = kazema_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		kichi_01 = {
+			index = 202
+			male = { 1 = kichi_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		kirara_01 = {
+			index = 203
+			male = { 1 = kirara_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		kjera_01 = {
+			index = 204
+			male = { 1 = kjera_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		kormr_01 = {
+			index = 205
+			male = { 1 = kormr_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		kroos2_01 = {
+			index = 206
+			male = { 1 = kroos2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		kroos_01 = {
+			index = 207
+			male = { 1 = kroos_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		laios_01 = {
+			index = 208
+			male = { 1 = laios_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		lasher_01 = {
+			index = 209
+			male = { 1 = lasher_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		lava2_01 = {
+			index = 210
+			male = { 1 = lava2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		lava_01 = {
+			index = 211
+			male = { 1 = lava_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		leizi2_01 = {
+			index = 212
+			male = { 1 = leizi2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		leizi_01 = {
+			index = 213
+			male = { 1 = leizi_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		lemuen_01 = {
+			index = 214
+			male = { 1 = lemuen_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		lessng_01 = {
+			index = 215
+			male = { 1 = lessng_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		leto_01 = {
+			index = 216
+			male = { 1 = leto_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		liesel_01 = {
+			index = 217
+			male = { 1 = liesel_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		lin_01 = {
+			index = 218
+			male = { 1 = lin_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ling_01 = {
+			index = 219
+			male = { 1 = ling_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		lionhd_01 = {
+			index = 220
+			male = { 1 = lionhd_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		lisa_01 = {
+			index = 221
+			male = { 1 = lisa_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		liskam_01 = {
+			index = 222
+			male = { 1 = liskam_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		lmlee_01 = {
+			index = 223
+			male = { 1 = lmlee_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		logos_01 = {
+			index = 224
+			male = { 1 = logos_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		lolxh_01 = {
+			index = 225
+			male = { 1 = lolxh_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		lumen_01 = {
+			index = 226
+			male = { 1 = lumen_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		lunacu_01 = {
+			index = 227
+			male = { 1 = lunacu_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		luton_01 = {
+			index = 228
+			male = { 1 = luton_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		makiri_01 = {
+			index = 229
+			male = { 1 = makiri_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		makoto_01 = {
+			index = 230
+			male = { 1 = makoto_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		malist_01 = {
+			index = 231
+			male = { 1 = malist_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		mantic_01 = {
+			index = 232
+			male = { 1 = mantic_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		mantra_01 = {
+			index = 233
+			male = { 1 = mantra_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		marcil_01 = {
+			index = 234
+			male = { 1 = marcil_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		mberry_01 = {
+			index = 235
+			male = { 1 = mberry_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		mcnist_01 = {
+			index = 236
+			male = { 1 = mcnist_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		medic2_01 = {
+			index = 237
+			male = { 1 = medic2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		melan_01 = {
+			index = 238
+			male = { 1 = melan_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		melnte_01 = {
+			index = 239
+			male = { 1 = melnte_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		meteo_01 = {
+			index = 240
+			male = { 1 = meteo_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		mgllan_01 = {
+			index = 241
+			male = { 1 = mgllan_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		midn_01 = {
+			index = 242
+			male = { 1 = midn_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		milu_01 = {
+			index = 243
+			male = { 1 = milu_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		mint_01 = {
+			index = 244
+			male = { 1 = mint_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		mitm_01 = {
+			index = 245
+			male = { 1 = mitm_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		mizuki_01 = {
+			index = 246
+			male = { 1 = mizuki_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		mlynar_01 = {
+			index = 247
+			male = { 1 = mlynar_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		mlyss_01 = {
+			index = 248
+			male = { 1 = mlyss_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		mm_01 = {
+			index = 249
+			male = { 1 = mm_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		moeshd_01 = {
+			index = 250
+			male = { 1 = moeshd_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		monstr_01 = {
+			index = 251
+			male = { 1 = monstr_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		morgan_01 = {
+			index = 252
+			male = { 1 = morgan_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		mortis_01 = {
+			index = 253
+			male = { 1 = mortis_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		mostma_01 = {
+			index = 254
+			male = { 1 = mostma_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		mudrok_01 = {
+			index = 255
+			male = { 1 = mudrok_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+	}
+	RIprops_2 = {	
+		gene_RI_blank_2 = {
+			index = 0
+		}
+		myrrh_01 = {
+			index = 1
+			male = { 1 = myrrh_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		myrtle_01 = {
+			index = 2
+			male = { 1 = myrtle_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		narant_01 = {
+			index = 3
+			male = { 1 = narant_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		nasti_01 = {
+			index = 4
+			male = { 1 = nasti_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		nblade_01 = {
+			index = 5
+			male = { 1 = nblade_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ncdeer_01 = {
+			index = 6
+			male = { 1 = ncdeer_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		nearl2_01 = {
+			index = 7
+			male = { 1 = nearl2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		nearl_01 = {
+			index = 8
+			male = { 1 = nearl_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		necras_01 = {
+			index = 9
+			male = { 1 = necras_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		nian_01 = {
+			index = 10
+			male = { 1 = nian_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		nightm_01 = {
+			index = 11
+			male = { 1 = nightm_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		nights_01 = {
+			index = 12
+			male = { 1 = nights_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		noirc2_01 = {
+			index = 13
+			male = { 1 = noirc2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		noirc_01 = {
+			index = 14
+			male = { 1 = noirc_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		nothin_01 = {
+			index = 15
+			male = { 1 = nothin_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		nowell_01 = {
+			index = 16
+			male = { 1 = nowell_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		nymph_01 = {
+			index = 17
+			male = { 1 = nymph_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		oblvns_01 = {
+			index = 18
+			male = { 1 = oblvns_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		odda_01 = {
+			index = 19
+			male = { 1 = odda_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		orchd2_01 = {
+			index = 20
+			male = { 1 = orchd2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		orchid_01 = {
+			index = 21
+			male = { 1 = orchid_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		otter_01 = {
+			index = 22
+			male = { 1 = otter_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		palico_01 = {
+			index = 23
+			male = { 1 = palico_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		pallas_01 = {
+			index = 24
+			male = { 1 = pallas_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		panda_01 = {
+			index = 25
+			male = { 1 = panda_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		papyrs_01 = {
+			index = 26
+			male = { 1 = papyrs_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		pasngr_01 = {
+			index = 27
+			male = { 1 = pasngr_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		peacok_01 = {
+			index = 28
+			male = { 1 = peacok_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		pedro_01 = {
+			index = 29
+			male = { 1 = pedro_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		pepe_01 = {
+			index = 30
+			male = { 1 = pepe_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		peper_01 = {
+			index = 31
+			male = { 1 = peper_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		phatm2_01 = {
+			index = 32
+			male = { 1 = phatm2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		phatom_01 = {
+			index = 33
+			male = { 1 = phatom_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		phenxi_01 = {
+			index = 34
+			male = { 1 = phenxi_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		philae_01 = {
+			index = 35
+			male = { 1 = philae_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		phonor_01 = {
+			index = 36
+			male = { 1 = phonor_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		pianst_01 = {
+			index = 37
+			male = { 1 = pianst_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		pinecn_01 = {
+			index = 38
+			male = { 1 = pinecn_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		platnm_01 = {
+			index = 39
+			male = { 1 = platnm_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		plosis_01 = {
+			index = 40
+			male = { 1 = plosis_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		poca_01 = {
+			index = 41
+			male = { 1 = poca_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		podego_01 = {
+			index = 42
+			male = { 1 = podego_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		popka_01 = {
+			index = 43
+			male = { 1 = popka_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		prove_01 = {
+			index = 44
+			male = { 1 = prove_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		provs_01 = {
+			index = 45
+			male = { 1 = provs_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		pudd_01 = {
+			index = 46
+			male = { 1 = pudd_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		puzzle_01 = {
+			index = 47
+			male = { 1 = puzzle_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		qanik_01 = {
+			index = 48
+			male = { 1 = qanik_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		qiubai_01 = {
+			index = 49
+			male = { 1 = qiubai_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		quartz_01 = {
+			index = 50
+			male = { 1 = quartz_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		quercu_01 = {
+			index = 51
+			male = { 1 = quercu_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		radian_01 = {
+			index = 52
+			male = { 1 = radian_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		rang_01 = {
+			index = 53
+			male = { 1 = rang_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ray_01 = {
+			index = 54
+			male = { 1 = ray_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		rdoc_01 = {
+			index = 55
+			male = { 1 = rdoc_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		reckpr_01 = {
+			index = 56
+			male = { 1 = reckpr_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		red_01 = {
+			index = 57
+			male = { 1 = red_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		reed2_01 = {
+			index = 58
+			male = { 1 = reed2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		rfalcn_01 = {
+			index = 59
+			male = { 1 = rfalcn_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		rfrost_01 = {
+			index = 60
+			male = { 1 = rfrost_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		rmixer_01 = {
+			index = 61
+			male = { 1 = rmixer_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		robin_01 = {
+			index = 62
+			male = { 1 = robin_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		robrta_01 = {
+			index = 63
+			male = { 1 = robrta_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		rockr_01 = {
+			index = 64
+			male = { 1 = rockr_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		rope_01 = {
+			index = 65
+			male = { 1 = rope_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		rosesa_01 = {
+			index = 66
+			male = { 1 = rosesa_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		rosmon_01 = {
+			index = 67
+			male = { 1 = rosmon_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		saga_01 = {
+			index = 68
+			male = { 1 = saga_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		savage_01 = {
+			index = 69
+			male = { 1 = savage_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		sbell2_01 = {
+			index = 70
+			male = { 1 = sbell2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		scave_01 = {
+			index = 71
+			male = { 1 = scave_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		sddrag_01 = {
+			index = 72
+			male = { 1 = sddrag_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		sensi_01 = {
+			index = 73
+			male = { 1 = sensi_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		serum_01 = {
+			index = 74
+			male = { 1 = serum_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		sesa_01 = {
+			index = 75
+			male = { 1 = sesa_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		shining_01 = {
+			index = 76
+			male = { 1 = shining_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		shotst_01 = {
+			index = 77
+			male = { 1 = shotst_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		shu_01 = {
+			index = 78
+			male = { 1 = shu_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		shwaz_01 = {
+			index = 79
+			male = { 1 = shwaz_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		sidero_01 = {
+			index = 80
+			male = { 1 = sidero_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		siege2_01 = {
+			index = 81
+			male = { 1 = siege2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		siege_01 = {
+			index = 82
+			male = { 1 = siege_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		silent_01 = {
+			index = 83
+			male = { 1 = silent_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		skadi2_01 = {
+			index = 84
+			male = { 1 = skadi2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		skadi_01 = {
+			index = 85
+			male = { 1 = skadi_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		skfire_01 = {
+			index = 86
+			male = { 1 = skfire_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		skgoat_01 = {
+			index = 87
+			male = { 1 = skgoat_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		skybx_01 = {
+			index = 88
+			male = { 1 = skybx_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		slbell_01 = {
+			index = 89
+			male = { 1 = slbell_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		slchan_01 = {
+			index = 90
+			male = { 1 = slchan_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		sleach_01 = {
+			index = 91
+			male = { 1 = sleach_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		slent2_01 = {
+			index = 92
+			male = { 1 = slent2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		snakek_01 = {
+			index = 93
+			male = { 1 = snakek_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		snhunt_01 = {
+			index = 94
+			male = { 1 = snhunt_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		snsant_01 = {
+			index = 95
+			male = { 1 = snsant_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		sntlla_01 = {
+			index = 96
+			male = { 1 = sntlla_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		sophia_01 = {
+			index = 97
+			male = { 1 = sophia_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		sora_01 = {
+			index = 98
+			male = { 1 = sora_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		spikes_01 = {
+			index = 99
+			male = { 1 = spikes_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		spot_01 = {
+			index = 100
+			male = { 1 = spot_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		spuria_01 = {
+			index = 101
+			male = { 1 = spuria_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		sqrrel_01 = {
+			index = 102
+			male = { 1 = sqrrel_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		strong_01 = {
+			index = 103
+			male = { 1 = strong_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		stward_01 = {
+			index = 104
+			male = { 1 = stward_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		sunbr_01 = {
+			index = 105
+			male = { 1 = sunbr_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		surfer_01 = {
+			index = 106
+			male = { 1 = surfer_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		surtr_01 = {
+			index = 107
+			male = { 1 = surtr_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		susuro_01 = {
+			index = 108
+			male = { 1 = susuro_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		svash2_01 = {
+			index = 109
+			male = { 1 = svash2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		svrash_01 = {
+			index = 110
+			male = { 1 = svrash_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		swire2_01 = {
+			index = 111
+			male = { 1 = swire2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		swire_01 = {
+			index = 112
+			male = { 1 = swire_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		swllow_01 = {
+			index = 113
+			male = { 1 = swllow_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		tachak_01 = {
+			index = 114
+			male = { 1 = tachak_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		takila_01 = {
+			index = 115
+			male = { 1 = takila_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		talr_01 = {
+			index = 116
+			male = { 1 = talr_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		tanya_01 = {
+			index = 117
+			male = { 1 = tanya_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		taraxa_01 = {
+			index = 118
+			male = { 1 = taraxa_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		tecno_01 = {
+			index = 119
+			male = { 1 = tecno_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		texas2_01 = {
+			index = 120
+			male = { 1 = texas2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		texas_01 = {
+			index = 121
+			male = { 1 = texas_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		therex_01 = {
+			index = 122
+			male = { 1 = therex_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		thorn2_01 = {
+			index = 123
+			male = { 1 = thorn2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		thorns_01 = {
+			index = 124
+			male = { 1 = thorns_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		threye_01 = {
+			index = 125
+			male = { 1 = threye_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		thumpy_01 = {
+			index = 126
+			male = { 1 = thumpy_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		tiger_01 = {
+			index = 127
+			male = { 1 = tiger_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		tinman_01 = {
+			index = 128
+			male = { 1 = tinman_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		tippi_01 = {
+			index = 129
+			male = { 1 = tippi_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		titi_01 = {
+			index = 130
+			male = { 1 = titi_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		tknogi_01 = {
+			index = 131
+			male = { 1 = tknogi_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		tmoris_01 = {
+			index = 132
+			male = { 1 = tmoris_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		tmslot_01 = {
+			index = 133
+			male = { 1 = tmslot_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		toddi_01 = {
+			index = 134
+			male = { 1 = toddi_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		tomimi_01 = {
+			index = 135
+			male = { 1 = tomimi_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		totter_01 = {
+			index = 136
+			male = { 1 = totter_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		turdus_01 = {
+			index = 137
+			male = { 1 = turdus_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		tuye_01 = {
+			index = 138
+			male = { 1 = tuye_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		typhon_01 = {
+			index = 139
+			male = { 1 = typhon_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		udflow_01 = {
+			index = 140
+			male = { 1 = udflow_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ulika_01 = {
+			index = 141
+			male = { 1 = ulika_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		ulpia_01 = {
+			index = 142
+			male = { 1 = ulpia_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		utage_01 = {
+			index = 143
+			male = { 1 = utage_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		varkis_01 = {
+			index = 144
+			male = { 1 = varkis_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		veen_01 = {
+			index = 145
+			male = { 1 = veen_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		vendla_01 = {
+			index = 146
+			male = { 1 = vendla_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		vigil_01 = {
+			index = 147
+			male = { 1 = vigil_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		vigna_01 = {
+			index = 148
+			male = { 1 = vigna_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		vodfox_01 = {
+			index = 149
+			male = { 1 = vodfox_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		vrdant_01 = {
+			index = 150
+			male = { 1 = vrdant_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		vulpis_01 = {
+			index = 151
+			male = { 1 = vulpis_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		vvana_01 = {
+			index = 152
+			male = { 1 = vvana_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		waaifu_01 = {
+			index = 153
+			male = { 1 = waaifu_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		wang_01 = {
+			index = 154
+			male = { 1 = wang_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		wanqin_01 = {
+			index = 155
+			male = { 1 = wanqin_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		warmy_01 = {
+			index = 156
+			male = { 1 = warmy_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		weedy_01 = {
+			index = 157
+			male = { 1 = weedy_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		whispr_01 = {
+			index = 158
+			male = { 1 = whispr_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		whitew_01 = {
+			index = 159
+			male = { 1 = whitew_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		whitw2_01 = {
+			index = 160
+			male = { 1 = whitw2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		wildmn_01 = {
+			index = 161
+			male = { 1 = wildmn_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		windft_01 = {
+			index = 162
+			male = { 1 = windft_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		wintim_01 = {
+			index = 163
+			male = { 1 = wintim_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		wisdel_01 = {
+			index = 164
+			male = { 1 = wisdel_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		wscoot_01 = {
+			index = 165
+			male = { 1 = wscoot_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		wulfen_01 = {
+			index = 166
+			male = { 1 = wulfen_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		wyvern_01 = {
+			index = 167
+			male = { 1 = wyvern_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		xingzh_01 = {
+			index = 168
+			male = { 1 = xingzh_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		yak_01 = {
+			index = 169
+			male = { 1 = yak_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		yato2_01 = {
+			index = 170
+			male = { 1 = yato2_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		yu_01 = {
+			index = 171
+			male = { 1 = yu_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		yukari_01 = {
+			index = 172
+			male = { 1 = yukari_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		yuki_01 = {
+			index = 173
+			male = { 1 = yuki_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		zebra_01 = {
+			index = 174
+			male = { 1 = zebra_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		zumama_01 = {
+			index = 175
+			male = { 1 = zumama_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+		zuole_01 = {
+			index = 176
+			male = { 1 = zuole_01 }
+			female = male
+			boy = male
+			girl = male
+			adolescent_boy = male
+			adolescent_girl = male
+			infant = male
+		}
+	}
+}
