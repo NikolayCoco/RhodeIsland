@@ -200,7 +200,6 @@ kalts2_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "
 kalts_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "kalts_01_entity" } }
 kazema_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "kazema_01_entity" } }
 kichi_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "kichi_01_entity" } }
-kirara_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "kirara_01_entity" } }
 kjera_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "kjera_01_entity" } }
 kormr_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "kormr_01_entity" } }
 kroos2_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "kroos2_01_entity" } }
@@ -313,6 +312,7 @@ red_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "red
 reed2_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "reed2_01_entity" } }
 rfalcn_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "rfalcn_01_entity" } }
 rfrost_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "rfrost_01_entity" } }
+rikirara_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "rikirara_01_entity" } }
 rmixer_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "rmixer_01_entity" } }
 robin_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "robin_01_entity" } }
 robrta_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "robrta_01_entity" } }

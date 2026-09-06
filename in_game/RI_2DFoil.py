@@ -15,6 +15,12 @@ MOD_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # 本文
 GFXMODPATH = os.path.join(MOD_ROOT, "in_game")
 MODPREFIX = "RI"
 
+# 与 DvT(原神) 撞 code 的干员：立绘/实体键改为唯一短名，但 trait 仍绑定 RI_<原code>_01_trait
+# 防止同 playset 下与 DvT 产生重复 accessory/entity/modifier 键。
+TRAIT_OVERRIDE = {
+    "rikirara_01": "RI_kirara_01_trait",
+}
+
 # ---- 源立绘（不提交，见 艺术资源_干员立绘_清单.tsv）：<国家>/<code>_01.png ----
 SRC_DIR = os.path.join(MOD_ROOT, "艺术资源_干员立绘")
 CANVAS = 512            # 目标边长；DXT 族要求 4 的倍数（DvT 成品 = 512x512）
@@ -125,6 +131,7 @@ def bind_all():
         except ValueError:
             num_tail = 0
         if num_tail <= 50:
+            trait = TRAIT_OVERRIDE.get(shortname, MODPREFIX + "_" + shortname + "_trait")
             out_gfxmodifier.write('''
 \t''' + shortname + ''' = {
 \t\tdna_modifiers = {
@@ -141,7 +148,7 @@ def bind_all():
 \t\t\t\tadd = 255''')
             out_gfxmodifier.write('''
 \t\t\t\t''' + MODPREFIX + '''_2D_portrait_trigger = yes
-\t\t\t\thas_trait = ''' + MODPREFIX + '''_''' + shortname + '''_trait
+\t\t\t\thas_trait = ''' + trait + '''
 \t\t\t}
 \t\t}
 \t}''')

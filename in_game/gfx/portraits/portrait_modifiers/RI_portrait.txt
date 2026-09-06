@@ -3638,24 +3638,6 @@ RI_portrait = {
 			}
 		}
 	}
-	kirara_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = RIprops_1
-				template = kirara_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				RI_2D_portrait_trigger = yes
-				has_trait = RI_kirara_01_trait
-			}
-		}
-	}
 	kjera_01 = {
 		dna_modifiers = {
 			accessory = {
@@ -4596,7 +4578,7 @@ RI_portrait = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
-				gene = RIprops_2
+				gene = RIprops_1
 				template = myrrh_01
 				value = 0.5
 			}
@@ -5669,6 +5651,24 @@ RI_portrait = {
 				add = 255
 				RI_2D_portrait_trigger = yes
 				has_trait = RI_rfrost_01_trait
+			}
+		}
+	}
+	rikirara_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = RIprops_2
+				template = rikirara_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				RI_2D_portrait_trigger = yes
+				has_trait = RI_kirara_01_trait
 			}
 		}
 	}

@@ -3636,24 +3636,6 @@ entity = {
 }
 
 pdxmesh = {
-	name = "kirara_01_mesh"
-	file = "hm_prophet.mesh"
-	scale = 0.8
-	meshsettings = {
-		name = "prophet_shieldShape"
-		index = 0
-		texture_diffuse = "kirara_01_diffuse.dds"
-		texture_specular = "kirara_01_diffuse.dds"
-		shader = "portrait_attachment_alpha_to_coverage"
-		shader_file = "gfx/hmportrait.shader"
-	}
-}
-entity = {
-	name = "kirara_01_entity"
-	pdxmesh = "kirara_01_mesh"
-}
-
-pdxmesh = {
 	name = "kjera_01_mesh"
 	file = "hm_prophet.mesh"
 	scale = 0.8
@@ -5667,6 +5649,24 @@ pdxmesh = {
 entity = {
 	name = "rfrost_01_entity"
 	pdxmesh = "rfrost_01_mesh"
+}
+
+pdxmesh = {
+	name = "rikirara_01_mesh"
+	file = "hm_prophet.mesh"
+	scale = 0.8
+	meshsettings = {
+		name = "prophet_shieldShape"
+		index = 0
+		texture_diffuse = "rikirara_01_diffuse.dds"
+		texture_specular = "rikirara_01_diffuse.dds"
+		shader = "portrait_attachment_alpha_to_coverage"
+		shader_file = "gfx/hmportrait.shader"
+	}
+}
+entity = {
+	name = "rikirara_01_entity"
+	pdxmesh = "rikirara_01_mesh"
 }
 
 pdxmesh = {
