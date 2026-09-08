@@ -400,7 +400,7 @@ terra_griffin_culture = {
 
 }
 terra_blooddemon_culture = {
-	language = common_language
+	language = hebrew_language
 
 	color = RI_main_color
 
@@ -414,7 +414,7 @@ terra_blooddemon_culture = {
 
 }
 terra_wendigo_culture = {
-	language = common_language
+	language = hebrew_language
 
 	color = RI_main_color
 
@@ -428,7 +428,7 @@ terra_wendigo_culture = {
 
 }
 terra_corrupter_culture = {
-	language = common_language
+	language = hebrew_language
 
 	color = RI_main_color
 
@@ -442,7 +442,7 @@ terra_corrupter_culture = {
 
 }
 terra_goliath_culture = {
-	language = common_language
+	language = hebrew_language
 
 	color = RI_main_color
 
@@ -456,7 +456,7 @@ terra_goliath_culture = {
 
 }
 terra_cyclops_culture = {
-	language = common_language
+	language = hebrew_language
 
 	color = RI_main_color
 
@@ -470,7 +470,7 @@ terra_cyclops_culture = {
 
 }
 terra_banshee_culture = {
-	language = common_language
+	language = hebrew_language
 
 	color = RI_main_color
 
@@ -484,7 +484,7 @@ terra_banshee_culture = {
 
 }
 terra_ifrit_culture = {
-	language = common_language
+	language = hebrew_language
 
 	color = RI_main_color
 
@@ -498,7 +498,7 @@ terra_ifrit_culture = {
 
 }
 terra_lich_culture = {
-	language = common_language
+	language = hebrew_language
 
 	color = RI_main_color
 
@@ -512,7 +512,7 @@ terra_lich_culture = {
 
 }
 terra_mindeater_culture = {
-	language = common_language
+	language = hebrew_language
 
 	color = RI_main_color
 
@@ -526,7 +526,7 @@ terra_mindeater_culture = {
 
 }
 terra_changeling_culture = {
-	language = common_language
+	language = hebrew_language
 
 	color = RI_main_color
 
@@ -540,7 +540,7 @@ terra_changeling_culture = {
 
 }
 terra_stonewing_culture = {
-	language = common_language
+	language = hebrew_language
 
 	color = RI_main_color
 
@@ -554,7 +554,7 @@ terra_stonewing_culture = {
 
 }
 terra_fallenangel_culture = {
-	language = common_language
+	language = latin_language
 
 	color = RI_main_color
 
@@ -570,7 +570,7 @@ terra_fallenangel_culture = {
 
 # 泰拉组：岁/巨兽/海嗣；萨卡兹组：死魂灵
 terra_sui_culture = {
-	language = common_language
+	language = classical_chinese_language
 
 	color = RI_main_color
 
@@ -613,7 +613,7 @@ terra_seaborn_culture = {
 }
 # 死魂灵（萨卡兹王庭）
 terra_deadsoul_culture = {
-	language = common_language
+	language = hebrew_language
 
 	color = RI_main_color
 
@@ -628,7 +628,7 @@ terra_deadsoul_culture = {
 }
 # 萨卡兹亚种：梦魔
 terra_dreamdemon_culture = {
-	language = common_language
+	language = hebrew_language
 
 	color = RI_main_color
 
