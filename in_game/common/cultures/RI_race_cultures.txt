@@ -1,5 +1,5 @@
 terra_savra_culture = {
-	language = common_language
+	language = south_arabic_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -8,7 +8,7 @@ terra_savra_culture = {
 }
 
 terra_zalak_culture = {
-	language = common_language
+	language = english_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -17,7 +17,7 @@ terra_zalak_culture = {
 }
 
 terra_sarkaz_culture = {
-	language = common_language
+	language = hebrew_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -35,7 +35,7 @@ terra_feline_culture = {
 }
 
 terra_lupo_culture = {
-	language = common_language
+	language = north_italian_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -44,7 +44,7 @@ terra_lupo_culture = {
 }
 
 terra_liberi_culture = {
-	language = common_language
+	language = spanish_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -53,7 +53,7 @@ terra_liberi_culture = {
 }
 
 terra_archosauria_culture = {
-	language = common_language
+	language = hindustani_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -62,7 +62,7 @@ terra_archosauria_culture = {
 }
 
 terra_caprinae_culture = {
-	language = common_language
+	language = german_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -71,7 +71,7 @@ terra_caprinae_culture = {
 }
 
 terra_sankta_culture = {
-	language = common_language
+	language = latin_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -89,7 +89,7 @@ terra_vulpo_culture = {
 }
 
 terra_cautus_culture = {
-	language = common_language
+	language = pama_nyungan_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -98,7 +98,7 @@ terra_cautus_culture = {
 }
 
 terra_aegir_culture = {
-	language = common_language
+	language = portuguese_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -107,7 +107,7 @@ terra_aegir_culture = {
 }
 
 terra_kuranta_culture = {
-	language = common_language
+	language = west_slavic_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -116,7 +116,7 @@ terra_kuranta_culture = {
 }
 
 terra_anaty_culture = {
-	language = common_language
+	language = yukaghir_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -125,7 +125,7 @@ terra_anaty_culture = {
 }
 
 terra_fortuna_culture = {
-	language = common_language
+	language = greek_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -134,7 +134,7 @@ terra_fortuna_culture = {
 }
 
 terra_rebbah_culture = {
-	language = common_language
+	language = arabic_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -143,7 +143,7 @@ terra_rebbah_culture = {
 }
 
 terra_elafia_culture = {
-	language = common_language
+	language = sami_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -152,7 +152,7 @@ terra_elafia_culture = {
 }
 
 terra_perro_culture = {
-	language = common_language
+	language = spanish_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -161,7 +161,7 @@ terra_perro_culture = {
 }
 
 terra_oni_culture = {
-	language = common_language
+	language = japanese_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -170,7 +170,7 @@ terra_oni_culture = {
 }
 
 terra_dragon_culture = {
-	language = common_language
+	language = classical_chinese_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -179,7 +179,7 @@ terra_dragon_culture = {
 }
 
 terra_dulin_culture = {
-	language = common_language
+	language = scandinavian_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -188,7 +188,7 @@ terra_dulin_culture = {
 }
 
 terra_vouivre_culture = {
-	language = common_language
+	language = english_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -197,7 +197,7 @@ terra_vouivre_culture = {
 }
 
 terra_ursus_culture = {
-	language = common_language
+	language = east_slavic_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -215,7 +215,7 @@ terra_fedia_culture = {
 }
 
 terra_anasa_culture = {
-	language = common_language
+	language = turkic_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -224,7 +224,7 @@ terra_anasa_culture = {
 }
 
 terra_qilin_culture = {
-	language = common_language
+	language = mandarin_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -233,7 +233,7 @@ terra_qilin_culture = {
 }
 
 terra_anura_culture = {
-	language = common_language
+	language = persian_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -251,7 +251,7 @@ terra_elf_culture = {
 }
 
 terra_cerato_culture = {
-	language = common_language
+	language = arabic_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -260,7 +260,7 @@ terra_cerato_culture = {
 }
 
 terra_petram_culture = {
-	language = common_language
+	language = arabic_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -269,7 +269,7 @@ terra_petram_culture = {
 }
 
 terra_manticore_culture = {
-	language = common_language
+	language = arabic_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -278,7 +278,7 @@ terra_manticore_culture = {
 }
 
 terra_draco_culture = {
-	language = common_language
+	language = brythonic_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -287,7 +287,7 @@ terra_draco_culture = {
 }
 
 terra_aslan_culture = {
-	language = common_language
+	language = french_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -305,7 +305,7 @@ terra_pilosa_culture = {
 }
 
 terra_itra_culture = {
-	language = common_language
+	language = tibetan_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
