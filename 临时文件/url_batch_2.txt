@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=信仰搅拌机|假日威龙陈|傀影|克洛丝|八幡海铃|冬时|冰酿|凛冬|凛御银灰|凛视|凯尔希|凯尔希·思衡托|凯瑟琳|初雪|刺玫|刻俄柏|刻刀|医生|华法琳|协律|卡夫卡|卡涅利安|卡缇|卡达|历阵锐枪芬|双月|古米|可露希尔|可颂|史尔特尔|史都华德|号角|司霆惊蛰|吉星|吽|和弦|哈洛德|哈蒂娅|响石|嘉维尔|嘉辛塔|四月|因陀罗|图耶|圣约送葬人|圣聆初雪&format=json&formatversion=2

@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=灵知|炎狱炎熔|烈夏|烛煌|焰尾|焰影苇草|焰狐龙梓兰|熔泉|燧石|爱丽丝|特克诺|特米米|玛恩纳|玛露西尔|玫拉&format=json&formatversion=2

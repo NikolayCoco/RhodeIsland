@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=遥|郁金香|郁金香(卫戍协议)|酒神|酸糖|重岳|野鬃|钼铅|铃兰|铅踝|铎铃|铸铁|锏|锡人|闪击&format=json&formatversion=2

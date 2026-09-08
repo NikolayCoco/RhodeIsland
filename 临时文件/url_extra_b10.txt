@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=明椒|星极|星源|晓歌|暮落|暮落|暴雨|月禾|望|机械师|杏仁|杰克|松果|松桐|极光&format=json&formatversion=2

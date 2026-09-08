@@ -414,3 +414,7 @@ FodyWeavers.xsd
 # 二向箔立绘 dds（由 in_game/RI_2DFoil.py 从 艺术资源_干员立绘 生成，不提交）
 /in_game/gfx/models/props/RI/*_diffuse.dds
 
+
+# 工作区临时/中间产物（不入库）
+临时文件/
+

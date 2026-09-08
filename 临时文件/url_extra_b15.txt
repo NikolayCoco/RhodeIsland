@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=珊比|琳琅诗怀雅|琴柳|瑕光|瑰盐|电弧|白铁|百炼嘉维尔|盟约·辅助干员|真言|矩|石棉|石英|祐天寺若麦|稀音&format=json&formatversion=2

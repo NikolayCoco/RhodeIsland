@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=水月|水灯心|泡泡|波卜|波登可|泥岩|泰拉大陆调查团|洋灰|洛洛|流明|浊心斯卡蒂|海沫|海蒂|海霓|涤火杰西卡&format=json&formatversion=2

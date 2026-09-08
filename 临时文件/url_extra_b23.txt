@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=青枳|鞭刃|预备干员-先锋(卫戍协议)|预备干员-医疗(卫戍协议)|预备干员-后勤|预备干员-术师|预备干员-术师(卫戍协议)|预备干员-特种(卫戍协议)|预备干员-狙击|预备干员-狙击(卫戍协议)|预备干员-辅助(卫戍协议)|预备干员-近卫(卫戍协议)|预备干员-近战|预备干员-重装|预备干员-重装(卫戍协议)&format=json&formatversion=2

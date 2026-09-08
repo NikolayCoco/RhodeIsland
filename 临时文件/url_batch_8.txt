@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=耀骑士临光|老鲤|耶拉|聆音|能天使|至简|艾丝黛尔|艾丽妮|艾拉|艾雅法拉|芙兰卡|芙蓉|芬|芳汀|苇草|苍苔|苏苏洛|若叶睦|苦艾|荒芜拉普兰德|莎草|莫斯提马|莱伊|莱恩哈特|莱欧斯|菲亚梅塔|菲莱|蒂比|蓝毒|蕾缪安|薄绿|薇薇安娜|虎狼丸|蚀清|蛇屠箱|蜜莓|蜜蜡|行箸|衡沙|裁度|裂响|褐果|见行者|角峰|讯使|诗怀雅&format=json&formatversion=2

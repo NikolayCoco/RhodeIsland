@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=折桠|拜松|掠风|提丰|摆渡人|摩根|撷英调香师|斑点|斥罪|斩业星熊|断崖|断罪者|新约能天使|早露|时隙&format=json&formatversion=2

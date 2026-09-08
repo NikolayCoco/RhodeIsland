@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=阿|阿兰娜|阿斯卡纶|阿米娅(医疗)|阿米娅(近卫)|阿罗玛|隐德来希|隐现|雪猎|雪绒|雪雉|雷狼龙S空爆|霍尔海雅|霜华|露托&format=json&formatversion=2

@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=异客|弑君者|引星棘刺|归溟幽灵鲨|录武官|微风|忍冬|怒潮凛冬|惊蛰|慑砂|战车|截云|戴菲恩|承曦格雷伊|折光&format=json&formatversion=2

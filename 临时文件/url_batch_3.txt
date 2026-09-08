@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=地灵|坚雷|埃拉托|埃癸斯|塑心|塞雷娅|复奏|夏栎|夕|多萝西|夜刀|夜半|夜烟|夜莺|夜魔|天火|天空盒|奥斯塔|奥达|妮芙|娜仁图亚|娜斯提|子月|孑|守林人|安哲拉|安德切尔|安比尔|安洁莉娜|安赛尔|宴|寒檀|寒芒克洛丝|寻澜|导火索|小满|山|岳羽由加莉|崖心|嵯峨|巡林者|左乐|巫恋|布丁|布洛卡|帕拉斯&format=json&formatversion=2

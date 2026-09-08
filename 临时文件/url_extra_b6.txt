@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=夏栎|夕|多萝西|夜半|夜魔|天空盒|奥斯塔|奥达|妮芙|娜仁图亚|娜斯提|子月|孑|安哲拉|安比尔&format=json&formatversion=2

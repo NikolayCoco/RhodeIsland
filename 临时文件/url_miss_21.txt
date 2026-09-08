@@ -1,1 +1,0 @@
-https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=%E6%96%AD%E7%BD%AA%E8%80%85|%E6%96%B0%E7%BA%A6%E8%83%BD%E5%A4%A9%E4%BD%BF|%E6%97%A9%E9%9C%B2|%E6%97%B6%E9%9A%99&format=json&formatversion=2

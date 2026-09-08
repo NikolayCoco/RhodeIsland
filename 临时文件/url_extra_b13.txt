@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=淬羽赫默|深巡|深律|深靛|清流|渡桥|温米|温蒂|溯光星源|澄闪|濯尘芙蓉|火哨|火龙S黑角|灰毫|灰烬&format=json&formatversion=2

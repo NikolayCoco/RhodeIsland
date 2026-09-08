@@ -1,1 +1,0 @@
-﻿https://prts.wiki/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&titles=极境|林|柏喙|格劳克斯|桃金娘|桑葚|梅|棘刺|森蚺|森西|槐琥|歌蕾蒂娅|止颂|正义骑士号|死芒&format=json&formatversion=2
