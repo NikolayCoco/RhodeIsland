@@ -238,7 +238,7 @@ terra_anasa_culture = {
 }
 
 terra_qilin_culture = {
-	language = classical_chinese_language
+	language = northern_mandarin_dialect
 	color = RI_main_color
 	tags = { terra_gfx east_asian_gfx }
 	culture_groups = { terra_qilin_group chinese_group }
