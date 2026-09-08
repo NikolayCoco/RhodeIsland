@@ -1,3 +1,17 @@
+terra_culture = { # 泰拉
+	language = common_language
+	
+	color = RI_main_color
+	
+	tags = { terra_gfx european_gfx }
+	
+	opinions = {
+	}
+	culture_groups = {
+        terra_group
+	}
+}
+
 terra_savra_culture = {
 	language = south_arabic_language
 	color = RI_main_color
