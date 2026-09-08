@@ -337,7 +337,7 @@ terra_mech_culture = {
 
 	opinions = {
 	}
-	culture_groups = { terra_mech_group
+	culture_groups = { terra_group
 	}
 
 }
@@ -578,6 +578,80 @@ terra_fallenangel_culture = {
 	}
 	culture_groups = {
         terra_sankta_group
+	}
+
+}
+
+# 泰拉组：岁/巨兽/海嗣；萨卡兹组：死魂灵
+terra_sui_culture = {
+	language = common_language
+
+	color = RI_main_color
+
+	tags = { terra_gfx european_gfx }
+
+	opinions = {
+	}
+	culture_groups = {
+        terra_group
+	}
+
+}
+terra_greatbeast_culture = {
+	language = common_language
+
+	color = RI_main_color
+
+	tags = { terra_gfx european_gfx }
+
+	opinions = {
+	}
+	culture_groups = {
+        terra_group
+	}
+
+}
+terra_seaborn_culture = {
+	language = common_language
+
+	color = RI_main_color
+
+	tags = { terra_gfx european_gfx }
+
+	opinions = {
+	}
+	culture_groups = {
+        terra_group
+	}
+
+}
+# 死魂灵（萨卡兹王庭）
+terra_deadsoul_culture = {
+	language = common_language
+
+	color = RI_main_color
+
+	tags = { terra_gfx european_gfx }
+
+	opinions = {
+	}
+	culture_groups = {
+        terra_sarkaz_group
+	}
+
+}
+# 萨卡兹亚种：梦魔
+terra_dreamdemon_culture = {
+	language = common_language
+
+	color = RI_main_color
+
+	tags = { terra_gfx european_gfx }
+
+	opinions = {
+	}
+	culture_groups = {
+        terra_sarkaz_group
 	}
 
 }

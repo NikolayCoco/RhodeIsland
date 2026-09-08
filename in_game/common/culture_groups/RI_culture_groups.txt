@@ -24,9 +24,7 @@ terra_itra_group = { }
 terra_kuranta_group = { }
 terra_liberi_group = { }
 terra_lupo_group = { }
-terra_manticore_group = { }
-terra_mech_group = { }
-terra_oni_group = { }
+terra_manticore_group = { }terra_oni_group = { }
 terra_perro_group = { }
 terra_petram_group = { }
 terra_pilosa_group = { }
