@@ -112,7 +112,7 @@ terra_cautus_culture = {
 }
 
 terra_aegir_culture = {
-	language = portuguese_dialect
+	language = galician_dialect
 	color = RI_main_color
 	tags = { terra_gfx portuguese_gfx }
 	culture_groups = { terra_aegir_group iberian_group }
@@ -184,7 +184,7 @@ terra_oni_culture = {
 }
 
 terra_dragon_culture = {
-	language = northern_mandarin_dialect
+	language = classical_chinese_language
 	color = RI_main_color
 	tags = { terra_gfx east_asian_gfx }
 	culture_groups = { terra_dragon_group chinese_group }
@@ -238,7 +238,7 @@ terra_anasa_culture = {
 }
 
 terra_qilin_culture = {
-	language = northern_mandarin_dialect
+	language = classical_chinese_language
 	color = RI_main_color
 	tags = { terra_gfx east_asian_gfx }
 	culture_groups = { terra_qilin_group chinese_group }
@@ -584,7 +584,7 @@ terra_fallenangel_culture = {
 
 # 泰拉组：岁/巨兽/海嗣；萨卡兹组：死魂灵
 terra_sui_culture = {
-	language = northern_mandarin_dialect
+	language = classical_chinese_language
 
 	color = RI_main_color
 
@@ -612,7 +612,7 @@ terra_greatbeast_culture = {
 
 }
 terra_seaborn_culture = {
-	language = portuguese_dialect
+	language = galician_dialect
 
 	color = RI_main_color
 
