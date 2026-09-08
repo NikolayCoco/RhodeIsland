@@ -19,7 +19,6 @@ terra_elf_group = { }
 terra_fedia_group = { }
 terra_feline_group = { }
 terra_fortuna_group = { }
-terra_human_group = { }
 terra_itra_group = { }
 terra_kuranta_group = { }
 terra_liberi_group = { }

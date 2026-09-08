@@ -341,20 +341,6 @@ terra_mech_culture = {
 	}
 
 }
-# 人类（来自其他世界的联动伙伴）
-terra_human_culture = {
-	language = common_language
-
-	color = RI_main_color
-
-	tags = { terra_gfx european_gfx }
-
-	opinions = {
-	}
-	culture_groups = { terra_human_group
-	}
-
-}
 
 # 各族亚种
 terra_pegasus_culture = {
