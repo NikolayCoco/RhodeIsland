@@ -26,7 +26,7 @@ terra_sarkaz_culture = {
 }
 
 terra_feline_culture = {
-	language = common_language
+	language = french_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -260,7 +260,7 @@ terra_cerato_culture = {
 }
 
 terra_petram_culture = {
-	language = arabic_language
+	language = ethiopic_language
 	color = RI_main_color
 	tags = { terra_gfx european_gfx }
 	culture_groups = { terra_group }
@@ -311,4 +311,50 @@ terra_itra_culture = {
 	culture_groups = { terra_group }
 	opinions = {
 	}
+}
+
+# 奇美拉（阿米娅所属的神秘种族）
+terra_chimera_culture = {
+	language = common_language
+
+	color = RI_main_color
+
+	tags = { terra_gfx european_gfx }
+
+	opinions = {
+	}
+	culture_groups = {
+        terra_group
+	}
+
+}
+# 机械（非人机械造物：小车/机器人）
+terra_mech_culture = {
+	language = common_language
+
+	color = RI_main_color
+
+	tags = { terra_gfx european_gfx }
+
+	opinions = {
+	}
+	culture_groups = {
+        terra_group
+	}
+
+}
+# 人类（来自其他世界的联动伙伴）
+terra_human_culture = {
+	language = common_language
+
+	color = RI_main_color
+
+	tags = { terra_gfx european_gfx }
+
+	opinions = {
+	}
+	culture_groups = {
+        terra_group
+	}
+
 }
