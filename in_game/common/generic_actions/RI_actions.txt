@@ -1,11 +1,25 @@
 # 月卡（DvT 对应 AG_Pay_30）：立即 1080（6 源石），此后 30 个月每月 +200
 RI_Pay_30 = {
 	type = internationalorganization
-	show_in_gui_list = no
 
 	automation_tick = never
 	automation_tick_frequency = 12
+	show_message = no
+	icon = RI_Pay_30
+	ai_tick = never
 	
+	select_trigger = {
+		show_if = { NOT = { exists = scope:recipient } }
+		looking_for_a = international_organization
+		source = actor
+		target_flag = recipient
+		name = "choose_international_organization"
+		column = { data = name }
+		visible = {
+			exists = international_organization:RI_rhodes_IO
+			this = international_organization:RI_rhodes_IO
+		}
+	}
 	potential = {
 		
 	}
@@ -49,11 +63,25 @@ RI_Pay_30 = {
 # 源石开采 ￥648（恒按首充双倍）: 260 源石 = 46800 玉（DvT 对应 AG_Pay_648）
 RI_Pay_648 = {
 	type = internationalorganization
-	show_in_gui_list = no
 
 	automation_tick = never
 	automation_tick_frequency = 12
+	show_message = no
+	icon = RI_Pay_648
+	ai_tick = never
 	
+	select_trigger = {
+		show_if = { NOT = { exists = scope:recipient } }
+		looking_for_a = international_organization
+		source = actor
+		target_flag = recipient
+		name = "choose_international_organization"
+		column = { data = name }
+		visible = {
+			exists = international_organization:RI_rhodes_IO
+			this = international_organization:RI_rhodes_IO
+		}
+	}
 	potential = {
 		
 	}
@@ -83,11 +111,25 @@ RI_Pay_648 = {
 # 干员寻访：3000 玉随机获得一名干员（DvT 对应 AG_create_character）
 RI_create_character = {
 	type = internationalorganization
-	show_in_gui_list = no
 
 	automation_tick = never
 	automation_tick_frequency = 12
+	show_message = no
+	icon = RI_create_character
+	ai_tick = never
 	
+	select_trigger = {
+		show_if = { NOT = { exists = scope:recipient } }
+		looking_for_a = international_organization
+		source = actor
+		target_flag = recipient
+		name = "choose_international_organization"
+		column = { data = name }
+		visible = {
+			exists = international_organization:RI_rhodes_IO
+			this = international_organization:RI_rhodes_IO
+		}
+	}
 	potential = {
 		
 	}
@@ -116,11 +158,25 @@ RI_create_character = {
 # 干员登记：3000 玉向罗德岛补充 10 名干员（0.01）（DvT 对应 AG_create_pop）
 RI_create_pop = {
 	type = internationalorganization
-	show_in_gui_list = no
 
 	automation_tick = never
 	automation_tick_frequency = 12
+	show_message = no
+	icon = RI_create_pop
+	ai_tick = never
 	
+	select_trigger = {
+		show_if = { NOT = { exists = scope:recipient } }
+		looking_for_a = international_organization
+		source = actor
+		target_flag = recipient
+		name = "choose_international_organization"
+		column = { data = name }
+		visible = {
+			exists = international_organization:RI_rhodes_IO
+			this = international_organization:RI_rhodes_IO
+		}
+	}
 	potential = {
 		
 	}
@@ -174,11 +230,25 @@ RI_create_pop = {
 # 合成玉回兑龙门币（DvT 对应 AG_Primogem_for_golden）
 RI_Orundum_for_golden = {
 	type = internationalorganization
-	show_in_gui_list = no
 
 	automation_tick = never
 	automation_tick_frequency = 12
+	show_message = no
+	icon = RI_Orundum_for_golden
+	ai_tick = never
 	
+	select_trigger = {
+		show_if = { NOT = { exists = scope:recipient } }
+		looking_for_a = international_organization
+		source = actor
+		target_flag = recipient
+		name = "choose_international_organization"
+		column = { data = name }
+		visible = {
+			exists = international_organization:RI_rhodes_IO
+			this = international_organization:RI_rhodes_IO
+		}
+	}
 	potential = {
 
 	}

@@ -5,6 +5,20 @@ on_game_start = {
 }
 on_RI_start = {
     effect = {
+
+        # 1.4：setup 按书签年份分目录，start 目录不再被读取；新档由脚本兜底创建唯一的 IO
+        if = {
+            limit = { NOT = { exists = international_organization:RI_rhodes_IO } }
+            every_country = {
+                limit = { is_ai = no }
+                if = {
+                    limit = { NOT = { exists = international_organization:RI_rhodes_IO } }
+                    create_international_organization = {
+                        type = international_organization_type:RI_rhodes_IO
+                    }
+                }
+            }
+        }
         if = {
             limit = { NOT = { has_global_variable = RI_2D_portrait_enabled } }
             set_global_variable = RI_2D_portrait_enabled

@@ -1,6 +1,8 @@
 ri_pop = {
     color = RI_main_color
 
+	power_per_pop = 68 # 1.4: political influence is now carried by the pop type
+
 	pop_food_consumption = 1
 	grow = no
 	assimilation_conversion_factor = 0.0
