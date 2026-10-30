@@ -1,5 +1,13 @@
-organization_panel = {
-	 # 顶部标志和背景
+# RI 罗德岛面板 —— 使用 NCIOframe 共享 theme（P7 GUI 复用，DvT 验证通过后同步）
+#
+# 只保留 RI 的叶子素材：顶部徽记、货币栏内容（ncio_currency）、底部提示卡文案。
+# 其余（tab 可见性、变量栏可见性、数据动作列表、货币栏/提示卡骨架）全在 NCIOframe 的 ncio_io_theme。
+# 动作按钮由 generic_actions 自动列出（show_in_gui_list 已删、icon 已补、recipient visible 已加）。
+#
+# 回滚：git -C RhodeIsland checkout -- in_game/gui/panels/organization/RI_rhodes_IO.gui
+
+ncio_io_theme = {
+	# 顶部标志和背景
 	blockoverride "organization_panel_extra_item" {
 		allow_outside = yes
 		flowcontainer = {
@@ -38,197 +46,61 @@ organization_panel = {
 			}
 		}
 	}
-	# 概览
-    blockoverride "organization_overview_tab_visible" {
-        visible = yes
-    }
-    blockoverride "organization_panel_overview_visible" {
-        visible = "[InternationalOrganizationsView.Vars.NotExistOrHasValue( 'organizations', 'overview' )]"
-    }
-	blockoverride "organization_members_tab_down" {
-		down = "[InternationalOrganizationsView.Vars.HasValue( 'organizations', 'members' )]"
-	}
-	blockoverride "organization_panel_members_visible" {
-        visible = "[InternationalOrganizationsView.Vars.HasValue( 'organizations', 'members' )]"
-    }
-	# 变量栏
-	blockoverride "ios_information_header_visible" {
-		visible = yes
-	}
-	blockoverride "ios_information_header_content_extra_1" { # 合成玉
-		using = ios_header_content_extra_template
-		blockoverride "ios_header_content_extra" {
-			text_single = {
-				autoresize = yes
-				align = right
-				raw_text = "[GetPlayer.MakeScope.GetVariable('RI_Orundum').GetValue]"
+
+	# 变量栏内容（合成玉）
+	blockoverride "ncio_currency" {
+		text_single = {
+			autoresize = yes
+			align = right
+			raw_text = "[GetPlayer.MakeScope.GetVariable('RI_Orundum').GetValue]"
+		}
+		widget = {
+			size = { 24 24 }
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/icons/text/RI_Orundum.dds"
 			}
-			widget = {
-				size = { 24 24 }
-				icon = {
-					size = { 100% 100% }
-					texture = "gfx/interface/icons/text/RI_Orundum.dds"
+		}
+		tooltipwidget = {
+			ContextualTooltipType = {
+				blockoverride "title_icon" {
+					icon = {
+						texture = "gfx/interface/icons/text/RI_Orundum.dds"
+						size = { 42 42 }
+					}
 				}
-			}
-			tooltipwidget = {
-				ContextualTooltipType = {
-					blockoverride "title_icon" {
-						icon = {
-							texture = "gfx/interface/icons/text/RI_Orundum.dds"
-							size = { 42 42 }
+				blockoverride "title_text" {
+					text = "RI_Orundum"
+				}
+				blockoverride "tooltip_content" {
+					TooltipTextBlock = {
+						blockoverride "text" {
+							text = "RI_Orundum_desc"
 						}
 					}
-					blockoverride "title_text" {
-						text = "RI_Orundum"
-					}
-					blockoverride "tooltip_content" {
-						TooltipTextBlock = {
-							blockoverride "text" {
-								text = "RI_Orundum_desc"
-							}
+					TooltipTextBlock = {
+						blockoverride "block_title" {
+							text = "RI_Orundum_Change"
 						}
-						TooltipTextBlock = {
-							blockoverride "block_title" {
-								text = "RI_Orundum_Change"
-							}
-							blockoverride "text" {
-								text = "RI_Orundum_Change_Value"
-							}
+						blockoverride "text" {
+							text = "RI_Orundum_Change_Value"
 						}
 					}
 				}
 			}
 		}
 	}
-	# 主要行动
-    blockoverride "organization_main_actions_extra_visible" {
-        visible = yes 
-    }
-    blockoverride "organization_main_actions_extra" {
-		action_button_diamond = { # 月卡
-			size = {470 30}
-			title = "RI_Pay_30"
-			text = "RI_Pay_30"
-			actor = "[InternationalOrganizationsView.GetPlayer]"
-			left_action = {
-				action_name = "RI_Pay_30"
-			}
-            tooltipwidget = {
-                using = action_tooltip_pop_out
-				blockoverride "title_icon" {
-					icon = {
-						using = tooltip_title_icon_size
-						texture = "gfx/interface/icons/international_organizations/action/RI_Pay_30.dds"
-					}
-				}
-            }
-		}
-        action_button_diamond = { # 源石开采
-			size = {470 30}
-			title = "RI_Pay_648"
-			text = "RI_Pay_648"
-			actor = "[InternationalOrganizationsView.GetPlayer]"
-			left_action = {
-				action_name = "RI_Pay_648"
-			}
-			tooltipwidget = {
-                using = action_tooltip_pop_out
-				blockoverride "title_icon" {
-					icon = {
-						using = tooltip_title_icon_size
-						texture = "gfx/interface/icons/international_organizations/action/RI_Pay_648.dds"
-					}
-				}
-            }
-		}
-        action_button_diamond = { # 干员寻访
-			size = {470 30}
-			title = "RI_create_character"
-			text = "RI_create_character"
-			actor = "[InternationalOrganizationsView.GetPlayer]"
-			left_action = {
-				action_name = "RI_create_character"
-			}
-			tooltipwidget = {
-                using = action_tooltip_pop_out
-				blockoverride "title_icon" {
-					icon = {
-						using = tooltip_title_icon_size
-						texture = "gfx/interface/icons/international_organizations/action/RI_create_character.dds"
-					}
-				}
-            }
-		}
-        action_button_diamond = { # 干员登记
-			size = {470 30}
-			title = "RI_create_pop"
-			text = "RI_create_pop"
-			actor = "[InternationalOrganizationsView.GetPlayer]"
-			left_action = {
-				action_name = "RI_create_pop"
-			}
-			tooltipwidget = {
-                using = action_tooltip_pop_out
-				blockoverride "title_icon" {
-					icon = {
-						using = tooltip_title_icon_size
-						texture = "gfx/interface/icons/international_organizations/action/RI_create_pop.dds"
-					}
-				}
-            }
-		}
-        action_button_diamond = { # 回兑
-			size = {470 30}
-			title = "RI_Orundum_for_golden"
-			text = "RI_Orundum_for_golden"
-			actor = "[InternationalOrganizationsView.GetPlayer]"
-			left_action = {
-				action_name = "RI_Orundum_for_golden"
-			}
-			tooltipwidget = {
-                using = action_tooltip_pop_out
-				blockoverride "title_icon" {
-					icon = {
-						using = tooltip_title_icon_size
-						texture = "gfx/interface/icons/flat_icons/gold.dds"
-					}
-				}
-            }
-		}
-    }
-	# 底部教程
-	blockoverride "organization_overview_list_custom_bottom" {       
-        vbox = {
-            card_expandable = {
-                blockoverride "header_content" {
-                    icon = {
-                        size = { 30 30 }
-                        block "header_icon" {
-                            texture = "gfx/interface/icons/flat_icons/tabicons/hints.dds"
-                        }
-                        texture_density = 2
-                    }
-                    text_single = {
-                        block "header_text" {
-                            margin = { 10 0 }
-                            raw_text = "RI_rhodes_IO_hint_title"
-                        }
-                    }
-                    expand = {}
-                }
-                blockoverride "bottom_content" {
-                    hbox = {
-                        layoutpolicy_horizontal = expanding
-                        text_single = {
-                            margin = { 20 10 }
-                            text = "RI_rhodes_IO_hint_desc"
-                            multiline = yes
-                            autoresize = yes
-                            layoutpolicy_horizontal = expanding  
-                        }
-                    }
-                }  
-            } 
-        }
-    }
+
+	# 底部提示卡文案
+	blockoverride "ncio_hint_title" {
+		margin = { 10 0 }
+		raw_text = "RI_rhodes_IO_hint_title"
+	}
+	blockoverride "ncio_hint_desc" {
+		margin = { 20 10 }
+		text = "RI_rhodes_IO_hint_desc"
+		multiline = yes
+		autoresize = yes
+		layoutpolicy_horizontal = expanding
+	}
 }
