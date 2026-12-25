@@ -24,6 +24,18 @@
     [*]吞并其他国家后，可以获得其干员。
 [/olist]
 
+交流群：959166763
+欢迎来群里反馈意见和建议，更欢迎大家来玩，平时没事了可以吹水聊天，p社游戏、米游以及泛二次元相关话题都可以。
+欢迎订阅作者的二游IO系列mod[url=https://steamcommunity.com/workshop/filedetails/?id=3797431785] 可可酱的二游IO合集 [/url]
+欢迎订阅EU4原神奇观mod[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3402452670] 原神奇观及相关mod合集 [/url]
+
+[hr][/hr]
+12月25日更新v1.0.1
+[olist]
+    [*]更新了新角色。
+    [*]更新了切换精英阶段立绘的功能。
+[/olist]
+
 [hr][/hr]
 [h1]友情链接[/h1]
 [h2]作者的其他二游IOmod[/h2]
@@ -66,6 +78,18 @@ A small auxiliary anime-style mod.
     [*]Operators belong to the [Rhodes Island Operators] estate. Once you grant them privileges, you can hire them into your Cabinet, make them Commanders, or even Rulers, or assign them to govern your Subjects.
     [*]Rhodes Island outposts and medical Operators increase disease resistance and lessen the impact of epidemics; satisfied Operators also reduce rebellion.
     [*]After annexing other countries, you also gain their Operators.
+[/olist]
+
+QQ Group: 959166763
+Welcome to join our group. Feedback is welcome, and casual chat is even more welcome! Topics can range from Paradox games, miHoYo games, to general anime-related discussions.
+Welcome to author's anime-style IO mods:[url=https://steamcommunity.com/workshop/filedetails/?id=3797431785] 可可酱的二游IO合集 [/url]
+Also welcome to subscribe to the EU4 Genshin Monuments mod:[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3402452670] 原神奇观及相关mod合集 [/url]
+
+[hr][/hr]
+Update to v1.0.1 - Dec 25
+[olist]
+    [*]Added new characters.
+    [*]Updated the feature for switching Elite stage portraits.
 [/olist]
 
 [hr][/hr]
