@@ -1835,7 +1835,7 @@
  desc_RI_clemnt_02_trait: "@guard!克莱门莎，阿戈尔荣誉军团长、荣誉执政官、荣誉总战争设计师，负责阿戈尔已经或计划在陆上开展的一切项目。现以合作姿态协助罗德岛在伊比利亚及阿戈尔开展工作，并希望通过罗德岛与更多陆上政治实体建立合作关系。"
  RI_CI_Elite: "精英阶段立绘切换"
  RI_CI_Elite_concept: "$RI_CI_concept$"
- RI_CI_Elite_desc_specific: "在初始立绘与精英二立绘之间切换[recipient.GetName]的肖像。"
+ RI_CI_Elite_desc_specific: "切换[recipient.GetName]的精英阶段立绘肖像。"
  RI_CI_Elite_past: "[recipient.GetName]的精英阶段立绘已切换。"
  RI_CI_Elite_act_past: "[recipient.GetName]的精英阶段立绘已切换。"
  RI_CI_Elite_allow_text: "[recipient.GetName]拥有可切换的精英阶段立绘。"

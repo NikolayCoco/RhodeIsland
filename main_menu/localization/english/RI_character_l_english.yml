@@ -1835,7 +1835,7 @@
  desc_RI_clemnt_02_trait: "@guard!Clementia of Ægir, pleased to meet you."
  RI_CI_Elite: "Switch Elite Stage Portrait"
  RI_CI_Elite_concept: "$RI_CI_concept$"
- RI_CI_Elite_desc_specific: "Switch [recipient.GetName]'s portrait between the initial artwork and the Elite 2 artwork."
+ RI_CI_Elite_desc_specific: "Switch [recipient.GetName]'s elite stage portrait."
  RI_CI_Elite_past: "[recipient.GetName]'s elite stage portrait has been switched."
  RI_CI_Elite_act_past: "[recipient.GetName]'s elite stage portrait has been switched."
  RI_CI_Elite_allow_text: "[recipient.GetName] has an alternate elite stage portrait available."
