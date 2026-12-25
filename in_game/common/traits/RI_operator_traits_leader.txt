@@ -3016,3 +3016,101 @@ RI_zuole_01_trait_leader = {
 		army_infantry_power = 0.1
 	}
 }
+
+# ======== 2026-12-25 新增 12 名干员的 _01_trait_leader（按职业沿用既有数值） ========
+
+RI_hdbell_01_trait_leader = {
+	category = general
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		army_movement_speed = 0.1
+	}
+}
+
+RI_alga_01_trait_leader = {
+	category = general
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		army_infantry_power = 0.1
+	}
+}
+
+RI_renatu_01_trait_leader = {
+	category = general
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		regiment_reinforcement_speed = 0.15
+	}
+}
+
+RI_caledo_01_trait_leader = {
+	category = general
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		army_maintenance_cost = -0.1
+	}
+}
+
+RI_roland_01_trait_leader = {
+	category = general
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		army_artillery_power = 0.1
+	}
+}
+
+RI_toledo_01_trait_leader = {
+	category = general
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		land_morale_modifier = 0.05
+	}
+}
+
+RI_tocka_01_trait_leader = {
+	category = general
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		land_morale_modifier = 0.05
+	}
+}
+
+RI_hbound_01_trait_leader = {
+	category = general
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		army_movement_speed = 0.1
+	}
+}
+
+RI_morphs_01_trait_leader = {
+	category = general
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		army_artillery_power = 0.12
+	}
+}
+
+RI_dminon_01_trait_leader = {
+	category = general
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		army_movement_speed = 0.1
+	}
+}
+
+RI_oxi_01_trait_leader = {
+	category = general
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		army_infantry_power = 0.1
+	}
+}
+
+RI_clemnt_01_trait_leader = {
+	category = general
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		army_infantry_power = 0.1
+	}
+}

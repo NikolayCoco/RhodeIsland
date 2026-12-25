@@ -3016,3 +3016,3361 @@ RI_zuole_01_trait = {
 		character_cabinet_efficiency = 0.02
 	}
 }
+
+# ======== 2026-12-25 新增 12 名干员的 _01_trait（与既有干员同模板） ========
+
+RI_hdbell_01_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_alga_01_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_renatu_01_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_caledo_01_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_roland_01_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_toledo_01_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_tocka_01_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_hbound_01_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_morphs_01_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_dminon_01_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_oxi_01_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_clemnt_01_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+# ======== 精英阶段立绘切换：_02_trait（初始立绘，纯外观） ========
+# 每名可切换干员的 _02_trait 与 _01_trait 定义逐字相同，仅键名 _01 -> _02；
+# 切换由 RI_CI_Elite / RI_CI_Elite_effect 完成，肖像由 RI_portrait.txt 按 has_trait 选择。
+
+RI_christ_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_monstr_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_cqbw_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_haak_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_alanna_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_aroma_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_amiya_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ascln_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_sqrrel_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_aigis_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_erato_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ela_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_irene_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_estell_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_amgoat_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_iris_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_glaze_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_aglina_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_cuttle_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_rope_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_odda_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_aosta_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_tmoris_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_platnm_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_plosis_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ironmn_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_yuki_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_gvial2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_bibeak_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_varkis_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_bison_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_mint_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_savage_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_zebra_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_demetr_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_bena_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_sophia_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_coldst_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_bobb_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_podego_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_botany_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_pudd_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_broca_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_talr_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_bryota_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_gyuki_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_pianst_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_chen_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_greyy2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_gdglow_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_wscoot_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_judge_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_akafyu_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_chen3_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_qiubai_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_slbell_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_agoat2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_vigil_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_vendla_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_slent2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_saga_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_dagda_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_delphn_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_provs_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_fuze_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_texas_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_skgoat_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_jesca2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_tippi_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_radian_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_flower_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_wintim_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_bstalk_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_doberm_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_mitm_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ayer_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_peacok_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_doroth_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_chimes_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_spikes_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_philae_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_phenxi_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_oblvns_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_bpipe_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_kazema_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_taraxa_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_franka_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_liesel_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_glady_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_grani_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_glacus_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_greyy_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_sunbr_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ghost2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_rosesa_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_hadiya_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_harold_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_heidi_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_highmo_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_haini_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_kroos2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_sntlla_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_horn_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_hamoni_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_hodrer_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_helage_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_silent_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_chnut_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_shwaz_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ebnhlz_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_lasher_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_hmau_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_red_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_vigna_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_rfalcn_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_clour_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_bgsnow_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_bldsk_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_waaifu_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_whitw2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_huang_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ashlok_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_swllow_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ash_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_noirc2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_firwhl_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_hpsts_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_heyak_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_mcnist_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_kichi_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_aurora_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_elysm_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_thorns_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ccheal_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_jcinta_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_chiave_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_chen2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_durnar_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_texas2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_blkkgt_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_forcer_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_yak_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_strong_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_jaksel_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_jesica_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_makoto_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_bdhkgt_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_leizi_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ncdeer_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_phatm2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ju_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_cammou_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_kafka_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_billro_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_kalts_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_kalts2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_cathy_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_closur_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_moeshd_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_cutter_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_cerber_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_sora_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_spuria_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_archet_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_absin_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_phatom_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_whitew_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_lionhd_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_laios_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ray_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_bluep_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_lmlee_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_catap2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_liskam_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_lemuen_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_fang2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_gravel_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_leto_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_brownb_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_tanya_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_lin_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_nearl_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_swire2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_headbr_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_threye_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_svash2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_gnosis_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_lisa_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_graceb_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ling_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_lumen_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_shotst_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_takila_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_reckpr_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_luton_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_robrta_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_robin_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_lolxh_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_logos_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_rockr_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_windft_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_mlynar_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_marcil_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_mgllan_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_melnte_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_mm_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_otter_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_rosmon_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_puzzle_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_beewax_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_glider_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_peper_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_aphris_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_morgan_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_cetsyr_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_myrrh_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_mostma_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_mlyss_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_wulfen_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_frncat_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_aprot_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_narant_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_nasti_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_angel_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_nymph_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_mudrok_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_nian_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_headb2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_nowell_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_pallas_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_bubble_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_pedro_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_pepe_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_prove_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_chilc_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_yato2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_kirara_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_totter_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_sleach_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_buildr_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_scave_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_finlpp_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_vulpis_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_toddi_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_mortis_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_demkni_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_dolris_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_mberry_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_zumama_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_sensi_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_papyrs_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_f12yin_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_thumpy_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_blitz_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_shining_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_snakek_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_sesa_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_indigo_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_deepcl_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_baslin_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_udflow_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_sbell2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_excu2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_swire_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_mantic_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_asbest_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_quartz_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_tmslot_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_panda_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_serum_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_surtr_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_crosly_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_milu_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_shu_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_iana_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_rfrost_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_frostl_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_brigid_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_mizuki_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_leizi2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_skadi_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_necras_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_aprl_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_pinecn_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_makiri_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_excu_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_susuro_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_cello_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_halo2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_acdrop_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_flint_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_myrtle_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_tecno_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_tomimi_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_typhon_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_titi_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_skfire_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_skybx_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_tuye_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_siege_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_wanqin_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_wang_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_breeze_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_vvana_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_vrdant_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_siege2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_wisdel_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_veen_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_sddrag_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_weedy_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_warmy_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ulpia_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_turdus_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_nothin_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_vodfox_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_dusk_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_folivo_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ceylon_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_tinman_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_blemsh_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_quercu_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_cairn_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_grabds_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ctable_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_akkord_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_flwr2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_angel2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_rmixer_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_astesi_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_hsguma_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_halo_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_xingzh_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_almond_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_humus_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_whispr_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_snhunt_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_qanik_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_snsant_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_surfer_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_blackd_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_slchan_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_folnic_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_flameb_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_lava2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_utage_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_orchd2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_flamtl_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_reed2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_cement_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_haruka_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_nearl2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_kjera_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_wildmn_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_blkngt_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_nightm_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_nights_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_cgbird_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ifrit_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ines_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ethan_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_rdoc_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_pasngr_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_tiger_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_svrash_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_thorn2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_etlchi_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_inside_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ghost_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_amoris_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_yu_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_aglna2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_crow_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_fmout_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_fartth_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_tknogi_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_yukari_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_caper_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_ctrail_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_meteo_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_poca_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_hsgma2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_tachak_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_kaitou_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_branch_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_glassb_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_mantra_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_lessng_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_malist_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_chyue_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_blaze2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_sidero_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_skadi2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_hbisc2_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_lunacu_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_zuole_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_hdbell_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_alga_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_renatu_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_caledo_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_roland_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_toledo_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_tocka_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_hbound_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_morphs_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_dminon_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_oxi_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}
+
+RI_clemnt_02_trait = {
+	category = cabinet
+	allow = { RI_operator_trigger = yes }
+	modifier = {
+		character_cabinet_efficiency = 0.02
+	}
+}

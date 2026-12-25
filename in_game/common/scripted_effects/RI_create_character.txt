@@ -67,6 +67,32 @@ RI_create_operator = {
     }
 }
 
+# ================= 精英阶段立绘切换（仿 DvT_CI_Outfit_effect，纯外观） =================
+# 参数 code：仅当该干员拥有领袖特质时生效；在 _01_trait（默认 = 精英二立绘）与
+# _02_trait（初始立绘）之间互换个人特质。领袖特质 _01_trait_leader 不参与切换，
+# 所以已招募判定 / 存在性判定不受影响。
+RI_CI_Elite_effect = {
+    if = {
+        limit = {
+            has_trait = RI_$code$_01_trait_leader
+        }
+        if = {
+            limit = {
+                has_trait = RI_$code$_01_trait
+            }
+            remove_trait = trait:RI_$code$_01_trait
+            add_trait = trait:RI_$code$_02_trait
+        }
+        else = {
+            limit = {
+                has_trait = RI_$code$_02_trait
+            }
+            remove_trait = trait:RI_$code$_02_trait
+            add_trait = trait:RI_$code$_01_trait
+        }
+    }
+}
+
 RI_create_operator_c12fce = {
 	RI_create_operator = {
 		code = c12fce
@@ -6102,7 +6128,187 @@ RI_create_operator_zuole = {
 	}
 }
 
-# ================= 随机抽取（M2：全量 431 名实装干员等权） =================
+RI_create_operator_hdbell = {
+	RI_create_operator = {
+		code = hdbell
+		culture_key = terra_perro_culture
+		nameF = nameF_hdbell
+		nameL = nameL_Minos
+		age = 20
+		immortal = no
+		profession = specialist
+		belong = Minos
+		female_bool = yes
+		ability_level = 85
+	}
+}
+
+RI_create_operator_alga = {
+	RI_create_operator = {
+		code = alga
+		culture_key = terra_ursus_culture
+		nameF = nameF_alga
+		nameL = nameL_Ursus
+		age = 20
+		immortal = no
+		profession = guard
+		belong = Ursus
+		female_bool = yes
+		ability_level = 90
+	}
+}
+
+RI_create_operator_renatu = {
+	RI_create_operator = {
+		code = renatu
+		culture_key = terra_sarkaz_culture
+		nameF = nameF_renatu
+		nameL = nameL_Victoria
+		age = 16
+		immortal = no
+		profession = medic
+		belong = Victoria
+		female_bool = yes
+		ability_level = 90
+	}
+}
+
+RI_create_operator_caledo = {
+	RI_create_operator = {
+		code = caledo
+		culture_key = terra_sarkaz_culture
+		nameF = nameF_caledo
+		nameL = nameL_RhodesIsland
+		age = 16
+		immortal = no
+		profession = defender
+		belong = RhodesIsland
+		female_bool = yes
+		ability_level = 90
+	}
+}
+
+RI_create_operator_roland = {
+	RI_create_operator = {
+		code = roland
+		culture_key = terra_cautus_culture
+		nameF = nameF_roland
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = sniper
+		belong = Victoria
+		female_bool = no
+		ability_level = 90
+	}
+}
+
+RI_create_operator_toledo = {
+	RI_create_operator = {
+		code = toledo
+		culture_key = terra_liberi_culture
+		nameF = nameF_toledo
+		nameL = nameL_Iberia
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Iberia
+		female_bool = yes
+		ability_level = 90
+	}
+}
+
+RI_create_operator_tocka = {
+	RI_create_operator = {
+		code = tocka
+		culture_key = terra_ursus_culture
+		nameF = nameF_tocka
+		nameL = nameL_Ursus
+		age = 20
+		immortal = no
+		profession = supporter
+		belong = Ursus
+		female_bool = no
+		ability_level = 95
+	}
+}
+
+RI_create_operator_hbound = {
+	RI_create_operator = {
+		code = hbound
+		culture_key = terra_aegir_culture
+		nameF = nameF_hbound
+		nameL = nameL_Iberia
+		age = 16
+		immortal = no
+		profession = specialist
+		belong = Iberia
+		female_bool = no
+		ability_level = 90
+	}
+}
+
+RI_create_operator_morphs = {
+	RI_create_operator = {
+		code = morphs
+		culture_key = terra_perro_culture
+		nameF = nameF_morphs
+		nameL = nameL_Victoria
+		age = 20
+		immortal = no
+		profession = caster
+		belong = Victoria
+		female_bool = yes
+		ability_level = 95
+	}
+}
+
+RI_create_operator_dminon = {
+	RI_create_operator = {
+		code = dminon
+		culture_key = terra_culture
+		nameF = nameF_dminon
+		nameL = nameL_Ursus
+		age = 24
+		immortal = yes
+		profession = specialist
+		belong = Ursus
+		female_bool = no
+		ability_level = 95
+	}
+}
+
+RI_create_operator_oxi = {
+	RI_create_operator = {
+		code = oxi
+		culture_key = terra_draco_culture
+		nameF = nameF_oxi
+		nameL = nameL_Ursus
+		age = 24
+		immortal = yes
+		profession = guard
+		belong = Ursus
+		female_bool = yes
+		ability_level = 95
+	}
+}
+
+RI_create_operator_clemnt = {
+	RI_create_operator = {
+		code = clemnt
+		culture_key = terra_aegir_culture
+		nameF = nameF_clemnt
+		nameL = nameL_Aegir
+		age = 24
+		immortal = yes
+		profession = guard
+		belong = Aegir
+		female_bool = yes
+		ability_level = 95
+	}
+}
+
+# ================= 随机抽取（M2：全量 431 名实装干员 + 2026-12-25 新增 12 名 = 443 名等权） =================
 RI_create_operator_random = {
     custom_tooltip = {
         text = RI_create_operator_random_tooltip
@@ -7832,6 +8038,54 @@ RI_create_operator_random = {
 				RI_create_operator_zuole = yes
 			}
 
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_hdbell_01_trait_leader } } }
+				RI_create_operator_hdbell = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_alga_01_trait_leader } } }
+				RI_create_operator_alga = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_renatu_01_trait_leader } } }
+				RI_create_operator_renatu = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_caledo_01_trait_leader } } }
+				RI_create_operator_caledo = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_roland_01_trait_leader } } }
+				RI_create_operator_roland = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_toledo_01_trait_leader } } }
+				RI_create_operator_toledo = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_tocka_01_trait_leader } } }
+				RI_create_operator_tocka = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_hbound_01_trait_leader } } }
+				RI_create_operator_hbound = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_morphs_01_trait_leader } } }
+				RI_create_operator_morphs = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_dminon_01_trait_leader } } }
+				RI_create_operator_dminon = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_oxi_01_trait_leader } } }
+				RI_create_operator_oxi = yes
+			}
+			1 = {
+				trigger = { NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_clemnt_01_trait_leader } } }
+				RI_create_operator_clemnt = yes
+			}
         }
     }
 }

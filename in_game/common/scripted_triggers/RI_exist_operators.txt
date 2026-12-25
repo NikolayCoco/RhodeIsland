@@ -435,6 +435,18 @@ RI_exist_operator = {
 			NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_orchid_01_trait_leader } }
 			NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_zuole_01_trait_leader } }
 
+			NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_hdbell_01_trait_leader } }
+			NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_alga_01_trait_leader } }
+			NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_renatu_01_trait_leader } }
+			NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_caledo_01_trait_leader } }
+			NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_roland_01_trait_leader } }
+			NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_toledo_01_trait_leader } }
+			NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_tocka_01_trait_leader } }
+			NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_hbound_01_trait_leader } }
+			NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_morphs_01_trait_leader } }
+			NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_dminon_01_trait_leader } }
+			NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_oxi_01_trait_leader } }
+			NOT = { any_in_global_list = { variable = RI_operators_created_list has_trait = RI_clemnt_01_trait_leader } }
         }
     }
 }
