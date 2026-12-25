@@ -103,4 +103,14 @@ ncio_io_theme = {
 		autoresize = yes
 		layoutpolicy_horizontal = expanding
 	}
+
+	# ---- 「角色」标签页内容（NCIOframe ncio_io_theme 的 ncio_characters_body 槽）----
+	# 数据源是本 mod 的已创建角色全局列表；角色卡复用原版 people_lateral_view.gui:2042 的 character_entry。
+	# 筛选：Vars('ncio_char_filter') 未设或 'all' = 全部；'own' = 只看玩家国家的角色。
+	blockoverride "ncio_characters_body" {
+		# 这里只填数据源：列表名是三个 mod 唯一不同的东西；卡片/筛选/容器全部共享自 NCIOframe ncio_character_list。
+		ncio_character_list = {
+			datamodel = "[GetGlobalList('RI_operators_created_list')]"
+		}
+	}
 }
